@@ -1,0 +1,27 @@
+export const FUELS = [
+  { fuel: "Solar", group: "Renewables", color: "#d89a00" },
+  { fuel: "Wind", group: "Renewables", color: "#3a9fd0" },
+  { fuel: "Bioenergy", group: "Renewables", color: "#5a9a2a" },
+  { fuel: "Hydro", group: "Renewables", color: "#1f5fa8" },
+  { fuel: "Other renewables", group: "Renewables", color: "#14a89a" },
+  { fuel: "Nuclear", group: "Nuclear", color: "#9b6bc4" },
+  { fuel: "Gas", group: "Fossil", color: "#e07a3f" },
+  { fuel: "Coal", group: "Fossil", color: "#8b4513" },
+  { fuel: "Other fossil", group: "Fossil", color: "#c2577a" }
+];
+
+export const GROUPS = ["Renewables", "Nuclear", "Fossil"];
+
+export const GROUP_COLORS = { Renewables: "#2f8f4e", Fossil: "#c4561f", Nuclear: "#9b6bc4" };
+
+export const FUEL_COLOR = new Map(FUELS.map(d => [d.fuel, d.color]));
+export const GROUP_OF = new Map(FUELS.map(d => [d.fuel, d.group]));
+
+export const YEARS = [2019, 2020, 2021, 2022, 2023, 2024, 2025];
+
+export const fmtTWh = v => (v >= 100 ? d3.format(",.0f")(v) : d3.format(",.1f")(v)) + " TWh";
+export const fmtPct = v => (v > 0 && v < 0.05 ? "<0.1%" : d3.format(".1f")(v) + "%");
+export const fmtPP = v => (v > 0 ? "+" : v < 0 ? "−" : "±") + d3.format(".1f")(Math.abs(v)) + " pp";
+
+export const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+export const duration = (ms = 600) => (reducedMotion() ? 0 : ms);
