@@ -7,7 +7,7 @@ Reviewed on 6 December 2026 against the [Fall 2026 final project guideline](http
 | Course requirement | Current evidence | Status |
 | --- | --- | --- |
 | Use D3.js, Vega-Lite, or both | [index.html](../index.html) loads the local D3 v7.9.0 library; the views use D3 scales, SVG, hierarchy and geographic projection. | Implemented |
-| Deploy as a static GitHub Pages website, accessible without signing in | [main.js](../js/main.js) loads relative CSV/GeoJSON/JSON assets; the application needs no backend, private API key or build service. | Static implementation complete; public deployment needs live verification after push. |
+| Deploy as a static GitHub Pages website, accessible without signing in | [Public website](https://jingchengao0208.github.io/Information-Visualization-Final-Project/) built successfully from `main`. Browser readback without a sign-in loaded all four views and linked Germany selection and Reset. | Published and verified on 6 December 2026. |
 | At least three distinct views for a two-person team | Four complementary views: geographic share change, annual generation trends, hierarchical fuel composition and country fuel fingerprints. See [globe.js](../js/globe.js), [trend.js](../js/trend.js), [treemap.js](../js/treemap.js) and [fingerprints.js](../js/fingerprints.js). Story presets reuse the globe and are not counted as additional views. | Implemented |
 | At least one geomap, node-link diagram or treemap | The orthographic globe displays real country polygons; the treemap groups nine fuels under Renewables, Fossil and Nuclear. | Implemented: geomap and treemap |
 | Link at least two views; tooltips alone are insufficient | Country selection updates the globe, trend and treemap, and outlines the country's fingerprint when it is among the 24 displayed cards. Fuel/group selection updates the map metric, card order and treemap zoom; the trend retains renewable/fossil context. [main.js](../js/main.js) dispatches shared state from [state.js](../js/state.js). | Implemented |
@@ -46,13 +46,15 @@ The following checks were run successfully on the implementation reviewed on 6 D
 | `npm run test:data` | **6/6 passed.** Missing schema/month/value rejection, duplicate fuel/month rejection, TWh-weighted annual shares, preservation of reported zero, aggregate/demand/import/region exclusion and per-country monthly reconciliation. See [test_prepare_data.py](../tests/test_prepare_data.py). |
 | `git diff --check` | Passed; no whitespace errors in the reviewed changes. |
 
-These automated tests do not establish that the website has been published or replace browser inspection. Before marking deployment complete, verify the public URL without signing in, confirm all data assets load, check the console, and exercise story navigation, country selection (including countries outside the 24 cards), group/fuel zoom, Reset, keyboard controls and a narrow viewport. Record the actual deployment URL and outcome after that check.
+Browser checks passed for story navigation, Germany's globe selection with Enter, China's fingerprint selection, Malta selection outside the 24 cards, Solar/Nuclear selection, Escape to the treemap root and Reset. At 390 and 1440 CSS pixels, the layout had no horizontal overflow. The phone story's active card was visible below the sticky graphic and navigation. The browser recorded no error-level console messages during these checks. This covers the exercised paths, not every device or assistive technology.
+
+The public GitHub Pages build succeeded for code commit `0b294ad`. An unauthenticated browser loaded the published explorer and verified Germany selection and Reset. Eleven deployed HTML/CSS/JavaScript/data/library assets matched the local version byte for byte. [Actual explorer screenshot](screenshots/explorer-desktop.jpg).
 
 ## Remaining course deliverables
 
-- **Public website:** publish by **6 December** and verify access without signing in. A Git push alone is not proof that GitHub Pages is serving the latest application.
+- **Public website:** published and verified on **6 December** at the link above.
 - **Presentation:** on the assigned date, **7 or 9 December**, both team members must participate. Demonstrate the final visualization and main interactions, and explain the design choices. Prepare and rehearse the demonstration; do not describe rehearsal or participation as completed until the team has done it.
-- **Final report:** by **11 December**, submit a PDF of **at most five pages, including figures**. Update the proposal to describe the completed project, use actual final screenshots where appropriate, explain changes and reasons, and include a Reflection section.
+- **Final report:** a [four-page report draft](../output/pdf/power-atlas-final-report.pdf) now documents the final design, actual screenshot, data, changes, validation, contributions and technical Reflection. Both members should review its account of the work before submitting the PDF by **11 December**; the limit is **five pages, including figures**.
 - **Final submission:** by **11 December**, the course requires the report PDF, source code and public GitHub Pages link; code and link go to Gradescope. Repository completion and publication do not submit these items. No Gradescope submission is performed by this implementation task.
 
 ### Grounded final-report outline
@@ -63,4 +65,4 @@ These automated tests do not establish that the website has been published or re
 4. **Implementation and changes:** module/state/data flow; explain the move from the earlier WRI capacity snapshot to Ember generation trends, the fixed-cohort policy and any differences from the final submitted proposal. Separate source revisions from analytical changes. State which features were delivered and which optional features were omitted.
 5. **Validation, responsibilities and Reflection:** report the checks actually performed and the actual AI/team contributions. Each member supplies their own learning, challenges and improvements; do not substitute invented experiences, feedback or user-study results.
 
-Keep the complete report within five pages. Screenshots, personal reflection and presentation preparation remain team deliverables, not evidence automatically supplied by passing code tests.
+The draft is within five pages and uses an actual screenshot. Team review, any personal additions, presentation participation and course upload remain separate from the code and automated checks.

@@ -32,9 +32,9 @@ The line chart compares renewable and fossil generation in TWh. The globe shows 
 | `js/trend.js` | Renewable and fossil generation line chart — Rohan |
 | `js/treemap.js` | Fuel mix and group zoom — Rohan |
 | `js/fingerprints.js` | Country fuel grids and selection — Rohan |
-| `js/main.js`, `js/state.js` | Data loading, shared state and linked interactions |
+| `js/main.js`, `js/state.js` | Data loading, shared state and linked interactions — Jingchen |
 | `js/dataUtils.js`, `js/palette.js`, `js/tooltip.js` | Aggregation, fuel definitions, formatting and tooltips |
-| `index.html`, `styles.css` | Page structure and responsive layout |
+| `index.html`, `styles.css` | Page structure and responsive layout — Rohan |
 
 View modules expose `init(container, data, actions)` and `update(state)`. `main.js` passes selections through `state.js`; views call actions rather than changing shared state directly. The data model contains annual rows, country summaries, country names, country/year/fuel totals and cohort/year/fuel totals.
 
@@ -66,6 +66,12 @@ To refresh from the current official source:
 python3 prepare_data.py
 ```
 
+If Python on macOS reports a certificate verification error, use the operating system's trusted certificate bundle for this command:
+
+```bash
+SSL_CERT_FILE=/etc/ssl/cert.pem python3 prepare_data.py
+```
+
 The download URL is updated over time, so a fresh download may revise historical values. To reproduce the checked-in snapshot, use a local source CSV matching the SHA256 in `data/metadata.json`:
 
 ```bash
@@ -88,6 +94,19 @@ node --test tests/*.test.mjs
 ```
 
 Python tests exercise the preprocessing CLI with temporary fixtures. Node's built-in tests cover data and interaction logic; no package installation is required.
+
+## Course deliverables
+
+[Requirement checklist](docs/requirements-checklist.md) maps the implemented features, validation and remaining course steps. A [four-page final report draft](output/pdf/power-atlas-final-report.pdf) includes the actual design, data, changes and technical reflection for team review. The report and source have not been submitted to Gradescope.
+
+The optional PDF builder uses separate dependencies; these are not needed to run the website:
+
+```bash
+python3 -m pip install -r docs/requirements-report.txt
+python3 docs/build_report.py --public-verified
+```
+
+Use `--public-verified` only after checking the current published website. The builder reads the checked-in metadata and actual browser screenshot.
 
 ## Interpretation and limits
 
