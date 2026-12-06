@@ -19,9 +19,13 @@ export const GROUP_OF = new Map(FUELS.map(d => [d.fuel, d.group]));
 
 export const YEARS = [2019, 2020, 2021, 2022, 2023, 2024, 2025];
 
-export const fmtTWh = v => (v >= 100 ? d3.format(",.0f")(v) : d3.format(",.1f")(v)) + " TWh";
-export const fmtPct = v => (v > 0 && v < 0.05 ? "<0.1%" : d3.format(".1f")(v) + "%");
-export const fmtPP = v => (v > 0 ? "+" : v < 0 ? "−" : "±") + d3.format(".1f")(Math.abs(v)) + " pp";
+export const fmtTWh = v => Number.isFinite(v)
+  ? d3.format(Math.abs(v) >= 100 ? ",.0f" : ",.1f")(v) + " TWh" : "No data";
+export const fmtPct = v => Number.isFinite(v)
+  ? (v > 0 && v < 0.05 ? "<0.1%" : d3.format(".1f")(v) + "%") : "No data";
+export const fmtPP = v => Number.isFinite(v)
+  ? (v > 0 ? "+" : v < 0 ? "−" : "±") + d3.format(".1f")(Math.abs(v)) + " pp" : "No data";
 
-export const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+export const reducedMotion = () => typeof window !== "undefined"
+  && Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
 export const duration = (ms = 600) => (reducedMotion() ? 0 : ms);

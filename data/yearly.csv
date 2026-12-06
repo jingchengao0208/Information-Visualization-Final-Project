@@ -19,8 +19,8 @@ ARG,Argentina,2021,Bioenergy,Renewables,1.127
 ARG,Argentina,2021,Coal,Fossil,2.806
 ARG,Argentina,2021,Gas,Fossil,84.949
 ARG,Argentina,2021,Hydro,Renewables,25.291
-ARG,Argentina,2021,Nuclear,Nuclear,10.17
-ARG,Argentina,2021,Other fossil,Fossil,2.32
+ARG,Argentina,2021,Nuclear,Nuclear,10.170
+ARG,Argentina,2021,Other fossil,Fossil,2.320
 ARG,Argentina,2021,Solar,Renewables,2.625
 ARG,Argentina,2021,Wind,Renewables,12.936
 ARG,Argentina,2022,Bioenergy,Renewables,1.187
@@ -39,7 +39,7 @@ ARG,Argentina,2023,Nuclear,Nuclear,8.964
 ARG,Argentina,2023,Other fossil,Fossil,2.163
 ARG,Argentina,2023,Solar,Renewables,3.682
 ARG,Argentina,2023,Wind,Renewables,14.476
-ARG,Argentina,2024,Bioenergy,Renewables,1.26
+ARG,Argentina,2024,Bioenergy,Renewables,1.260
 ARG,Argentina,2024,Coal,Fossil,1.734
 ARG,Argentina,2024,Gas,Fossil,72.421
 ARG,Argentina,2024,Hydro,Renewables,34.936
@@ -47,71 +47,71 @@ ARG,Argentina,2024,Nuclear,Nuclear,10.449
 ARG,Argentina,2024,Other fossil,Fossil,1.473
 ARG,Argentina,2024,Solar,Renewables,4.365
 ARG,Argentina,2024,Wind,Renewables,16.164
-ARG,Argentina,2025,Bioenergy,Renewables,1.55
+ARG,Argentina,2025,Bioenergy,Renewables,1.550
 ARG,Argentina,2025,Coal,Fossil,1.492
 ARG,Argentina,2025,Gas,Fossil,72.796
 ARG,Argentina,2025,Hydro,Renewables,31.519
-ARG,Argentina,2025,Nuclear,Nuclear,10.76
+ARG,Argentina,2025,Nuclear,Nuclear,10.760
 ARG,Argentina,2025,Other fossil,Fossil,1.048
 ARG,Argentina,2025,Solar,Renewables,5.531
 ARG,Argentina,2025,Wind,Renewables,18.632
 ARM,Armenia,2019,Bioenergy,Renewables,0.004
-ARM,Armenia,2019,Coal,Fossil,0.0
+ARM,Armenia,2019,Coal,Fossil,0.000
 ARM,Armenia,2019,Gas,Fossil,3.049
-ARM,Armenia,2019,Hydro,Renewables,2.37
+ARM,Armenia,2019,Hydro,Renewables,2.370
 ARM,Armenia,2019,Nuclear,Nuclear,2.198
-ARM,Armenia,2019,Other fossil,Fossil,0.0
+ARM,Armenia,2019,Other fossil,Fossil,0.000
 ARM,Armenia,2019,Solar,Renewables,0.039
-ARM,Armenia,2019,Wind,Renewables,0.0
+ARM,Armenia,2019,Wind,Renewables,0.000
 ARM,Armenia,2020,Bioenergy,Renewables,0.006
-ARM,Armenia,2020,Coal,Fossil,0.0
+ARM,Armenia,2020,Coal,Fossil,0.000
 ARM,Armenia,2020,Gas,Fossil,3.151
 ARM,Armenia,2020,Hydro,Renewables,1.778
 ARM,Armenia,2020,Nuclear,Nuclear,2.756
 ARM,Armenia,2020,Other fossil,Fossil,0.012
 ARM,Armenia,2020,Solar,Renewables,0.078
-ARM,Armenia,2020,Wind,Renewables,0.0
+ARM,Armenia,2020,Wind,Renewables,0.000
 ARM,Armenia,2021,Bioenergy,Renewables,0.004
-ARM,Armenia,2021,Coal,Fossil,0.0
+ARM,Armenia,2021,Coal,Fossil,0.000
 ARM,Armenia,2021,Gas,Fossil,3.375
 ARM,Armenia,2021,Hydro,Renewables,2.201
 ARM,Armenia,2021,Nuclear,Nuclear,1.999
 ARM,Armenia,2021,Other fossil,Fossil,0.006
 ARM,Armenia,2021,Solar,Renewables,0.189
-ARM,Armenia,2021,Wind,Renewables,0.0
+ARM,Armenia,2021,Wind,Renewables,0.000
 ARM,Armenia,2022,Bioenergy,Renewables,0.003
-ARM,Armenia,2022,Coal,Fossil,0.0
+ARM,Armenia,2022,Coal,Fossil,0.000
 ARM,Armenia,2022,Gas,Fossil,3.874
-ARM,Armenia,2022,Hydro,Renewables,1.94
+ARM,Armenia,2022,Hydro,Renewables,1.940
 ARM,Armenia,2022,Nuclear,Nuclear,2.848
 ARM,Armenia,2022,Other fossil,Fossil,0.007
 ARM,Armenia,2022,Solar,Renewables,0.309
-ARM,Armenia,2022,Wind,Renewables,0.0
-ARM,Armenia,2023,Bioenergy,Renewables,0.0
-ARM,Armenia,2023,Coal,Fossil,0.0
+ARM,Armenia,2022,Wind,Renewables,0.000
+ARM,Armenia,2023,Bioenergy,Renewables,0.000
+ARM,Armenia,2023,Coal,Fossil,0.000
 ARM,Armenia,2023,Gas,Fossil,3.709
 ARM,Armenia,2023,Hydro,Renewables,1.646
 ARM,Armenia,2023,Nuclear,Nuclear,2.708
 ARM,Armenia,2023,Other fossil,Fossil,0.006
 ARM,Armenia,2023,Solar,Renewables,0.435
-ARM,Armenia,2023,Wind,Renewables,0.0
-ARM,Armenia,2024,Bioenergy,Renewables,0.0
-ARM,Armenia,2024,Coal,Fossil,0.0
+ARM,Armenia,2023,Wind,Renewables,0.000
+ARM,Armenia,2024,Bioenergy,Renewables,0.000
+ARM,Armenia,2024,Coal,Fossil,0.000
 ARM,Armenia,2024,Gas,Fossil,3.518
 ARM,Armenia,2024,Hydro,Renewables,1.837
 ARM,Armenia,2024,Nuclear,Nuclear,2.885
 ARM,Armenia,2024,Other fossil,Fossil,0.003
-ARM,Armenia,2024,Solar,Renewables,0.6
-ARM,Armenia,2024,Wind,Renewables,0.0
-ARM,Armenia,2025,Bioenergy,Renewables,0.0
-ARM,Armenia,2025,Coal,Fossil,0.0
+ARM,Armenia,2024,Solar,Renewables,0.600
+ARM,Armenia,2024,Wind,Renewables,0.000
+ARM,Armenia,2025,Bioenergy,Renewables,0.000
+ARM,Armenia,2025,Coal,Fossil,0.000
 ARM,Armenia,2025,Gas,Fossil,3.355
 ARM,Armenia,2025,Hydro,Renewables,1.558
 ARM,Armenia,2025,Nuclear,Nuclear,2.914
 ARM,Armenia,2025,Other fossil,Fossil,0.022
 ARM,Armenia,2025,Solar,Renewables,0.833
-ARM,Armenia,2025,Wind,Renewables,0.0
-AUS,Australia,2019,Bioenergy,Renewables,0.35
+ARM,Armenia,2025,Wind,Renewables,0.000
+AUS,Australia,2019,Bioenergy,Renewables,0.350
 AUS,Australia,2019,Coal,Fossil,148.012
 AUS,Australia,2019,Gas,Fossil,25.981
 AUS,Australia,2019,Hydro,Renewables,13.731
@@ -122,8 +122,8 @@ AUS,Australia,2020,Bioenergy,Renewables,0.285
 AUS,Australia,2020,Coal,Fossil,141.103
 AUS,Australia,2020,Gas,Fossil,22.482
 AUS,Australia,2020,Hydro,Renewables,14.314
-AUS,Australia,2020,Other fossil,Fossil,0.02
-AUS,Australia,2020,Solar,Renewables,22.2
+AUS,Australia,2020,Other fossil,Fossil,0.020
+AUS,Australia,2020,Solar,Renewables,22.200
 AUS,Australia,2020,Wind,Renewables,22.213
 AUS,Australia,2021,Bioenergy,Renewables,0.275
 AUS,Australia,2021,Coal,Fossil,135.689
@@ -132,14 +132,14 @@ AUS,Australia,2021,Hydro,Renewables,15.811
 AUS,Australia,2021,Other fossil,Fossil,0.104
 AUS,Australia,2021,Solar,Renewables,28.253
 AUS,Australia,2021,Wind,Renewables,26.369
-AUS,Australia,2022,Bioenergy,Renewables,0.24
-AUS,Australia,2022,Coal,Fossil,127.83
+AUS,Australia,2022,Bioenergy,Renewables,0.240
+AUS,Australia,2022,Coal,Fossil,127.830
 AUS,Australia,2022,Gas,Fossil,20.821
 AUS,Australia,2022,Hydro,Renewables,16.643
 AUS,Australia,2022,Other fossil,Fossil,0.088
 AUS,Australia,2022,Solar,Renewables,33.849
 AUS,Australia,2022,Wind,Renewables,29.471
-AUS,Australia,2023,Bioenergy,Renewables,0.33
+AUS,Australia,2023,Bioenergy,Renewables,0.330
 AUS,Australia,2023,Coal,Fossil,124.527
 AUS,Australia,2023,Gas,Fossil,17.392
 AUS,Australia,2023,Hydro,Renewables,15.286
@@ -165,124 +165,124 @@ AUT,Austria,2019,Coal,Fossil,1.252
 AUT,Austria,2019,Gas,Fossil,10.164
 AUT,Austria,2019,Hydro,Renewables,40.277
 AUT,Austria,2019,Other fossil,Fossil,1.071
-AUT,Austria,2019,Other renewables,Renewables,0.0
-AUT,Austria,2019,Solar,Renewables,1.55
+AUT,Austria,2019,Other renewables,Renewables,0.000
+AUT,Austria,2019,Solar,Renewables,1.550
 AUT,Austria,2019,Wind,Renewables,7.968
 AUT,Austria,2020,Bioenergy,Renewables,1.713
 AUT,Austria,2020,Coal,Fossil,0.331
 AUT,Austria,2020,Gas,Fossil,9.056
 AUT,Austria,2020,Hydro,Renewables,40.735
 AUT,Austria,2020,Other fossil,Fossil,1.074
-AUT,Austria,2020,Other renewables,Renewables,0.0
-AUT,Austria,2020,Solar,Renewables,1.87
+AUT,Austria,2020,Other renewables,Renewables,0.000
+AUT,Austria,2020,Solar,Renewables,1.870
 AUT,Austria,2020,Wind,Renewables,7.244
 AUT,Austria,2021,Bioenergy,Renewables,1.442
-AUT,Austria,2021,Coal,Fossil,0.0
-AUT,Austria,2021,Gas,Fossil,9.4
+AUT,Austria,2021,Coal,Fossil,0.000
+AUT,Austria,2021,Gas,Fossil,9.400
 AUT,Austria,2021,Hydro,Renewables,38.487
 AUT,Austria,2021,Other fossil,Fossil,1.071
-AUT,Austria,2021,Other renewables,Renewables,0.0
+AUT,Austria,2021,Other renewables,Renewables,0.000
 AUT,Austria,2021,Solar,Renewables,2.399
 AUT,Austria,2021,Wind,Renewables,6.951
 AUT,Austria,2022,Bioenergy,Renewables,2.499
-AUT,Austria,2022,Coal,Fossil,0.0
+AUT,Austria,2022,Coal,Fossil,0.000
 AUT,Austria,2022,Gas,Fossil,10.148
 AUT,Austria,2022,Hydro,Renewables,35.295
 AUT,Austria,2022,Other fossil,Fossil,1.071
-AUT,Austria,2022,Other renewables,Renewables,0.0
+AUT,Austria,2022,Other renewables,Renewables,0.000
 AUT,Austria,2022,Solar,Renewables,3.329
 AUT,Austria,2022,Wind,Renewables,7.186
 AUT,Austria,2023,Bioenergy,Renewables,1.401
-AUT,Austria,2023,Coal,Fossil,0.0
+AUT,Austria,2023,Coal,Fossil,0.000
 AUT,Austria,2023,Gas,Fossil,6.453
 AUT,Austria,2023,Hydro,Renewables,40.362
 AUT,Austria,2023,Other fossil,Fossil,1.071
-AUT,Austria,2023,Other renewables,Renewables,0.0
+AUT,Austria,2023,Other renewables,Renewables,0.000
 AUT,Austria,2023,Solar,Renewables,5.189
-AUT,Austria,2023,Wind,Renewables,8.26
+AUT,Austria,2023,Wind,Renewables,8.260
 AUT,Austria,2024,Bioenergy,Renewables,1.934
-AUT,Austria,2024,Coal,Fossil,0.0
+AUT,Austria,2024,Coal,Fossil,0.000
 AUT,Austria,2024,Gas,Fossil,6.148
 AUT,Austria,2024,Hydro,Renewables,44.449
 AUT,Austria,2024,Other fossil,Fossil,1.074
-AUT,Austria,2024,Other renewables,Renewables,0.0
+AUT,Austria,2024,Other renewables,Renewables,0.000
 AUT,Austria,2024,Solar,Renewables,7.643
 AUT,Austria,2024,Wind,Renewables,9.366
 AUT,Austria,2025,Bioenergy,Renewables,1.889
-AUT,Austria,2025,Coal,Fossil,0.0
+AUT,Austria,2025,Coal,Fossil,0.000
 AUT,Austria,2025,Gas,Fossil,7.316
 AUT,Austria,2025,Hydro,Renewables,36.752
 AUT,Austria,2025,Other fossil,Fossil,1.071
-AUT,Austria,2025,Other renewables,Renewables,0.0
+AUT,Austria,2025,Other renewables,Renewables,0.000
 AUT,Austria,2025,Solar,Renewables,9.809
 AUT,Austria,2025,Wind,Renewables,8.539
-AZE,Azerbaijan,2019,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2019,Coal,Fossil,0.0
+AZE,Azerbaijan,2019,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2019,Coal,Fossil,0.000
 AZE,Azerbaijan,2019,Gas,Fossil,22.442
 AZE,Azerbaijan,2019,Hydro,Renewables,1.539
-AZE,Azerbaijan,2019,Nuclear,Nuclear,0.0
+AZE,Azerbaijan,2019,Nuclear,Nuclear,0.000
 AZE,Azerbaijan,2019,Other fossil,Fossil,0.049
 AZE,Azerbaijan,2019,Solar,Renewables,0.071
-AZE,Azerbaijan,2019,Wind,Renewables,0.0
-AZE,Azerbaijan,2020,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2020,Coal,Fossil,0.0
-AZE,Azerbaijan,2020,Gas,Fossil,22.33
+AZE,Azerbaijan,2019,Wind,Renewables,0.000
+AZE,Azerbaijan,2020,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2020,Coal,Fossil,0.000
+AZE,Azerbaijan,2020,Gas,Fossil,22.330
 AZE,Azerbaijan,2020,Hydro,Renewables,1.049
-AZE,Azerbaijan,2020,Nuclear,Nuclear,0.0
+AZE,Azerbaijan,2020,Nuclear,Nuclear,0.000
 AZE,Azerbaijan,2020,Other fossil,Fossil,0.044
 AZE,Azerbaijan,2020,Solar,Renewables,0.078
-AZE,Azerbaijan,2020,Wind,Renewables,0.0
-AZE,Azerbaijan,2021,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2021,Coal,Fossil,0.0
+AZE,Azerbaijan,2020,Wind,Renewables,0.000
+AZE,Azerbaijan,2021,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2021,Coal,Fossil,0.000
 AZE,Azerbaijan,2021,Gas,Fossil,23.589
 AZE,Azerbaijan,2021,Hydro,Renewables,1.264
-AZE,Azerbaijan,2021,Nuclear,Nuclear,0.0
+AZE,Azerbaijan,2021,Nuclear,Nuclear,0.000
 AZE,Azerbaijan,2021,Other fossil,Fossil,0.584
 AZE,Azerbaijan,2021,Solar,Renewables,0.092
-AZE,Azerbaijan,2021,Wind,Renewables,0.0
-AZE,Azerbaijan,2022,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2022,Coal,Fossil,0.0
+AZE,Azerbaijan,2021,Wind,Renewables,0.000
+AZE,Azerbaijan,2022,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2022,Coal,Fossil,0.000
 AZE,Azerbaijan,2022,Gas,Fossil,24.945
 AZE,Azerbaijan,2022,Hydro,Renewables,1.581
-AZE,Azerbaijan,2022,Nuclear,Nuclear,0.0
+AZE,Azerbaijan,2022,Nuclear,Nuclear,0.000
 AZE,Azerbaijan,2022,Other fossil,Fossil,0.081
 AZE,Azerbaijan,2022,Solar,Renewables,0.101
-AZE,Azerbaijan,2022,Wind,Renewables,0.0
-AZE,Azerbaijan,2023,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2023,Coal,Fossil,0.0
+AZE,Azerbaijan,2022,Wind,Renewables,0.000
+AZE,Azerbaijan,2023,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2023,Coal,Fossil,0.000
 AZE,Azerbaijan,2023,Gas,Fossil,25.021
 AZE,Azerbaijan,2023,Hydro,Renewables,1.747
-AZE,Azerbaijan,2023,Nuclear,Nuclear,0.0
+AZE,Azerbaijan,2023,Nuclear,Nuclear,0.000
 AZE,Azerbaijan,2023,Other fossil,Fossil,0.099
 AZE,Azerbaijan,2023,Solar,Renewables,0.269
-AZE,Azerbaijan,2023,Wind,Renewables,0.0
-AZE,Azerbaijan,2024,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2024,Coal,Fossil,0.0
+AZE,Azerbaijan,2023,Wind,Renewables,0.000
+AZE,Azerbaijan,2024,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2024,Coal,Fossil,0.000
 AZE,Azerbaijan,2024,Gas,Fossil,22.516
 AZE,Azerbaijan,2024,Hydro,Renewables,2.991
-AZE,Azerbaijan,2024,Nuclear,Nuclear,0.0
+AZE,Azerbaijan,2024,Nuclear,Nuclear,0.000
 AZE,Azerbaijan,2024,Other fossil,Fossil,0.062
 AZE,Azerbaijan,2024,Solar,Renewables,0.435
-AZE,Azerbaijan,2024,Wind,Renewables,0.0
-AZE,Azerbaijan,2025,Bioenergy,Renewables,0.0
-AZE,Azerbaijan,2025,Coal,Fossil,0.0
+AZE,Azerbaijan,2024,Wind,Renewables,0.000
+AZE,Azerbaijan,2025,Bioenergy,Renewables,0.000
+AZE,Azerbaijan,2025,Coal,Fossil,0.000
 AZE,Azerbaijan,2025,Gas,Fossil,22.644
 AZE,Azerbaijan,2025,Hydro,Renewables,2.826
-AZE,Azerbaijan,2025,Nuclear,Nuclear,0.0
-AZE,Azerbaijan,2025,Other fossil,Fossil,0.06
+AZE,Azerbaijan,2025,Nuclear,Nuclear,0.000
+AZE,Azerbaijan,2025,Other fossil,Fossil,0.060
 AZE,Azerbaijan,2025,Solar,Renewables,0.454
-AZE,Azerbaijan,2025,Wind,Renewables,0.0
+AZE,Azerbaijan,2025,Wind,Renewables,0.000
 BEL,Belgium,2019,Bioenergy,Renewables,2.377
-BEL,Belgium,2019,Coal,Fossil,0.0
+BEL,Belgium,2019,Coal,Fossil,0.000
 BEL,Belgium,2019,Gas,Fossil,23.474
 BEL,Belgium,2019,Hydro,Renewables,0.157
 BEL,Belgium,2019,Nuclear,Nuclear,41.424
 BEL,Belgium,2019,Other fossil,Fossil,7.704
 BEL,Belgium,2019,Solar,Renewables,3.529
-BEL,Belgium,2019,Wind,Renewables,8.35
-BEL,Belgium,2020,Bioenergy,Renewables,2.37
+BEL,Belgium,2019,Wind,Renewables,8.350
+BEL,Belgium,2020,Bioenergy,Renewables,2.370
 BEL,Belgium,2020,Gas,Fossil,23.777
-BEL,Belgium,2020,Hydro,Renewables,0.15
+BEL,Belgium,2020,Hydro,Renewables,0.150
 BEL,Belgium,2020,Nuclear,Nuclear,32.794
 BEL,Belgium,2020,Other fossil,Fossil,7.454
 BEL,Belgium,2020,Solar,Renewables,4.261
@@ -299,12 +299,12 @@ BEL,Belgium,2022,Gas,Fossil,23.346
 BEL,Belgium,2022,Hydro,Renewables,0.246
 BEL,Belgium,2022,Nuclear,Nuclear,41.744
 BEL,Belgium,2022,Other fossil,Fossil,2.455
-BEL,Belgium,2022,Solar,Renewables,6.42
+BEL,Belgium,2022,Solar,Renewables,6.420
 BEL,Belgium,2022,Wind,Renewables,11.298
 BEL,Belgium,2023,Bioenergy,Renewables,2.369
 BEL,Belgium,2023,Gas,Fossil,18.842
 BEL,Belgium,2023,Hydro,Renewables,0.413
-BEL,Belgium,2023,Nuclear,Nuclear,31.29
+BEL,Belgium,2023,Nuclear,Nuclear,31.290
 BEL,Belgium,2023,Other fossil,Fossil,4.357
 BEL,Belgium,2023,Solar,Renewables,7.193
 BEL,Belgium,2023,Wind,Renewables,14.554
@@ -318,8 +318,8 @@ BEL,Belgium,2024,Wind,Renewables,13.144
 BEL,Belgium,2025,Bioenergy,Renewables,2.316
 BEL,Belgium,2025,Gas,Fossil,16.016
 BEL,Belgium,2025,Hydro,Renewables,0.263
-BEL,Belgium,2025,Nuclear,Nuclear,22.63
-BEL,Belgium,2025,Other fossil,Fossil,4.06
+BEL,Belgium,2025,Nuclear,Nuclear,22.630
+BEL,Belgium,2025,Other fossil,Fossil,4.060
 BEL,Belgium,2025,Solar,Renewables,10.199
 BEL,Belgium,2025,Wind,Renewables,12.547
 BGD,Bangladesh,2019,Coal,Fossil,2.074
@@ -329,8 +329,8 @@ BGD,Bangladesh,2019,Other fossil,Fossil,12.905
 BGD,Bangladesh,2019,Solar,Renewables,0.435
 BGD,Bangladesh,2020,Coal,Fossil,4.804
 BGD,Bangladesh,2020,Gas,Fossil,48.399
-BGD,Bangladesh,2020,Hydro,Renewables,0.7
-BGD,Bangladesh,2020,Other fossil,Fossil,13.82
+BGD,Bangladesh,2020,Hydro,Renewables,0.700
+BGD,Bangladesh,2020,Other fossil,Fossil,13.820
 BGD,Bangladesh,2020,Solar,Renewables,0.463
 BGD,Bangladesh,2021,Coal,Fossil,5.226
 BGD,Bangladesh,2021,Gas,Fossil,50.071
@@ -352,9 +352,9 @@ BGD,Bangladesh,2024,Coal,Fossil,28.107
 BGD,Bangladesh,2024,Gas,Fossil,45.648
 BGD,Bangladesh,2024,Hydro,Renewables,0.943
 BGD,Bangladesh,2024,Other fossil,Fossil,11.597
-BGD,Bangladesh,2024,Solar,Renewables,1.62
+BGD,Bangladesh,2024,Solar,Renewables,1.620
 BGD,Bangladesh,2024,Wind,Renewables,0.101
-BGD,Bangladesh,2025,Coal,Fossil,30.07
+BGD,Bangladesh,2025,Coal,Fossil,30.070
 BGD,Bangladesh,2025,Gas,Fossil,45.088
 BGD,Bangladesh,2025,Hydro,Renewables,0.883
 BGD,Bangladesh,2025,Other fossil,Fossil,11.554
@@ -367,16 +367,16 @@ BGR,Bulgaria,2019,Hydro,Renewables,2.896
 BGR,Bulgaria,2019,Nuclear,Nuclear,16.557
 BGR,Bulgaria,2019,Other fossil,Fossil,0.032
 BGR,Bulgaria,2019,Solar,Renewables,1.333
-BGR,Bulgaria,2019,Wind,Renewables,1.25
+BGR,Bulgaria,2019,Wind,Renewables,1.250
 BGR,Bulgaria,2020,Bioenergy,Renewables,0.255
-BGR,Bulgaria,2020,Coal,Fossil,15.07
+BGR,Bulgaria,2020,Coal,Fossil,15.070
 BGR,Bulgaria,2020,Gas,Fossil,2.199
 BGR,Bulgaria,2020,Hydro,Renewables,2.925
 BGR,Bulgaria,2020,Nuclear,Nuclear,16.629
 BGR,Bulgaria,2020,Other fossil,Fossil,0.035
 BGR,Bulgaria,2020,Solar,Renewables,1.429
 BGR,Bulgaria,2020,Wind,Renewables,1.431
-BGR,Bulgaria,2021,Bioenergy,Renewables,0.25
+BGR,Bulgaria,2021,Bioenergy,Renewables,0.250
 BGR,Bulgaria,2021,Coal,Fossil,19.441
 BGR,Bulgaria,2021,Gas,Fossil,2.789
 BGR,Bulgaria,2021,Hydro,Renewables,4.875
@@ -392,7 +392,7 @@ BGR,Bulgaria,2022,Nuclear,Nuclear,16.464
 BGR,Bulgaria,2022,Other fossil,Fossil,0.035
 BGR,Bulgaria,2022,Solar,Renewables,1.658
 BGR,Bulgaria,2022,Wind,Renewables,1.403
-BGR,Bulgaria,2023,Bioenergy,Renewables,0.18
+BGR,Bulgaria,2023,Bioenergy,Renewables,0.180
 BGR,Bulgaria,2023,Coal,Fossil,13.522
 BGR,Bulgaria,2023,Gas,Fossil,2.158
 BGR,Bulgaria,2023,Hydro,Renewables,3.065
@@ -407,7 +407,7 @@ BGR,Bulgaria,2024,Hydro,Renewables,2.878
 BGR,Bulgaria,2024,Nuclear,Nuclear,15.519
 BGR,Bulgaria,2024,Other fossil,Fossil,0.024
 BGR,Bulgaria,2024,Solar,Renewables,4.916
-BGR,Bulgaria,2024,Wind,Renewables,1.35
+BGR,Bulgaria,2024,Wind,Renewables,1.350
 BGR,Bulgaria,2025,Bioenergy,Renewables,0.131
 BGR,Bulgaria,2025,Coal,Fossil,9.608
 BGR,Bulgaria,2025,Gas,Fossil,1.882
@@ -419,40 +419,40 @@ BGR,Bulgaria,2025,Wind,Renewables,1.259
 BIH,Bosnia Herzegovina,2019,Coal,Fossil,9.707
 BIH,Bosnia Herzegovina,2019,Hydro,Renewables,5.591
 BIH,Bosnia Herzegovina,2019,Solar,Renewables,0.028
-BIH,Bosnia Herzegovina,2019,Wind,Renewables,0.17
+BIH,Bosnia Herzegovina,2019,Wind,Renewables,0.170
 BIH,Bosnia Herzegovina,2020,Coal,Fossil,10.488
 BIH,Bosnia Herzegovina,2020,Hydro,Renewables,4.191
 BIH,Bosnia Herzegovina,2020,Solar,Renewables,0.039
-BIH,Bosnia Herzegovina,2020,Wind,Renewables,0.15
-BIH,Bosnia Herzegovina,2021,Coal,Fossil,9.76
+BIH,Bosnia Herzegovina,2020,Wind,Renewables,0.150
+BIH,Bosnia Herzegovina,2021,Coal,Fossil,9.760
 BIH,Bosnia Herzegovina,2021,Hydro,Renewables,5.413
 BIH,Bosnia Herzegovina,2021,Solar,Renewables,0.053
 BIH,Bosnia Herzegovina,2021,Wind,Renewables,0.271
 BIH,Bosnia Herzegovina,2022,Coal,Fossil,9.551
 BIH,Bosnia Herzegovina,2022,Hydro,Renewables,3.904
-BIH,Bosnia Herzegovina,2022,Other renewables,Renewables,0.0
+BIH,Bosnia Herzegovina,2022,Other renewables,Renewables,0.000
 BIH,Bosnia Herzegovina,2022,Solar,Renewables,0.094
 BIH,Bosnia Herzegovina,2022,Wind,Renewables,0.298
 BIH,Bosnia Herzegovina,2023,Coal,Fossil,8.485
 BIH,Bosnia Herzegovina,2023,Hydro,Renewables,5.327
-BIH,Bosnia Herzegovina,2023,Other renewables,Renewables,0.0
+BIH,Bosnia Herzegovina,2023,Other renewables,Renewables,0.000
 BIH,Bosnia Herzegovina,2023,Solar,Renewables,0.176
 BIH,Bosnia Herzegovina,2023,Wind,Renewables,0.151
 BIH,Bosnia Herzegovina,2024,Coal,Fossil,7.931
 BIH,Bosnia Herzegovina,2024,Hydro,Renewables,4.029
-BIH,Bosnia Herzegovina,2024,Other renewables,Renewables,0.0
+BIH,Bosnia Herzegovina,2024,Other renewables,Renewables,0.000
 BIH,Bosnia Herzegovina,2024,Solar,Renewables,0.412
 BIH,Bosnia Herzegovina,2024,Wind,Renewables,0.159
 BIH,Bosnia Herzegovina,2025,Coal,Fossil,6.897
 BIH,Bosnia Herzegovina,2025,Hydro,Renewables,3.864
-BIH,Bosnia Herzegovina,2025,Other renewables,Renewables,0.0
+BIH,Bosnia Herzegovina,2025,Other renewables,Renewables,0.000
 BIH,Bosnia Herzegovina,2025,Solar,Renewables,0.684
 BIH,Bosnia Herzegovina,2025,Wind,Renewables,0.175
 BLR,Belarus,2019,Bioenergy,Renewables,0.174
 BLR,Belarus,2019,Coal,Fossil,0.024
 BLR,Belarus,2019,Gas,Fossil,35.388
 BLR,Belarus,2019,Hydro,Renewables,0.349
-BLR,Belarus,2019,Nuclear,Nuclear,0.0
+BLR,Belarus,2019,Nuclear,Nuclear,0.000
 BLR,Belarus,2019,Other fossil,Fossil,3.958
 BLR,Belarus,2019,Solar,Renewables,0.174
 BLR,Belarus,2019,Wind,Renewables,0.176
@@ -468,13 +468,13 @@ BLR,Belarus,2021,Bioenergy,Renewables,0.537
 BLR,Belarus,2021,Coal,Fossil,0.024
 BLR,Belarus,2021,Gas,Fossil,28.817
 BLR,Belarus,2021,Hydro,Renewables,0.371
-BLR,Belarus,2021,Nuclear,Nuclear,5.78
+BLR,Belarus,2021,Nuclear,Nuclear,5.780
 BLR,Belarus,2021,Other fossil,Fossil,5.116
 BLR,Belarus,2021,Solar,Renewables,0.218
-BLR,Belarus,2021,Wind,Renewables,0.17
+BLR,Belarus,2021,Wind,Renewables,0.170
 BLR,Belarus,2022,Bioenergy,Renewables,0.515
 BLR,Belarus,2022,Coal,Fossil,0.026
-BLR,Belarus,2022,Gas,Fossil,28.57
+BLR,Belarus,2022,Gas,Fossil,28.570
 BLR,Belarus,2022,Hydro,Renewables,0.373
 BLR,Belarus,2022,Nuclear,Nuclear,4.686
 BLR,Belarus,2022,Other fossil,Fossil,4.795
@@ -498,17 +498,17 @@ BLR,Belarus,2024,Solar,Renewables,0.306
 BLR,Belarus,2024,Wind,Renewables,0.179
 BLR,Belarus,2025,Bioenergy,Renewables,0.325
 BLR,Belarus,2025,Coal,Fossil,0.018
-BLR,Belarus,2025,Gas,Fossil,20.62
+BLR,Belarus,2025,Gas,Fossil,20.620
 BLR,Belarus,2025,Hydro,Renewables,0.265
-BLR,Belarus,2025,Nuclear,Nuclear,16.98
+BLR,Belarus,2025,Nuclear,Nuclear,16.980
 BLR,Belarus,2025,Other fossil,Fossil,4.039
 BLR,Belarus,2025,Solar,Renewables,0.296
 BLR,Belarus,2025,Wind,Renewables,0.088
-BOL,Bolivia,2019,Bioenergy,Renewables,0.15
+BOL,Bolivia,2019,Bioenergy,Renewables,0.150
 BOL,Bolivia,2019,Gas,Fossil,5.885
 BOL,Bolivia,2019,Hydro,Renewables,3.245
 BOL,Bolivia,2019,Solar,Renewables,0.181
-BOL,Bolivia,2019,Wind,Renewables,0.07
+BOL,Bolivia,2019,Wind,Renewables,0.070
 BOL,Bolivia,2020,Bioenergy,Renewables,0.134
 BOL,Bolivia,2020,Gas,Fossil,5.832
 BOL,Bolivia,2020,Hydro,Renewables,2.938
@@ -521,47 +521,47 @@ BOL,Bolivia,2021,Solar,Renewables,0.345
 BOL,Bolivia,2021,Wind,Renewables,0.119
 BOL,Bolivia,2022,Bioenergy,Renewables,0.124
 BOL,Bolivia,2022,Gas,Fossil,6.841
-BOL,Bolivia,2022,Hydro,Renewables,2.85
+BOL,Bolivia,2022,Hydro,Renewables,2.850
 BOL,Bolivia,2022,Solar,Renewables,0.347
-BOL,Bolivia,2022,Wind,Renewables,0.44
+BOL,Bolivia,2022,Wind,Renewables,0.440
 BOL,Bolivia,2023,Bioenergy,Renewables,0.115
 BOL,Bolivia,2023,Gas,Fossil,7.986
 BOL,Bolivia,2023,Hydro,Renewables,2.317
 BOL,Bolivia,2023,Solar,Renewables,0.363
 BOL,Bolivia,2023,Wind,Renewables,0.482
-BOL,Bolivia,2024,Bioenergy,Renewables,0.11
+BOL,Bolivia,2024,Bioenergy,Renewables,0.110
 BOL,Bolivia,2024,Gas,Fossil,7.898
 BOL,Bolivia,2024,Hydro,Renewables,2.853
-BOL,Bolivia,2024,Solar,Renewables,0.35
+BOL,Bolivia,2024,Solar,Renewables,0.350
 BOL,Bolivia,2024,Wind,Renewables,0.496
 BOL,Bolivia,2025,Bioenergy,Renewables,0.126
 BOL,Bolivia,2025,Gas,Fossil,7.672
 BOL,Bolivia,2025,Hydro,Renewables,3.354
 BOL,Bolivia,2025,Solar,Renewables,0.356
 BOL,Bolivia,2025,Wind,Renewables,0.291
-BRA,Brazil,2019,Bioenergy,Renewables,54.92
+BRA,Brazil,2019,Bioenergy,Renewables,54.920
 BRA,Brazil,2019,Coal,Fossil,13.964
 BRA,Brazil,2019,Gas,Fossil,65.961
 BRA,Brazil,2019,Hydro,Renewables,409.743
 BRA,Brazil,2019,Nuclear,Nuclear,16.129
 BRA,Brazil,2019,Other fossil,Fossil,11.661
 BRA,Brazil,2019,Solar,Renewables,6.652
-BRA,Brazil,2019,Wind,Renewables,53.39
+BRA,Brazil,2019,Wind,Renewables,53.390
 BRA,Brazil,2020,Bioenergy,Renewables,58.739
 BRA,Brazil,2020,Coal,Fossil,10.885
-BRA,Brazil,2020,Gas,Fossil,59.48
+BRA,Brazil,2020,Gas,Fossil,59.480
 BRA,Brazil,2020,Hydro,Renewables,404.673
 BRA,Brazil,2020,Nuclear,Nuclear,14.049
 BRA,Brazil,2020,Other fossil,Fossil,13.272
-BRA,Brazil,2020,Solar,Renewables,10.75
+BRA,Brazil,2020,Solar,Renewables,10.750
 BRA,Brazil,2020,Wind,Renewables,53.912
-BRA,Brazil,2021,Bioenergy,Renewables,56.01
-BRA,Brazil,2021,Coal,Fossil,16.49
-BRA,Brazil,2021,Gas,Fossil,86.96
+BRA,Brazil,2021,Bioenergy,Renewables,56.010
+BRA,Brazil,2021,Coal,Fossil,16.490
+BRA,Brazil,2021,Gas,Fossil,86.960
 BRA,Brazil,2021,Hydro,Renewables,372.795
 BRA,Brazil,2021,Nuclear,Nuclear,14.696
 BRA,Brazil,2021,Other fossil,Fossil,21.538
-BRA,Brazil,2021,Solar,Renewables,16.75
+BRA,Brazil,2021,Solar,Renewables,16.750
 BRA,Brazil,2021,Wind,Renewables,71.092
 BRA,Brazil,2022,Bioenergy,Renewables,55.021
 BRA,Brazil,2022,Coal,Fossil,6.896
@@ -574,22 +574,22 @@ BRA,Brazil,2022,Wind,Renewables,79.572
 BRA,Brazil,2023,Bioenergy,Renewables,57.761
 BRA,Brazil,2023,Coal,Fossil,7.631
 BRA,Brazil,2023,Gas,Fossil,38.592
-BRA,Brazil,2023,Hydro,Renewables,442.12
+BRA,Brazil,2023,Hydro,Renewables,442.120
 BRA,Brazil,2023,Nuclear,Nuclear,14.505
 BRA,Brazil,2023,Other fossil,Fossil,7.585
 BRA,Brazil,2023,Solar,Renewables,51.729
 BRA,Brazil,2023,Wind,Renewables,93.674
 BRA,Brazil,2024,Bioenergy,Renewables,58.242
-BRA,Brazil,2024,Coal,Fossil,9.11
-BRA,Brazil,2024,Gas,Fossil,48.76
+BRA,Brazil,2024,Coal,Fossil,9.110
+BRA,Brazil,2024,Gas,Fossil,48.760
 BRA,Brazil,2024,Hydro,Renewables,428.312
-BRA,Brazil,2024,Nuclear,Nuclear,15.73
+BRA,Brazil,2024,Nuclear,Nuclear,15.730
 BRA,Brazil,2024,Other fossil,Fossil,7.711
 BRA,Brazil,2024,Solar,Renewables,74.939
 BRA,Brazil,2024,Wind,Renewables,105.991
 BRA,Brazil,2025,Bioenergy,Renewables,55.119
 BRA,Brazil,2025,Coal,Fossil,10.108
-BRA,Brazil,2025,Gas,Fossil,54.85
+BRA,Brazil,2025,Gas,Fossil,54.850
 BRA,Brazil,2025,Hydro,Renewables,403.747
 BRA,Brazil,2025,Nuclear,Nuclear,15.808
 BRA,Brazil,2025,Other fossil,Fossil,6.652
@@ -611,16 +611,16 @@ CAN,Canada,2020,Hydro,Renewables,382.616
 CAN,Canada,2020,Nuclear,Nuclear,92.651
 CAN,Canada,2020,Other fossil,Fossil,4.769
 CAN,Canada,2020,Other renewables,Renewables,0.123
-CAN,Canada,2020,Solar,Renewables,3.73
+CAN,Canada,2020,Solar,Renewables,3.730
 CAN,Canada,2020,Wind,Renewables,36.261
-CAN,Canada,2021,Bioenergy,Renewables,10.76
-CAN,Canada,2021,Coal,Fossil,32.97
+CAN,Canada,2021,Bioenergy,Renewables,10.760
+CAN,Canada,2021,Coal,Fossil,32.970
 CAN,Canada,2021,Gas,Fossil,75.911
 CAN,Canada,2021,Hydro,Renewables,376.989
 CAN,Canada,2021,Nuclear,Nuclear,87.375
 CAN,Canada,2021,Other fossil,Fossil,4.564
 CAN,Canada,2021,Other renewables,Renewables,0.164
-CAN,Canada,2021,Solar,Renewables,4.28
+CAN,Canada,2021,Solar,Renewables,4.280
 CAN,Canada,2021,Wind,Renewables,36.181
 CAN,Canada,2022,Bioenergy,Renewables,9.225
 CAN,Canada,2022,Coal,Fossil,25.237
@@ -637,8 +637,8 @@ CAN,Canada,2023,Gas,Fossil,91.965
 CAN,Canada,2023,Hydro,Renewables,359.288
 CAN,Canada,2023,Nuclear,Nuclear,84.567
 CAN,Canada,2023,Other fossil,Fossil,4.568
-CAN,Canada,2023,Other renewables,Renewables,0.14
-CAN,Canada,2023,Solar,Renewables,6.42
+CAN,Canada,2023,Other renewables,Renewables,0.140
+CAN,Canada,2023,Solar,Renewables,6.420
 CAN,Canada,2023,Wind,Renewables,39.657
 CAN,Canada,2024,Bioenergy,Renewables,9.673
 CAN,Canada,2024,Coal,Fossil,13.871
@@ -649,7 +649,7 @@ CAN,Canada,2024,Other fossil,Fossil,5.089
 CAN,Canada,2024,Other renewables,Renewables,0.282
 CAN,Canada,2024,Solar,Renewables,7.637
 CAN,Canada,2024,Wind,Renewables,45.844
-CAN,Canada,2025,Bioenergy,Renewables,10.31
+CAN,Canada,2025,Bioenergy,Renewables,10.310
 CAN,Canada,2025,Coal,Fossil,14.786
 CAN,Canada,2025,Gas,Fossil,112.927
 CAN,Canada,2025,Hydro,Renewables,343.372
@@ -659,13 +659,13 @@ CAN,Canada,2025,Other renewables,Renewables,0.391
 CAN,Canada,2025,Solar,Renewables,8.426
 CAN,Canada,2025,Wind,Renewables,50.484
 CHE,Switzerland,2019,Hydro,Renewables,40.553
-CHE,Switzerland,2019,Nuclear,Nuclear,25.28
+CHE,Switzerland,2019,Nuclear,Nuclear,25.280
 CHE,Switzerland,2019,Other fossil,Fossil,3.732
 CHE,Switzerland,2019,Solar,Renewables,2.177
 CHE,Switzerland,2019,Wind,Renewables,0.145
 CHE,Switzerland,2020,Hydro,Renewables,40.615
-CHE,Switzerland,2020,Nuclear,Nuclear,22.99
-CHE,Switzerland,2020,Other fossil,Fossil,3.89
+CHE,Switzerland,2020,Nuclear,Nuclear,22.990
+CHE,Switzerland,2020,Other fossil,Fossil,3.890
 CHE,Switzerland,2020,Solar,Renewables,2.692
 CHE,Switzerland,2020,Wind,Renewables,0.145
 CHE,Switzerland,2021,Hydro,Renewables,39.501
@@ -677,7 +677,7 @@ CHE,Switzerland,2022,Hydro,Renewables,33.495
 CHE,Switzerland,2022,Nuclear,Nuclear,23.113
 CHE,Switzerland,2022,Other fossil,Fossil,3.692
 CHE,Switzerland,2022,Solar,Renewables,4.067
-CHE,Switzerland,2022,Wind,Renewables,0.15
+CHE,Switzerland,2022,Wind,Renewables,0.150
 CHE,Switzerland,2023,Hydro,Renewables,40.778
 CHE,Switzerland,2023,Nuclear,Nuclear,23.334
 CHE,Switzerland,2023,Other fossil,Fossil,3.545
@@ -689,66 +689,66 @@ CHE,Switzerland,2024,Other fossil,Fossil,3.601
 CHE,Switzerland,2024,Solar,Renewables,5.961
 CHE,Switzerland,2024,Wind,Renewables,0.171
 CHE,Switzerland,2025,Hydro,Renewables,37.369
-CHE,Switzerland,2025,Nuclear,Nuclear,18.38
+CHE,Switzerland,2025,Nuclear,Nuclear,18.380
 CHE,Switzerland,2025,Other fossil,Fossil,3.618
 CHE,Switzerland,2025,Solar,Renewables,8.176
 CHE,Switzerland,2025,Wind,Renewables,0.152
-CHL,Chile,2019,Bioenergy,Renewables,1.82
-CHL,Chile,2019,Coal,Fossil,28.38
-CHL,Chile,2019,Gas,Fossil,14.14
-CHL,Chile,2019,Hydro,Renewables,20.82
-CHL,Chile,2019,Other fossil,Fossil,0.82
-CHL,Chile,2019,Other renewables,Renewables,0.22
-CHL,Chile,2019,Solar,Renewables,6.38
-CHL,Chile,2019,Wind,Renewables,4.8
-CHL,Chile,2020,Bioenergy,Renewables,1.89
-CHL,Chile,2020,Coal,Fossil,27.0
-CHL,Chile,2020,Gas,Fossil,13.72
-CHL,Chile,2020,Hydro,Renewables,20.64
-CHL,Chile,2020,Other fossil,Fossil,1.08
-CHL,Chile,2020,Other renewables,Renewables,0.25
-CHL,Chile,2020,Solar,Renewables,7.64
-CHL,Chile,2020,Wind,Renewables,5.55
-CHL,Chile,2021,Bioenergy,Renewables,2.02
-CHL,Chile,2021,Coal,Fossil,27.67
-CHL,Chile,2021,Gas,Fossil,14.47
-CHL,Chile,2021,Hydro,Renewables,16.5
-CHL,Chile,2021,Other fossil,Fossil,2.53
-CHL,Chile,2021,Other renewables,Renewables,0.34
-CHL,Chile,2021,Solar,Renewables,10.79
-CHL,Chile,2021,Wind,Renewables,7.25
-CHL,Chile,2022,Bioenergy,Renewables,1.92
-CHL,Chile,2022,Coal,Fossil,19.16
-CHL,Chile,2022,Gas,Fossil,15.87
-CHL,Chile,2022,Hydro,Renewables,20.3
-CHL,Chile,2022,Other fossil,Fossil,2.08
-CHL,Chile,2022,Other renewables,Renewables,0.47
-CHL,Chile,2022,Solar,Renewables,14.52
-CHL,Chile,2022,Wind,Renewables,8.84
-CHL,Chile,2023,Bioenergy,Renewables,1.96
-CHL,Chile,2023,Coal,Fossil,13.97
-CHL,Chile,2023,Gas,Fossil,15.4
-CHL,Chile,2023,Hydro,Renewables,23.96
-CHL,Chile,2023,Other fossil,Fossil,1.34
-CHL,Chile,2023,Other renewables,Renewables,0.43
-CHL,Chile,2023,Solar,Renewables,16.73
-CHL,Chile,2023,Wind,Renewables,9.89
-CHL,Chile,2024,Bioenergy,Renewables,1.94
-CHL,Chile,2024,Coal,Fossil,12.91
-CHL,Chile,2024,Gas,Fossil,12.34
-CHL,Chile,2024,Hydro,Renewables,27.1
-CHL,Chile,2024,Other fossil,Fossil,1.16
-CHL,Chile,2024,Other renewables,Renewables,0.3
-CHL,Chile,2024,Solar,Renewables,18.86
-CHL,Chile,2024,Wind,Renewables,11.05
-CHL,Chile,2025,Bioenergy,Renewables,1.97
-CHL,Chile,2025,Coal,Fossil,15.07
-CHL,Chile,2025,Gas,Fossil,13.21
-CHL,Chile,2025,Hydro,Renewables,20.78
-CHL,Chile,2025,Other fossil,Fossil,1.34
-CHL,Chile,2025,Other renewables,Renewables,0.12
-CHL,Chile,2025,Solar,Renewables,20.85
-CHL,Chile,2025,Wind,Renewables,12.2
+CHL,Chile,2019,Bioenergy,Renewables,1.820
+CHL,Chile,2019,Coal,Fossil,28.380
+CHL,Chile,2019,Gas,Fossil,14.140
+CHL,Chile,2019,Hydro,Renewables,20.820
+CHL,Chile,2019,Other fossil,Fossil,0.820
+CHL,Chile,2019,Other renewables,Renewables,0.220
+CHL,Chile,2019,Solar,Renewables,6.380
+CHL,Chile,2019,Wind,Renewables,4.800
+CHL,Chile,2020,Bioenergy,Renewables,1.890
+CHL,Chile,2020,Coal,Fossil,27.000
+CHL,Chile,2020,Gas,Fossil,13.720
+CHL,Chile,2020,Hydro,Renewables,20.640
+CHL,Chile,2020,Other fossil,Fossil,1.080
+CHL,Chile,2020,Other renewables,Renewables,0.250
+CHL,Chile,2020,Solar,Renewables,7.640
+CHL,Chile,2020,Wind,Renewables,5.550
+CHL,Chile,2021,Bioenergy,Renewables,2.020
+CHL,Chile,2021,Coal,Fossil,27.670
+CHL,Chile,2021,Gas,Fossil,14.470
+CHL,Chile,2021,Hydro,Renewables,16.500
+CHL,Chile,2021,Other fossil,Fossil,2.530
+CHL,Chile,2021,Other renewables,Renewables,0.340
+CHL,Chile,2021,Solar,Renewables,10.790
+CHL,Chile,2021,Wind,Renewables,7.250
+CHL,Chile,2022,Bioenergy,Renewables,1.920
+CHL,Chile,2022,Coal,Fossil,19.160
+CHL,Chile,2022,Gas,Fossil,15.870
+CHL,Chile,2022,Hydro,Renewables,20.300
+CHL,Chile,2022,Other fossil,Fossil,2.080
+CHL,Chile,2022,Other renewables,Renewables,0.470
+CHL,Chile,2022,Solar,Renewables,14.520
+CHL,Chile,2022,Wind,Renewables,8.840
+CHL,Chile,2023,Bioenergy,Renewables,1.960
+CHL,Chile,2023,Coal,Fossil,13.970
+CHL,Chile,2023,Gas,Fossil,15.400
+CHL,Chile,2023,Hydro,Renewables,23.960
+CHL,Chile,2023,Other fossil,Fossil,1.340
+CHL,Chile,2023,Other renewables,Renewables,0.430
+CHL,Chile,2023,Solar,Renewables,16.730
+CHL,Chile,2023,Wind,Renewables,9.890
+CHL,Chile,2024,Bioenergy,Renewables,1.940
+CHL,Chile,2024,Coal,Fossil,12.910
+CHL,Chile,2024,Gas,Fossil,12.340
+CHL,Chile,2024,Hydro,Renewables,27.100
+CHL,Chile,2024,Other fossil,Fossil,1.160
+CHL,Chile,2024,Other renewables,Renewables,0.300
+CHL,Chile,2024,Solar,Renewables,18.860
+CHL,Chile,2024,Wind,Renewables,11.050
+CHL,Chile,2025,Bioenergy,Renewables,1.970
+CHL,Chile,2025,Coal,Fossil,15.070
+CHL,Chile,2025,Gas,Fossil,13.210
+CHL,Chile,2025,Hydro,Renewables,20.780
+CHL,Chile,2025,Other fossil,Fossil,1.340
+CHL,Chile,2025,Other renewables,Renewables,0.120
+CHL,Chile,2025,Solar,Renewables,20.850
+CHL,Chile,2025,Wind,Renewables,12.200
 CHN,China,2019,Bioenergy,Renewables,77.539
 CHN,China,2019,Coal,Fossil,4842.376
 CHN,China,2019,Gas,Fossil,231.693
@@ -760,7 +760,7 @@ CHN,China,2019,Wind,Renewables,405.301
 CHN,China,2020,Bioenergy,Renewables,89.877
 CHN,China,2020,Coal,Fossil,4913.715
 CHN,China,2020,Gas,Fossil,252.473
-CHN,China,2020,Hydro,Renewables,1213.86
+CHN,China,2020,Hydro,Renewables,1213.860
 CHN,China,2020,Nuclear,Nuclear,366.243
 CHN,China,2020,Other fossil,Fossil,57.344
 CHN,China,2020,Solar,Renewables,261.101
@@ -769,11 +769,11 @@ CHN,China,2021,Bioenergy,Renewables,103.086
 CHN,China,2021,Coal,Fossil,5339.203
 CHN,China,2021,Gas,Fossil,273.785
 CHN,China,2021,Hydro,Renewables,1191.401
-CHN,China,2021,Nuclear,Nuclear,407.58
-CHN,China,2021,Other fossil,Fossil,73.36
-CHN,China,2021,Solar,Renewables,327.0
+CHN,China,2021,Nuclear,Nuclear,407.580
+CHN,China,2021,Other fossil,Fossil,73.360
+CHN,China,2021,Solar,Renewables,327.000
 CHN,China,2021,Wind,Renewables,655.801
-CHN,China,2022,Bioenergy,Renewables,109.0
+CHN,China,2022,Bioenergy,Renewables,109.000
 CHN,China,2022,Coal,Fossil,5384.344
 CHN,China,2022,Gas,Fossil,281.876
 CHN,China,2022,Hydro,Renewables,1210.835
@@ -788,15 +788,15 @@ CHN,China,2023,Hydro,Renewables,1154.234
 CHN,China,2023,Nuclear,Nuclear,433.252
 CHN,China,2023,Other fossil,Fossil,89.169
 CHN,China,2023,Solar,Renewables,584.149
-CHN,China,2023,Wind,Renewables,885.87
+CHN,China,2023,Wind,Renewables,885.870
 CHN,China,2024,Bioenergy,Renewables,124.182
 CHN,China,2024,Coal,Fossil,5813.451
 CHN,China,2024,Gas,Fossil,319.501
 CHN,China,2024,Hydro,Renewables,1279.619
 CHN,China,2024,Nuclear,Nuclear,446.291
-CHN,China,2024,Other fossil,Fossil,92.35
+CHN,China,2024,Other fossil,Fossil,92.350
 CHN,China,2024,Solar,Renewables,839.038
-CHN,China,2024,Wind,Renewables,997.04
+CHN,China,2024,Wind,Renewables,997.040
 CHN,China,2025,Bioenergy,Renewables,136.643
 CHN,China,2025,Coal,Fossil,5723.278
 CHN,China,2025,Gas,Fossil,335.577
@@ -805,7 +805,7 @@ CHN,China,2025,Nuclear,Nuclear,481.138
 CHN,China,2025,Other fossil,Fossil,95.864
 CHN,China,2025,Solar,Renewables,1173.241
 CHN,China,2025,Wind,Renewables,1127.921
-COL,Colombia,2019,Bioenergy,Renewables,0.7
+COL,Colombia,2019,Bioenergy,Renewables,0.700
 COL,Colombia,2019,Coal,Fossil,7.252
 COL,Colombia,2019,Gas,Fossil,7.427
 COL,Colombia,2019,Hydro,Renewables,54.438
@@ -821,13 +821,13 @@ COL,Colombia,2020,Solar,Renewables,0.356
 COL,Colombia,2020,Wind,Renewables,0.009
 COL,Colombia,2021,Bioenergy,Renewables,0.796
 COL,Colombia,2021,Coal,Fossil,4.018
-COL,Colombia,2021,Gas,Fossil,8.21
+COL,Colombia,2021,Gas,Fossil,8.210
 COL,Colombia,2021,Hydro,Renewables,60.496
 COL,Colombia,2021,Other fossil,Fossil,0.026
 COL,Colombia,2021,Solar,Renewables,0.514
-COL,Colombia,2021,Wind,Renewables,0.06
+COL,Colombia,2021,Wind,Renewables,0.060
 COL,Colombia,2022,Bioenergy,Renewables,0.775
-COL,Colombia,2022,Coal,Fossil,3.01
+COL,Colombia,2022,Coal,Fossil,3.010
 COL,Colombia,2022,Gas,Fossil,8.168
 COL,Colombia,2022,Hydro,Renewables,64.338
 COL,Colombia,2022,Other fossil,Fossil,0.042
@@ -857,7 +857,7 @@ COL,Colombia,2025,Wind,Renewables,0.155
 CRI,Costa Rica,2019,Bioenergy,Renewables,0.072
 CRI,Costa Rica,2019,Hydro,Renewables,7.843
 CRI,Costa Rica,2019,Other fossil,Fossil,0.095
-CRI,Costa Rica,2019,Other renewables,Renewables,1.51
+CRI,Costa Rica,2019,Other renewables,Renewables,1.510
 CRI,Costa Rica,2019,Solar,Renewables,0.049
 CRI,Costa Rica,2019,Wind,Renewables,1.782
 CRI,Costa Rica,2020,Bioenergy,Renewables,0.059
@@ -869,7 +869,7 @@ CRI,Costa Rica,2020,Wind,Renewables,1.458
 CRI,Costa Rica,2021,Bioenergy,Renewables,0.068
 CRI,Costa Rica,2021,Hydro,Renewables,9.157
 CRI,Costa Rica,2021,Other fossil,Fossil,0.002
-CRI,Costa Rica,2021,Other renewables,Renewables,1.6
+CRI,Costa Rica,2021,Other renewables,Renewables,1.600
 CRI,Costa Rica,2021,Solar,Renewables,0.074
 CRI,Costa Rica,2021,Wind,Renewables,1.569
 CRI,Costa Rica,2022,Bioenergy,Renewables,0.055
@@ -889,15 +889,15 @@ CRI,Costa Rica,2024,Hydro,Renewables,8.412
 CRI,Costa Rica,2024,Other fossil,Fossil,1.326
 CRI,Costa Rica,2024,Other renewables,Renewables,1.498
 CRI,Costa Rica,2024,Solar,Renewables,0.082
-CRI,Costa Rica,2024,Wind,Renewables,1.24
+CRI,Costa Rica,2024,Wind,Renewables,1.240
 CRI,Costa Rica,2025,Bioenergy,Renewables,0.055
 CRI,Costa Rica,2025,Hydro,Renewables,10.102
 CRI,Costa Rica,2025,Other fossil,Fossil,0.179
-CRI,Costa Rica,2025,Other renewables,Renewables,1.43
+CRI,Costa Rica,2025,Other renewables,Renewables,1.430
 CRI,Costa Rica,2025,Solar,Renewables,0.105
 CRI,Costa Rica,2025,Wind,Renewables,1.548
 CYP,Cyprus,2019,Bioenergy,Renewables,0.047
-CYP,Cyprus,2019,Other fossil,Fossil,4.6
+CYP,Cyprus,2019,Other fossil,Fossil,4.600
 CYP,Cyprus,2019,Solar,Renewables,0.218
 CYP,Cyprus,2019,Wind,Renewables,0.237
 CYP,Cyprus,2020,Bioenergy,Renewables,0.052
@@ -920,15 +920,15 @@ CYP,Cyprus,2024,Bioenergy,Renewables,0.086
 CYP,Cyprus,2024,Other fossil,Fossil,4.338
 CYP,Cyprus,2024,Solar,Renewables,1.038
 CYP,Cyprus,2024,Wind,Renewables,0.202
-CYP,Cyprus,2025,Bioenergy,Renewables,0.08
+CYP,Cyprus,2025,Bioenergy,Renewables,0.080
 CYP,Cyprus,2025,Other fossil,Fossil,4.265
 CYP,Cyprus,2025,Solar,Renewables,1.112
 CYP,Cyprus,2025,Wind,Renewables,0.206
 CZE,Czechia,2019,Bioenergy,Renewables,1.957
 CZE,Czechia,2019,Coal,Fossil,33.775
 CZE,Czechia,2019,Gas,Fossil,5.375
-CZE,Czechia,2019,Hydro,Renewables,1.93
-CZE,Czechia,2019,Nuclear,Nuclear,28.58
+CZE,Czechia,2019,Hydro,Renewables,1.930
+CZE,Czechia,2019,Nuclear,Nuclear,28.580
 CZE,Czechia,2019,Other fossil,Fossil,2.724
 CZE,Czechia,2019,Other renewables,Renewables,2.362
 CZE,Czechia,2019,Solar,Renewables,2.261
@@ -937,15 +937,15 @@ CZE,Czechia,2020,Bioenergy,Renewables,2.328
 CZE,Czechia,2020,Coal,Fossil,28.091
 CZE,Czechia,2020,Gas,Fossil,5.413
 CZE,Czechia,2020,Hydro,Renewables,2.092
-CZE,Czechia,2020,Nuclear,Nuclear,28.35
+CZE,Czechia,2020,Nuclear,Nuclear,28.350
 CZE,Czechia,2020,Other fossil,Fossil,3.333
 CZE,Czechia,2020,Other renewables,Renewables,2.387
-CZE,Czechia,2020,Solar,Renewables,2.16
+CZE,Czechia,2020,Solar,Renewables,2.160
 CZE,Czechia,2020,Wind,Renewables,0.686
-CZE,Czechia,2021,Bioenergy,Renewables,2.49
+CZE,Czechia,2021,Bioenergy,Renewables,2.490
 CZE,Czechia,2021,Coal,Fossil,30.405
 CZE,Czechia,2021,Gas,Fossil,6.084
-CZE,Czechia,2021,Hydro,Renewables,2.44
+CZE,Czechia,2021,Hydro,Renewables,2.440
 CZE,Czechia,2021,Nuclear,Nuclear,29.058
 CZE,Czechia,2021,Other fossil,Fossil,2.476
 CZE,Czechia,2021,Other renewables,Renewables,2.351
@@ -955,34 +955,34 @@ CZE,Czechia,2022,Bioenergy,Renewables,2.415
 CZE,Czechia,2022,Coal,Fossil,33.173
 CZE,Czechia,2022,Gas,Fossil,5.296
 CZE,Czechia,2022,Hydro,Renewables,2.076
-CZE,Czechia,2022,Nuclear,Nuclear,29.32
+CZE,Czechia,2022,Nuclear,Nuclear,29.320
 CZE,Czechia,2022,Other fossil,Fossil,0.491
 CZE,Czechia,2022,Other renewables,Renewables,2.359
 CZE,Czechia,2022,Solar,Renewables,2.368
 CZE,Czechia,2022,Wind,Renewables,0.642
 CZE,Czechia,2023,Bioenergy,Renewables,2.242
 CZE,Czechia,2023,Coal,Fossil,26.908
-CZE,Czechia,2023,Gas,Fossil,3.31
-CZE,Czechia,2023,Hydro,Renewables,2.31
+CZE,Czechia,2023,Gas,Fossil,3.310
+CZE,Czechia,2023,Hydro,Renewables,2.310
 CZE,Czechia,2023,Nuclear,Nuclear,28.716
 CZE,Czechia,2023,Other fossil,Fossil,1.162
 CZE,Czechia,2023,Other renewables,Renewables,2.365
-CZE,Czechia,2023,Solar,Renewables,2.78
+CZE,Czechia,2023,Solar,Renewables,2.780
 CZE,Czechia,2023,Wind,Renewables,0.707
 CZE,Czechia,2024,Bioenergy,Renewables,2.221
 CZE,Czechia,2024,Coal,Fossil,23.681
-CZE,Czechia,2024,Gas,Fossil,3.39
+CZE,Czechia,2024,Gas,Fossil,3.390
 CZE,Czechia,2024,Hydro,Renewables,2.565
 CZE,Czechia,2024,Nuclear,Nuclear,28.039
 CZE,Czechia,2024,Other fossil,Fossil,0.928
-CZE,Czechia,2024,Other renewables,Renewables,2.39
+CZE,Czechia,2024,Other renewables,Renewables,2.390
 CZE,Czechia,2024,Solar,Renewables,3.907
 CZE,Czechia,2024,Wind,Renewables,0.696
 CZE,Czechia,2025,Bioenergy,Renewables,2.906
 CZE,Czechia,2025,Coal,Fossil,23.722
 CZE,Czechia,2025,Gas,Fossil,3.682
 CZE,Czechia,2025,Hydro,Renewables,1.629
-CZE,Czechia,2025,Nuclear,Nuclear,30.29
+CZE,Czechia,2025,Nuclear,Nuclear,30.290
 CZE,Czechia,2025,Other fossil,Fossil,0.581
 CZE,Czechia,2025,Other renewables,Renewables,2.277
 CZE,Czechia,2025,Solar,Renewables,4.708
@@ -996,7 +996,7 @@ DEU,Germany,2019,Other fossil,Fossil,29.069
 DEU,Germany,2019,Other renewables,Renewables,0.146
 DEU,Germany,2019,Solar,Renewables,44.333
 DEU,Germany,2019,Wind,Renewables,123.545
-DEU,Germany,2020,Bioenergy,Renewables,44.85
+DEU,Germany,2020,Bioenergy,Renewables,44.850
 DEU,Germany,2020,Coal,Fossil,123.203
 DEU,Germany,2020,Gas,Fossil,91.713
 DEU,Germany,2020,Hydro,Renewables,18.546
@@ -1005,19 +1005,19 @@ DEU,Germany,2020,Other fossil,Fossil,27.416
 DEU,Germany,2020,Other renewables,Renewables,0.172
 DEU,Germany,2020,Solar,Renewables,48.526
 DEU,Germany,2020,Wind,Renewables,129.644
-DEU,Germany,2021,Bioenergy,Renewables,44.88
+DEU,Germany,2021,Bioenergy,Renewables,44.880
 DEU,Germany,2021,Coal,Fossil,151.375
 DEU,Germany,2021,Gas,Fossil,87.468
 DEU,Germany,2021,Hydro,Renewables,19.482
 DEU,Germany,2021,Nuclear,Nuclear,65.444
 DEU,Germany,2021,Other fossil,Fossil,31.361
 DEU,Germany,2021,Other renewables,Renewables,0.174
-DEU,Germany,2021,Solar,Renewables,49.48
+DEU,Germany,2021,Solar,Renewables,49.480
 DEU,Germany,2021,Wind,Renewables,114.283
-DEU,Germany,2022,Bioenergy,Renewables,44.42
+DEU,Germany,2022,Bioenergy,Renewables,44.420
 DEU,Germany,2022,Coal,Fossil,166.047
 DEU,Germany,2022,Gas,Fossil,76.535
-DEU,Germany,2022,Hydro,Renewables,17.46
+DEU,Germany,2022,Hydro,Renewables,17.460
 DEU,Germany,2022,Nuclear,Nuclear,32.765
 DEU,Germany,2022,Other fossil,Fossil,30.965
 DEU,Germany,2022,Other renewables,Renewables,0.153
@@ -1030,89 +1030,82 @@ DEU,Germany,2023,Hydro,Renewables,19.722
 DEU,Germany,2023,Nuclear,Nuclear,6.727
 DEU,Germany,2023,Other fossil,Fossil,28.646
 DEU,Germany,2023,Other renewables,Renewables,0.137
-DEU,Germany,2023,Solar,Renewables,62.1
+DEU,Germany,2023,Solar,Renewables,62.100
 DEU,Germany,2023,Wind,Renewables,139.435
 DEU,Germany,2024,Bioenergy,Renewables,41.412
 DEU,Germany,2024,Coal,Fossil,96.927
 DEU,Germany,2024,Gas,Fossil,74.236
 DEU,Germany,2024,Hydro,Renewables,22.276
-DEU,Germany,2024,Nuclear,Nuclear,0.0
+DEU,Germany,2024,Nuclear,Nuclear,0.000
 DEU,Germany,2024,Other fossil,Fossil,27.777
-DEU,Germany,2024,Other renewables,Renewables,0.15
-DEU,Germany,2024,Solar,Renewables,74.39
+DEU,Germany,2024,Other renewables,Renewables,0.150
+DEU,Germany,2024,Solar,Renewables,74.390
 DEU,Germany,2024,Wind,Renewables,136.323
 DEU,Germany,2025,Bioenergy,Renewables,40.419
-DEU,Germany,2025,Coal,Fossil,94.86
+DEU,Germany,2025,Coal,Fossil,94.860
 DEU,Germany,2025,Gas,Fossil,79.325
 DEU,Germany,2025,Hydro,Renewables,16.725
-DEU,Germany,2025,Nuclear,Nuclear,0.0
+DEU,Germany,2025,Nuclear,Nuclear,0.000
 DEU,Germany,2025,Other fossil,Fossil,26.089
 DEU,Germany,2025,Other renewables,Renewables,0.156
 DEU,Germany,2025,Solar,Renewables,89.965
 DEU,Germany,2025,Wind,Renewables,131.166
-DNK,Denmark,2019,Bioenergy,Renewables,3.707
-DNK,Denmark,2019,Coal,Fossil,3.814
-DNK,Denmark,2019,Gas,Fossil,2.618
-DNK,Denmark,2019,Hydro,Renewables,0.012
-DNK,Denmark,2019,Other fossil,Fossil,1.579
-DNK,Denmark,2019,Other renewables,Renewables,0.03
-DNK,Denmark,2019,Solar,Renewables,0.968
-DNK,Denmark,2019,Wind,Renewables,15.934
-DNK,Denmark,2020,Bioenergy,Renewables,3.046
-DNK,Denmark,2020,Coal,Fossil,3.862
-DNK,Denmark,2020,Gas,Fossil,1.825
-DNK,Denmark,2020,Hydro,Renewables,0.015
-DNK,Denmark,2020,Other fossil,Fossil,1.505
-DNK,Denmark,2020,Other renewables,Renewables,0.027
-DNK,Denmark,2020,Solar,Renewables,1.248
-DNK,Denmark,2020,Wind,Renewables,16.423
-DNK,Denmark,2021,Bioenergy,Renewables,4.879
-DNK,Denmark,2021,Coal,Fossil,5.832
-DNK,Denmark,2021,Gas,Fossil,2.622
-DNK,Denmark,2021,Hydro,Renewables,0.012
-DNK,Denmark,2021,Other fossil,Fossil,1.801
-DNK,Denmark,2021,Other renewables,Renewables,0.02
-DNK,Denmark,2021,Solar,Renewables,1.408
-DNK,Denmark,2021,Wind,Renewables,16.076
-DNK,Denmark,2022,Bioenergy,Renewables,4.108
-DNK,Denmark,2022,Coal,Fossil,5.093
-DNK,Denmark,2022,Gas,Fossil,2.138
-DNK,Denmark,2022,Hydro,Renewables,0.012
-DNK,Denmark,2022,Other fossil,Fossil,1.622
-DNK,Denmark,2022,Other renewables,Renewables,0.019
-DNK,Denmark,2022,Solar,Renewables,2.113
-DNK,Denmark,2022,Wind,Renewables,18.974
-DNK,Denmark,2023,Bioenergy,Renewables,3.768
-DNK,Denmark,2023,Coal,Fossil,3.329
-DNK,Denmark,2023,Gas,Fossil,1.936
-DNK,Denmark,2023,Hydro,Renewables,0.014
-DNK,Denmark,2023,Other fossil,Fossil,1.23
-DNK,Denmark,2023,Other renewables,Renewables,0.012
-DNK,Denmark,2023,Solar,Renewables,3.197
-DNK,Denmark,2023,Wind,Renewables,19.28
-DNK,Denmark,2024,Bioenergy,Renewables,4.009
-DNK,Denmark,2024,Coal,Fossil,3.272
-DNK,Denmark,2024,Gas,Fossil,1.857
-DNK,Denmark,2024,Hydro,Renewables,0.016
-DNK,Denmark,2024,Other fossil,Fossil,1.203
-DNK,Denmark,2024,Other renewables,Renewables,0.015
-DNK,Denmark,2024,Solar,Renewables,3.699
-DNK,Denmark,2024,Wind,Renewables,20.437
-DNK,Denmark,2025,Bioenergy,Renewables,4.563
-DNK,Denmark,2025,Coal,Fossil,1.674
-DNK,Denmark,2025,Gas,Fossil,1.054
+DNK,Denmark,2019,Bioenergy,Renewables,4.532
+DNK,Denmark,2019,Coal,Fossil,3.005
+DNK,Denmark,2019,Gas,Fossil,2.206
+DNK,Denmark,2019,Hydro,Renewables,0.017
+DNK,Denmark,2019,Other fossil,Fossil,1.567
+DNK,Denmark,2019,Solar,Renewables,0.966
+DNK,Denmark,2019,Wind,Renewables,16.100
+DNK,Denmark,2020,Bioenergy,Renewables,4.484
+DNK,Denmark,2020,Coal,Fossil,2.775
+DNK,Denmark,2020,Gas,Fossil,1.318
+DNK,Denmark,2020,Hydro,Renewables,0.017
+DNK,Denmark,2020,Other fossil,Fossil,1.535
+DNK,Denmark,2020,Solar,Renewables,1.260
+DNK,Denmark,2020,Wind,Renewables,16.334
+DNK,Denmark,2021,Bioenergy,Renewables,7.043
+DNK,Denmark,2021,Coal,Fossil,3.982
+DNK,Denmark,2021,Gas,Fossil,1.677
+DNK,Denmark,2021,Hydro,Renewables,0.015
+DNK,Denmark,2021,Other fossil,Fossil,1.589
+DNK,Denmark,2021,Solar,Renewables,1.409
+DNK,Denmark,2021,Wind,Renewables,16.090
+DNK,Denmark,2022,Bioenergy,Renewables,5.631
+DNK,Denmark,2022,Coal,Fossil,4.049
+DNK,Denmark,2022,Gas,Fossil,1.172
+DNK,Denmark,2022,Hydro,Renewables,0.015
+DNK,Denmark,2022,Other fossil,Fossil,1.743
+DNK,Denmark,2022,Solar,Renewables,2.384
+DNK,Denmark,2022,Wind,Renewables,19.049
+DNK,Denmark,2023,Bioenergy,Renewables,4.960
+DNK,Denmark,2023,Coal,Fossil,2.292
+DNK,Denmark,2023,Gas,Fossil,1.136
+DNK,Denmark,2023,Hydro,Renewables,0.020
+DNK,Denmark,2023,Other fossil,Fossil,1.462
+DNK,Denmark,2023,Solar,Renewables,3.657
+DNK,Denmark,2023,Wind,Renewables,19.437
+DNK,Denmark,2024,Bioenergy,Renewables,5.691
+DNK,Denmark,2024,Coal,Fossil,1.594
+DNK,Denmark,2024,Gas,Fossil,0.918
+DNK,Denmark,2024,Hydro,Renewables,0.021
+DNK,Denmark,2024,Other fossil,Fossil,1.512
+DNK,Denmark,2024,Solar,Renewables,3.776
+DNK,Denmark,2024,Wind,Renewables,20.565
+DNK,Denmark,2025,Bioenergy,Renewables,5.510
+DNK,Denmark,2025,Coal,Fossil,0.669
+DNK,Denmark,2025,Gas,Fossil,0.817
 DNK,Denmark,2025,Hydro,Renewables,0.013
-DNK,Denmark,2025,Other fossil,Fossil,1.808
-DNK,Denmark,2025,Other renewables,Renewables,0.012
-DNK,Denmark,2025,Solar,Renewables,4.482
-DNK,Denmark,2025,Wind,Renewables,20.161
+DNK,Denmark,2025,Other fossil,Fossil,1.491
+DNK,Denmark,2025,Solar,Renewables,4.497
+DNK,Denmark,2025,Wind,Renewables,19.093
 ECU,Ecuador,2019,Bioenergy,Renewables,0.453
 ECU,Ecuador,2019,Gas,Fossil,1.443
 ECU,Ecuador,2019,Hydro,Renewables,24.642
 ECU,Ecuador,2019,Other fossil,Fossil,5.622
 ECU,Ecuador,2019,Solar,Renewables,0.056
 ECU,Ecuador,2019,Wind,Renewables,0.087
-ECU,Ecuador,2020,Bioenergy,Renewables,0.47
+ECU,Ecuador,2020,Bioenergy,Renewables,0.470
 ECU,Ecuador,2020,Gas,Fossil,1.243
 ECU,Ecuador,2020,Hydro,Renewables,24.333
 ECU,Ecuador,2020,Other fossil,Fossil,5.086
@@ -1129,25 +1122,25 @@ ECU,Ecuador,2022,Gas,Fossil,1.151
 ECU,Ecuador,2022,Hydro,Renewables,24.619
 ECU,Ecuador,2022,Other fossil,Fossil,6.712
 ECU,Ecuador,2022,Solar,Renewables,0.084
-ECU,Ecuador,2022,Wind,Renewables,0.06
+ECU,Ecuador,2022,Wind,Renewables,0.060
 ECU,Ecuador,2023,Bioenergy,Renewables,0.356
 ECU,Ecuador,2023,Gas,Fossil,1.037
 ECU,Ecuador,2023,Hydro,Renewables,25.349
 ECU,Ecuador,2023,Other fossil,Fossil,8.161
 ECU,Ecuador,2023,Solar,Renewables,0.107
-ECU,Ecuador,2023,Wind,Renewables,0.21
+ECU,Ecuador,2023,Wind,Renewables,0.210
 ECU,Ecuador,2024,Bioenergy,Renewables,0.497
 ECU,Ecuador,2024,Gas,Fossil,1.037
 ECU,Ecuador,2024,Hydro,Renewables,22.613
 ECU,Ecuador,2024,Other fossil,Fossil,9.592
-ECU,Ecuador,2024,Solar,Renewables,0.14
+ECU,Ecuador,2024,Solar,Renewables,0.140
 ECU,Ecuador,2024,Wind,Renewables,0.223
 ECU,Ecuador,2025,Bioenergy,Renewables,0.413
-ECU,Ecuador,2025,Gas,Fossil,1.05
+ECU,Ecuador,2025,Gas,Fossil,1.050
 ECU,Ecuador,2025,Hydro,Renewables,28.127
 ECU,Ecuador,2025,Other fossil,Fossil,8.103
 ECU,Ecuador,2025,Solar,Renewables,0.199
-ECU,Ecuador,2025,Wind,Renewables,0.19
+ECU,Ecuador,2025,Wind,Renewables,0.190
 EGY,Egypt,2019,Gas,Fossil,167.572
 EGY,Egypt,2019,Hydro,Renewables,14.525
 EGY,Egypt,2019,Other fossil,Fossil,12.762
@@ -1156,7 +1149,7 @@ EGY,Egypt,2019,Wind,Renewables,4.104
 EGY,Egypt,2020,Bioenergy,Renewables,0.024
 EGY,Egypt,2020,Gas,Fossil,167.678
 EGY,Egypt,2020,Hydro,Renewables,15.049
-EGY,Egypt,2020,Other fossil,Fossil,5.21
+EGY,Egypt,2020,Other fossil,Fossil,5.210
 EGY,Egypt,2020,Solar,Renewables,5.518
 EGY,Egypt,2020,Wind,Renewables,4.723
 EGY,Egypt,2021,Bioenergy,Renewables,0.018
@@ -1190,7 +1183,7 @@ EGY,Egypt,2025,Other fossil,Fossil,24.201
 EGY,Egypt,2025,Solar,Renewables,8.527
 EGY,Egypt,2025,Wind,Renewables,9.831
 ESP,Spain,2019,Bioenergy,Renewables,2.919
-ESP,Spain,2019,Coal,Fossil,11.09
+ESP,Spain,2019,Coal,Fossil,11.090
 ESP,Spain,2019,Gas,Fossil,77.057
 ESP,Spain,2019,Hydro,Renewables,26.703
 ESP,Spain,2019,Nuclear,Nuclear,55.956
@@ -1231,8 +1224,8 @@ ESP,Spain,2023,Gas,Fossil,54.392
 ESP,Spain,2023,Hydro,Renewables,24.242
 ESP,Spain,2023,Nuclear,Nuclear,54.377
 ESP,Spain,2023,Other fossil,Fossil,2.713
-ESP,Spain,2023,Other renewables,Renewables,0.71
-ESP,Spain,2023,Solar,Renewables,44.06
+ESP,Spain,2023,Other renewables,Renewables,0.710
+ESP,Spain,2023,Solar,Renewables,44.060
 ESP,Spain,2023,Wind,Renewables,61.077
 ESP,Spain,2024,Bioenergy,Renewables,3.432
 ESP,Spain,2024,Coal,Fossil,2.978
@@ -1240,7 +1233,7 @@ ESP,Spain,2024,Gas,Fossil,42.422
 ESP,Spain,2024,Hydro,Renewables,31.885
 ESP,Spain,2024,Nuclear,Nuclear,52.328
 ESP,Spain,2024,Other fossil,Fossil,2.352
-ESP,Spain,2024,Other renewables,Renewables,0.66
+ESP,Spain,2024,Other renewables,Renewables,0.660
 ESP,Spain,2024,Solar,Renewables,54.072
 ESP,Spain,2024,Wind,Renewables,58.977
 ESP,Spain,2025,Bioenergy,Renewables,3.677
@@ -1255,10 +1248,10 @@ ESP,Spain,2025,Wind,Renewables,55.578
 EST,Estonia,2019,Bioenergy,Renewables,0.572
 EST,Estonia,2019,Gas,Fossil,0.016
 EST,Estonia,2019,Hydro,Renewables,0.023
-EST,Estonia,2019,Other fossil,Fossil,4.65
+EST,Estonia,2019,Other fossil,Fossil,4.650
 EST,Estonia,2019,Other renewables,Renewables,0.051
 EST,Estonia,2019,Solar,Renewables,0.011
-EST,Estonia,2019,Wind,Renewables,0.71
+EST,Estonia,2019,Wind,Renewables,0.710
 EST,Estonia,2020,Bioenergy,Renewables,0.578
 EST,Estonia,2020,Gas,Fossil,0.024
 EST,Estonia,2020,Hydro,Renewables,0.012
@@ -1268,7 +1261,7 @@ EST,Estonia,2020,Solar,Renewables,0.128
 EST,Estonia,2020,Wind,Renewables,0.882
 EST,Estonia,2021,Bioenergy,Renewables,0.469
 EST,Estonia,2021,Gas,Fossil,0.024
-EST,Estonia,2021,Hydro,Renewables,0.02
+EST,Estonia,2021,Hydro,Renewables,0.020
 EST,Estonia,2021,Other fossil,Fossil,4.284
 EST,Estonia,2021,Other renewables,Renewables,0.037
 EST,Estonia,2021,Solar,Renewables,0.329
@@ -1291,14 +1284,14 @@ EST,Estonia,2024,Bioenergy,Renewables,0.434
 EST,Estonia,2024,Gas,Fossil,0.035
 EST,Estonia,2024,Hydro,Renewables,0.005
 EST,Estonia,2024,Other fossil,Fossil,2.288
-EST,Estonia,2024,Other renewables,Renewables,0.0
+EST,Estonia,2024,Other renewables,Renewables,0.000
 EST,Estonia,2024,Solar,Renewables,1.005
 EST,Estonia,2024,Wind,Renewables,1.161
-EST,Estonia,2025,Bioenergy,Renewables,0.43
+EST,Estonia,2025,Bioenergy,Renewables,0.430
 EST,Estonia,2025,Gas,Fossil,0.035
 EST,Estonia,2025,Hydro,Renewables,0.008
 EST,Estonia,2025,Other fossil,Fossil,1.983
-EST,Estonia,2025,Other renewables,Renewables,0.0
+EST,Estonia,2025,Other renewables,Renewables,0.000
 EST,Estonia,2025,Solar,Renewables,1.099
 EST,Estonia,2025,Wind,Renewables,1.264
 FIN,Finland,2019,Bioenergy,Renewables,11.945
@@ -1314,7 +1307,7 @@ FIN,Finland,2020,Bioenergy,Renewables,9.734
 FIN,Finland,2020,Coal,Fossil,3.023
 FIN,Finland,2020,Gas,Fossil,3.996
 FIN,Finland,2020,Hydro,Renewables,15.619
-FIN,Finland,2020,Nuclear,Nuclear,22.32
+FIN,Finland,2020,Nuclear,Nuclear,22.320
 FIN,Finland,2020,Other fossil,Fossil,3.556
 FIN,Finland,2020,Other renewables,Renewables,0.205
 FIN,Finland,2020,Solar,Renewables,0.309
@@ -1345,15 +1338,15 @@ FIN,Finland,2023,Nuclear,Nuclear,32.676
 FIN,Finland,2023,Other fossil,Fossil,3.044
 FIN,Finland,2023,Other renewables,Renewables,0.016
 FIN,Finland,2023,Solar,Renewables,0.646
-FIN,Finland,2023,Wind,Renewables,14.23
-FIN,Finland,2024,Bioenergy,Renewables,9.38
+FIN,Finland,2023,Wind,Renewables,14.230
+FIN,Finland,2024,Bioenergy,Renewables,9.380
 FIN,Finland,2024,Coal,Fossil,1.065
 FIN,Finland,2024,Gas,Fossil,0.653
 FIN,Finland,2024,Hydro,Renewables,14.148
 FIN,Finland,2024,Nuclear,Nuclear,31.061
 FIN,Finland,2024,Other fossil,Fossil,3.596
-FIN,Finland,2024,Other renewables,Renewables,0.11
-FIN,Finland,2024,Solar,Renewables,0.94
+FIN,Finland,2024,Other renewables,Renewables,0.110
+FIN,Finland,2024,Solar,Renewables,0.940
 FIN,Finland,2024,Wind,Renewables,19.607
 FIN,Finland,2025,Bioenergy,Renewables,9.336
 FIN,Finland,2025,Coal,Fossil,0.383
@@ -1373,13 +1366,13 @@ FRA,France,2019,Other fossil,Fossil,3.383
 FRA,France,2019,Solar,Renewables,11.421
 FRA,France,2019,Wind,Renewables,32.709
 FRA,France,2020,Bioenergy,Renewables,2.918
-FRA,France,2020,Coal,Fossil,1.52
+FRA,France,2020,Coal,Fossil,1.520
 FRA,France,2020,Gas,Fossil,34.514
-FRA,France,2020,Hydro,Renewables,58.97
+FRA,France,2020,Hydro,Renewables,58.970
 FRA,France,2020,Nuclear,Nuclear,334.239
 FRA,France,2020,Other fossil,Fossil,3.277
 FRA,France,2020,Solar,Renewables,12.443
-FRA,France,2020,Wind,Renewables,38.36
+FRA,France,2020,Wind,Renewables,38.360
 FRA,France,2021,Bioenergy,Renewables,3.125
 FRA,France,2021,Coal,Fossil,4.085
 FRA,France,2021,Gas,Fossil,32.465
@@ -1390,7 +1383,7 @@ FRA,France,2021,Solar,Renewables,13.667
 FRA,France,2021,Wind,Renewables,35.184
 FRA,France,2022,Bioenergy,Renewables,3.533
 FRA,France,2022,Coal,Fossil,3.058
-FRA,France,2022,Gas,Fossil,42.29
+FRA,France,2022,Gas,Fossil,42.290
 FRA,France,2022,Hydro,Renewables,43.033
 FRA,France,2022,Nuclear,Nuclear,278.034
 FRA,France,2022,Other fossil,Fossil,3.245
@@ -1402,9 +1395,9 @@ FRA,France,2023,Gas,Fossil,28.017
 FRA,France,2023,Hydro,Renewables,50.692
 FRA,France,2023,Nuclear,Nuclear,318.979
 FRA,France,2023,Other fossil,Fossil,2.508
-FRA,France,2023,Solar,Renewables,21.54
+FRA,France,2023,Solar,Renewables,21.540
 FRA,France,2023,Wind,Renewables,48.399
-FRA,France,2024,Bioenergy,Renewables,3.1
+FRA,France,2024,Bioenergy,Renewables,3.100
 FRA,France,2024,Coal,Fossil,0.603
 FRA,France,2024,Gas,Fossil,17.228
 FRA,France,2024,Hydro,Renewables,63.333
@@ -1415,19 +1408,19 @@ FRA,France,2024,Wind,Renewables,45.871
 FRA,France,2025,Bioenergy,Renewables,2.677
 FRA,France,2025,Coal,Fossil,1.329
 FRA,France,2025,Gas,Fossil,16.358
-FRA,France,2025,Hydro,Renewables,51.63
+FRA,France,2025,Hydro,Renewables,51.630
 FRA,France,2025,Nuclear,Nuclear,371.692
 FRA,France,2025,Other fossil,Fossil,4.059
 FRA,France,2025,Solar,Renewables,30.273
 FRA,France,2025,Wind,Renewables,48.652
-GBR,United Kingdom,2019,Bioenergy,Renewables,31.8
+GBR,United Kingdom,2019,Bioenergy,Renewables,31.800
 GBR,United Kingdom,2019,Coal,Fossil,6.804
 GBR,United Kingdom,2019,Gas,Fossil,130.614
 GBR,United Kingdom,2019,Hydro,Renewables,5.867
 GBR,United Kingdom,2019,Nuclear,Nuclear,52.768
 GBR,United Kingdom,2019,Other fossil,Fossil,0.786
 GBR,United Kingdom,2019,Solar,Renewables,11.629
-GBR,United Kingdom,2019,Wind,Renewables,63.09
+GBR,United Kingdom,2019,Wind,Renewables,63.090
 GBR,United Kingdom,2020,Bioenergy,Renewables,35.566
 GBR,United Kingdom,2020,Coal,Fossil,5.376
 GBR,United Kingdom,2020,Gas,Fossil,109.085
@@ -1439,7 +1432,7 @@ GBR,United Kingdom,2020,Wind,Renewables,74.791
 GBR,United Kingdom,2021,Bioenergy,Renewables,36.921
 GBR,United Kingdom,2021,Coal,Fossil,6.143
 GBR,United Kingdom,2021,Gas,Fossil,120.024
-GBR,United Kingdom,2021,Hydro,Renewables,5.31
+GBR,United Kingdom,2021,Hydro,Renewables,5.310
 GBR,United Kingdom,2021,Nuclear,Nuclear,43.415
 GBR,United Kingdom,2021,Other fossil,Fossil,1.857
 GBR,United Kingdom,2021,Solar,Renewables,11.926
@@ -1469,7 +1462,7 @@ GBR,United Kingdom,2024,Other fossil,Fossil,3.341
 GBR,United Kingdom,2024,Solar,Renewables,14.168
 GBR,United Kingdom,2024,Wind,Renewables,83.001
 GBR,United Kingdom,2025,Bioenergy,Renewables,37.791
-GBR,United Kingdom,2025,Coal,Fossil,0.0
+GBR,United Kingdom,2025,Coal,Fossil,0.000
 GBR,United Kingdom,2025,Gas,Fossil,90.578
 GBR,United Kingdom,2025,Hydro,Renewables,5.279
 GBR,United Kingdom,2025,Nuclear,Nuclear,34.155
@@ -1477,8 +1470,8 @@ GBR,United Kingdom,2025,Other fossil,Fossil,4.672
 GBR,United Kingdom,2025,Solar,Renewables,18.776
 GBR,United Kingdom,2025,Wind,Renewables,85.865
 GEO,Georgia,2019,Gas,Fossil,2.841
-GEO,Georgia,2019,Hydro,Renewables,8.94
-GEO,Georgia,2019,Solar,Renewables,0.01
+GEO,Georgia,2019,Hydro,Renewables,8.940
+GEO,Georgia,2019,Solar,Renewables,0.010
 GEO,Georgia,2019,Wind,Renewables,0.084
 GEO,Georgia,2020,Gas,Fossil,2.819
 GEO,Georgia,2020,Hydro,Renewables,8.249
@@ -1503,57 +1496,57 @@ GEO,Georgia,2024,Wind,Renewables,0.077
 GEO,Georgia,2025,Gas,Fossil,2.768
 GEO,Georgia,2025,Hydro,Renewables,10.986
 GEO,Georgia,2025,Solar,Renewables,0.736
-GEO,Georgia,2025,Wind,Renewables,0.08
-GRC,Greece,2019,Coal,Fossil,10.68
+GEO,Georgia,2025,Wind,Renewables,0.080
+GRC,Greece,2019,Coal,Fossil,10.680
 GRC,Greece,2019,Gas,Fossil,17.304
 GRC,Greece,2019,Hydro,Renewables,2.927
-GRC,Greece,2019,Other fossil,Fossil,0.0
+GRC,Greece,2019,Other fossil,Fossil,0.000
 GRC,Greece,2019,Solar,Renewables,3.603
 GRC,Greece,2019,Wind,Renewables,5.803
 GRC,Greece,2020,Coal,Fossil,5.851
 GRC,Greece,2020,Gas,Fossil,18.912
 GRC,Greece,2020,Hydro,Renewables,2.437
-GRC,Greece,2020,Other fossil,Fossil,0.0
+GRC,Greece,2020,Other fossil,Fossil,0.000
 GRC,Greece,2020,Solar,Renewables,3.973
 GRC,Greece,2020,Wind,Renewables,7.459
 GRC,Greece,2021,Coal,Fossil,5.451
 GRC,Greece,2021,Gas,Fossil,21.994
-GRC,Greece,2021,Hydro,Renewables,4.54
-GRC,Greece,2021,Other fossil,Fossil,0.0
+GRC,Greece,2021,Hydro,Renewables,4.540
+GRC,Greece,2021,Other fossil,Fossil,0.000
 GRC,Greece,2021,Solar,Renewables,4.753
 GRC,Greece,2021,Wind,Renewables,9.008
 GRC,Greece,2022,Coal,Fossil,5.586
-GRC,Greece,2022,Gas,Fossil,19.05
+GRC,Greece,2022,Gas,Fossil,19.050
 GRC,Greece,2022,Hydro,Renewables,3.386
-GRC,Greece,2022,Other fossil,Fossil,0.0
+GRC,Greece,2022,Other fossil,Fossil,0.000
 GRC,Greece,2022,Solar,Renewables,6.269
 GRC,Greece,2022,Wind,Renewables,9.399
 GRC,Greece,2023,Coal,Fossil,4.565
 GRC,Greece,2023,Gas,Fossil,15.571
 GRC,Greece,2023,Hydro,Renewables,3.396
-GRC,Greece,2023,Other fossil,Fossil,0.0
+GRC,Greece,2023,Other fossil,Fossil,0.000
 GRC,Greece,2023,Solar,Renewables,8.636
 GRC,Greece,2023,Wind,Renewables,9.422
 GRC,Greece,2024,Coal,Fossil,3.254
 GRC,Greece,2024,Gas,Fossil,21.104
 GRC,Greece,2024,Hydro,Renewables,2.647
-GRC,Greece,2024,Other fossil,Fossil,0.0
+GRC,Greece,2024,Other fossil,Fossil,0.000
 GRC,Greece,2024,Solar,Renewables,11.368
 GRC,Greece,2024,Wind,Renewables,10.954
 GRC,Greece,2025,Coal,Fossil,2.731
-GRC,Greece,2025,Gas,Fossil,22.89
+GRC,Greece,2025,Gas,Fossil,22.890
 GRC,Greece,2025,Hydro,Renewables,2.496
-GRC,Greece,2025,Other fossil,Fossil,0.0
+GRC,Greece,2025,Other fossil,Fossil,0.000
 GRC,Greece,2025,Solar,Renewables,11.485
 GRC,Greece,2025,Wind,Renewables,10.501
 HRV,Croatia,2019,Bioenergy,Renewables,0.419
-HRV,Croatia,2019,Coal,Fossil,1.49
-HRV,Croatia,2019,Gas,Fossil,2.17
-HRV,Croatia,2019,Hydro,Renewables,5.28
+HRV,Croatia,2019,Coal,Fossil,1.490
+HRV,Croatia,2019,Gas,Fossil,2.170
+HRV,Croatia,2019,Hydro,Renewables,5.280
 HRV,Croatia,2019,Other fossil,Fossil,0.049
 HRV,Croatia,2019,Other renewables,Renewables,0.448
 HRV,Croatia,2019,Solar,Renewables,0.065
-HRV,Croatia,2019,Wind,Renewables,1.46
+HRV,Croatia,2019,Wind,Renewables,1.460
 HRV,Croatia,2020,Bioenergy,Renewables,0.502
 HRV,Croatia,2020,Coal,Fossil,1.113
 HRV,Croatia,2020,Gas,Fossil,2.936
@@ -1562,9 +1555,9 @@ HRV,Croatia,2020,Other fossil,Fossil,0.052
 HRV,Croatia,2020,Other renewables,Renewables,0.466
 HRV,Croatia,2020,Solar,Renewables,0.077
 HRV,Croatia,2020,Wind,Renewables,1.718
-HRV,Croatia,2021,Bioenergy,Renewables,0.58
+HRV,Croatia,2021,Bioenergy,Renewables,0.580
 HRV,Croatia,2021,Coal,Fossil,1.328
-HRV,Croatia,2021,Gas,Fossil,2.65
+HRV,Croatia,2021,Gas,Fossil,2.650
 HRV,Croatia,2021,Hydro,Renewables,6.243
 HRV,Croatia,2021,Other fossil,Fossil,0.062
 HRV,Croatia,2021,Other renewables,Renewables,0.481
@@ -1591,7 +1584,7 @@ HRV,Croatia,2024,Coal,Fossil,0.731
 HRV,Croatia,2024,Gas,Fossil,2.877
 HRV,Croatia,2024,Hydro,Renewables,5.505
 HRV,Croatia,2024,Other fossil,Fossil,0.068
-HRV,Croatia,2024,Other renewables,Renewables,0.28
+HRV,Croatia,2024,Other renewables,Renewables,0.280
 HRV,Croatia,2024,Solar,Renewables,0.848
 HRV,Croatia,2024,Wind,Renewables,2.616
 HRV,Croatia,2025,Bioenergy,Renewables,0.608
@@ -1617,21 +1610,21 @@ HUN,Hungary,2020,Gas,Fossil,8.022
 HUN,Hungary,2020,Hydro,Renewables,0.227
 HUN,Hungary,2020,Nuclear,Nuclear,15.138
 HUN,Hungary,2020,Other fossil,Fossil,0.673
-HUN,Hungary,2020,Other renewables,Renewables,0.12
+HUN,Hungary,2020,Other renewables,Renewables,0.120
 HUN,Hungary,2020,Solar,Renewables,2.359
 HUN,Hungary,2020,Wind,Renewables,0.636
 HUN,Hungary,2021,Bioenergy,Renewables,1.124
-HUN,Hungary,2021,Coal,Fossil,3.03
-HUN,Hungary,2021,Gas,Fossil,8.61
+HUN,Hungary,2021,Coal,Fossil,3.030
+HUN,Hungary,2021,Gas,Fossil,8.610
 HUN,Hungary,2021,Hydro,Renewables,0.177
 HUN,Hungary,2021,Nuclear,Nuclear,15.089
 HUN,Hungary,2021,Other fossil,Fossil,0.763
-HUN,Hungary,2021,Other renewables,Renewables,0.1
+HUN,Hungary,2021,Other renewables,Renewables,0.100
 HUN,Hungary,2021,Solar,Renewables,3.762
 HUN,Hungary,2021,Wind,Renewables,0.642
 HUN,Hungary,2022,Bioenergy,Renewables,1.114
 HUN,Hungary,2022,Coal,Fossil,2.933
-HUN,Hungary,2022,Gas,Fossil,7.82
+HUN,Hungary,2022,Gas,Fossil,7.820
 HUN,Hungary,2022,Hydro,Renewables,0.154
 HUN,Hungary,2022,Nuclear,Nuclear,14.927
 HUN,Hungary,2022,Other fossil,Fossil,0.721
@@ -1639,22 +1632,22 @@ HUN,Hungary,2022,Other renewables,Renewables,0.109
 HUN,Hungary,2022,Solar,Renewables,4.586
 HUN,Hungary,2022,Wind,Renewables,0.585
 HUN,Hungary,2023,Bioenergy,Renewables,0.752
-HUN,Hungary,2023,Coal,Fossil,2.7
+HUN,Hungary,2023,Coal,Fossil,2.700
 HUN,Hungary,2023,Gas,Fossil,6.535
-HUN,Hungary,2023,Hydro,Renewables,0.19
+HUN,Hungary,2023,Hydro,Renewables,0.190
 HUN,Hungary,2023,Nuclear,Nuclear,15.032
 HUN,Hungary,2023,Other fossil,Fossil,0.635
 HUN,Hungary,2023,Other renewables,Renewables,0.059
 HUN,Hungary,2023,Solar,Renewables,6.471
 HUN,Hungary,2023,Wind,Renewables,0.622
-HUN,Hungary,2024,Bioenergy,Renewables,0.92
+HUN,Hungary,2024,Bioenergy,Renewables,0.920
 HUN,Hungary,2024,Coal,Fossil,2.612
 HUN,Hungary,2024,Gas,Fossil,6.401
 HUN,Hungary,2024,Hydro,Renewables,0.199
 HUN,Hungary,2024,Nuclear,Nuclear,15.141
 HUN,Hungary,2024,Other fossil,Fossil,0.613
 HUN,Hungary,2024,Other renewables,Renewables,0.126
-HUN,Hungary,2024,Solar,Renewables,8.88
+HUN,Hungary,2024,Solar,Renewables,8.880
 HUN,Hungary,2024,Wind,Renewables,0.633
 HUN,Hungary,2025,Bioenergy,Renewables,1.492
 HUN,Hungary,2025,Coal,Fossil,1.535
@@ -1662,7 +1655,7 @@ HUN,Hungary,2025,Gas,Fossil,7.428
 HUN,Hungary,2025,Hydro,Renewables,0.218
 HUN,Hungary,2025,Nuclear,Nuclear,15.211
 HUN,Hungary,2025,Other fossil,Fossil,0.558
-HUN,Hungary,2025,Other renewables,Renewables,0.14
+HUN,Hungary,2025,Other renewables,Renewables,0.140
 HUN,Hungary,2025,Solar,Renewables,10.562
 HUN,Hungary,2025,Wind,Renewables,0.565
 IND,India,2019,Bioenergy,Renewables,14.745
@@ -1701,7 +1694,7 @@ IND,India,2022,Other fossil,Fossil,0.177
 IND,India,2022,Other renewables,Renewables,2.503
 IND,India,2022,Solar,Renewables,105.858
 IND,India,2022,Wind,Renewables,70.044
-IND,India,2023,Bioenergy,Renewables,14.93
+IND,India,2023,Bioenergy,Renewables,14.930
 IND,India,2023,Coal,Fossil,1265.108
 IND,India,2023,Gas,Fossil,29.405
 IND,India,2023,Hydro,Renewables,148.822
@@ -1728,35 +1721,35 @@ IND,India,2025,Other fossil,Fossil,0.435
 IND,India,2025,Other renewables,Renewables,2.911
 IND,India,2025,Solar,Renewables,206.101
 IND,India,2025,Wind,Renewables,104.007
-IRL,Ireland,2019,Bioenergy,Renewables,0.0
+IRL,Ireland,2019,Bioenergy,Renewables,0.000
 IRL,Ireland,2019,Coal,Fossil,0.588
 IRL,Ireland,2019,Gas,Fossil,14.834
 IRL,Ireland,2019,Hydro,Renewables,0.853
 IRL,Ireland,2019,Other fossil,Fossil,2.843
-IRL,Ireland,2019,Solar,Renewables,0.0
+IRL,Ireland,2019,Solar,Renewables,0.000
 IRL,Ireland,2019,Wind,Renewables,9.496
-IRL,Ireland,2020,Bioenergy,Renewables,0.0
+IRL,Ireland,2020,Bioenergy,Renewables,0.000
 IRL,Ireland,2020,Coal,Fossil,0.765
-IRL,Ireland,2020,Gas,Fossil,14.96
+IRL,Ireland,2020,Gas,Fossil,14.960
 IRL,Ireland,2020,Hydro,Renewables,0.889
 IRL,Ireland,2020,Other fossil,Fossil,1.999
-IRL,Ireland,2020,Solar,Renewables,0.0
+IRL,Ireland,2020,Solar,Renewables,0.000
 IRL,Ireland,2020,Wind,Renewables,11.071
-IRL,Ireland,2021,Bioenergy,Renewables,0.0
+IRL,Ireland,2021,Bioenergy,Renewables,0.000
 IRL,Ireland,2021,Coal,Fossil,3.298
 IRL,Ireland,2021,Gas,Fossil,13.911
 IRL,Ireland,2021,Hydro,Renewables,0.703
-IRL,Ireland,2021,Other fossil,Fossil,1.93
-IRL,Ireland,2021,Solar,Renewables,0.0
+IRL,Ireland,2021,Other fossil,Fossil,1.930
+IRL,Ireland,2021,Solar,Renewables,0.000
 IRL,Ireland,2021,Wind,Renewables,9.507
-IRL,Ireland,2022,Bioenergy,Renewables,0.0
-IRL,Ireland,2022,Coal,Fossil,2.8
-IRL,Ireland,2022,Gas,Fossil,15.32
-IRL,Ireland,2022,Hydro,Renewables,0.66
+IRL,Ireland,2022,Bioenergy,Renewables,0.000
+IRL,Ireland,2022,Coal,Fossil,2.800
+IRL,Ireland,2022,Gas,Fossil,15.320
+IRL,Ireland,2022,Hydro,Renewables,0.660
 IRL,Ireland,2022,Other fossil,Fossil,1.683
-IRL,Ireland,2022,Solar,Renewables,0.0
+IRL,Ireland,2022,Solar,Renewables,0.000
 IRL,Ireland,2022,Wind,Renewables,10.879
-IRL,Ireland,2023,Bioenergy,Renewables,0.0
+IRL,Ireland,2023,Bioenergy,Renewables,0.000
 IRL,Ireland,2023,Coal,Fossil,1.218
 IRL,Ireland,2023,Gas,Fossil,14.213
 IRL,Ireland,2023,Hydro,Renewables,0.889
@@ -1784,11 +1777,11 @@ ISL,Iceland,2019,Solar,Renewables,0.005
 ISL,Iceland,2019,Wind,Renewables,0.007
 ISL,Iceland,2020,Hydro,Renewables,13.158
 ISL,Iceland,2020,Other fossil,Fossil,0.002
-ISL,Iceland,2020,Other renewables,Renewables,5.96
+ISL,Iceland,2020,Other renewables,Renewables,5.960
 ISL,Iceland,2020,Solar,Renewables,0.006
 ISL,Iceland,2020,Wind,Renewables,0.007
 ISL,Iceland,2021,Hydro,Renewables,13.833
-ISL,Iceland,2021,Other fossil,Fossil,0.0
+ISL,Iceland,2021,Other fossil,Fossil,0.000
 ISL,Iceland,2021,Other renewables,Renewables,5.797
 ISL,Iceland,2021,Solar,Renewables,0.005
 ISL,Iceland,2021,Wind,Renewables,0.007
@@ -1817,7 +1810,7 @@ ITA,Italy,2019,Coal,Fossil,17.061
 ITA,Italy,2019,Gas,Fossil,138.953
 ITA,Italy,2019,Hydro,Renewables,45.578
 ITA,Italy,2019,Other fossil,Fossil,7.097
-ITA,Italy,2019,Other renewables,Renewables,5.69
+ITA,Italy,2019,Other renewables,Renewables,5.690
 ITA,Italy,2019,Solar,Renewables,23.322
 ITA,Italy,2019,Wind,Renewables,20.037
 ITA,Italy,2020,Bioenergy,Renewables,18.014
@@ -1829,7 +1822,7 @@ ITA,Italy,2020,Other renewables,Renewables,5.648
 ITA,Italy,2020,Solar,Renewables,25.544
 ITA,Italy,2020,Wind,Renewables,18.537
 ITA,Italy,2021,Bioenergy,Renewables,17.499
-ITA,Italy,2021,Coal,Fossil,13.15
+ITA,Italy,2021,Coal,Fossil,13.150
 ITA,Italy,2021,Gas,Fossil,134.311
 ITA,Italy,2021,Hydro,Renewables,44.764
 ITA,Italy,2021,Other fossil,Fossil,5.835
@@ -1853,21 +1846,21 @@ ITA,Italy,2023,Other renewables,Renewables,5.348
 ITA,Italy,2023,Solar,Renewables,30.576
 ITA,Italy,2023,Wind,Renewables,23.421
 ITA,Italy,2024,Bioenergy,Renewables,15.063
-ITA,Italy,2024,Coal,Fossil,3.55
-ITA,Italy,2024,Gas,Fossil,109.49
+ITA,Italy,2024,Coal,Fossil,3.550
+ITA,Italy,2024,Gas,Fossil,109.490
 ITA,Italy,2024,Hydro,Renewables,52.485
-ITA,Italy,2024,Other fossil,Fossil,8.81
+ITA,Italy,2024,Other fossil,Fossil,8.810
 ITA,Italy,2024,Other renewables,Renewables,5.271
 ITA,Italy,2024,Solar,Renewables,35.663
 ITA,Italy,2024,Wind,Renewables,22.055
 ITA,Italy,2025,Bioenergy,Renewables,13.422
 ITA,Italy,2025,Coal,Fossil,3.176
-ITA,Italy,2025,Gas,Fossil,116.55
+ITA,Italy,2025,Gas,Fossil,116.550
 ITA,Italy,2025,Hydro,Renewables,41.103
-ITA,Italy,2025,Other fossil,Fossil,4.89
+ITA,Italy,2025,Other fossil,Fossil,4.890
 ITA,Italy,2025,Other renewables,Renewables,5.823
 ITA,Italy,2025,Solar,Renewables,44.315
-ITA,Italy,2025,Wind,Renewables,21.3
+ITA,Italy,2025,Wind,Renewables,21.300
 JPN,Japan,2019,Bioenergy,Renewables,22.586
 JPN,Japan,2019,Coal,Fossil,277.837
 JPN,Japan,2019,Gas,Fossil,363.796
@@ -1888,13 +1881,13 @@ JPN,Japan,2020,Solar,Renewables,69.827
 JPN,Japan,2020,Wind,Renewables,8.529
 JPN,Japan,2021,Bioenergy,Renewables,37.006
 JPN,Japan,2021,Coal,Fossil,279.475
-JPN,Japan,2021,Gas,Fossil,330.17
+JPN,Japan,2021,Gas,Fossil,330.170
 JPN,Japan,2021,Hydro,Renewables,75.775
 JPN,Japan,2021,Nuclear,Nuclear,61.223
 JPN,Japan,2021,Other fossil,Fossil,55.814
 JPN,Japan,2021,Other renewables,Renewables,2.599
 JPN,Japan,2021,Solar,Renewables,78.635
-JPN,Japan,2021,Wind,Renewables,8.94
+JPN,Japan,2021,Wind,Renewables,8.940
 JPN,Japan,2022,Bioenergy,Renewables,44.232
 JPN,Japan,2022,Coal,Fossil,287.087
 JPN,Japan,2022,Gas,Fossil,326.365
@@ -1902,18 +1895,18 @@ JPN,Japan,2022,Hydro,Renewables,70.326
 JPN,Japan,2022,Nuclear,Nuclear,51.773
 JPN,Japan,2022,Other fossil,Fossil,61.218
 JPN,Japan,2022,Other renewables,Renewables,2.639
-JPN,Japan,2022,Solar,Renewables,85.08
+JPN,Japan,2022,Solar,Renewables,85.080
 JPN,Japan,2022,Wind,Renewables,9.061
 JPN,Japan,2023,Bioenergy,Renewables,52.315
 JPN,Japan,2023,Coal,Fossil,264.317
-JPN,Japan,2023,Gas,Fossil,297.28
-JPN,Japan,2023,Hydro,Renewables,69.21
+JPN,Japan,2023,Gas,Fossil,297.280
+JPN,Japan,2023,Hydro,Renewables,69.210
 JPN,Japan,2023,Nuclear,Nuclear,77.462
 JPN,Japan,2023,Other fossil,Fossil,49.525
 JPN,Japan,2023,Other renewables,Renewables,2.852
 JPN,Japan,2023,Solar,Renewables,91.815
 JPN,Japan,2023,Wind,Renewables,10.054
-JPN,Japan,2024,Bioenergy,Renewables,54.94
+JPN,Japan,2024,Bioenergy,Renewables,54.940
 JPN,Japan,2024,Coal,Fossil,264.858
 JPN,Japan,2024,Gas,Fossil,297.684
 JPN,Japan,2024,Hydro,Renewables,72.961
@@ -1931,7 +1924,7 @@ JPN,Japan,2025,Other fossil,Fossil,43.413
 JPN,Japan,2025,Other renewables,Renewables,2.974
 JPN,Japan,2025,Solar,Renewables,95.584
 JPN,Japan,2025,Wind,Renewables,12.477
-KAZ,Kazakhstan,2019,Bioenergy,Renewables,0.0
+KAZ,Kazakhstan,2019,Bioenergy,Renewables,0.000
 KAZ,Kazakhstan,2019,Coal,Fossil,74.643
 KAZ,Kazakhstan,2019,Gas,Fossil,19.479
 KAZ,Kazakhstan,2019,Hydro,Renewables,9.985
@@ -1945,41 +1938,41 @@ KAZ,Kazakhstan,2020,Hydro,Renewables,9.547
 KAZ,Kazakhstan,2020,Other fossil,Fossil,0.829
 KAZ,Kazakhstan,2020,Solar,Renewables,1.314
 KAZ,Kazakhstan,2020,Wind,Renewables,1.092
-KAZ,Kazakhstan,2021,Bioenergy,Renewables,0.0
-KAZ,Kazakhstan,2021,Coal,Fossil,72.88
+KAZ,Kazakhstan,2021,Bioenergy,Renewables,0.000
+KAZ,Kazakhstan,2021,Coal,Fossil,72.880
 KAZ,Kazakhstan,2021,Gas,Fossil,25.504
 KAZ,Kazakhstan,2021,Hydro,Renewables,9.187
 KAZ,Kazakhstan,2021,Other fossil,Fossil,3.484
 KAZ,Kazakhstan,2021,Solar,Renewables,1.787
 KAZ,Kazakhstan,2021,Wind,Renewables,1.757
-KAZ,Kazakhstan,2022,Bioenergy,Renewables,0.0
+KAZ,Kazakhstan,2022,Bioenergy,Renewables,0.000
 KAZ,Kazakhstan,2022,Coal,Fossil,71.853
 KAZ,Kazakhstan,2022,Gas,Fossil,27.031
 KAZ,Kazakhstan,2022,Hydro,Renewables,9.184
 KAZ,Kazakhstan,2022,Other fossil,Fossil,0.677
 KAZ,Kazakhstan,2022,Solar,Renewables,1.926
 KAZ,Kazakhstan,2022,Wind,Renewables,2.364
-KAZ,Kazakhstan,2023,Bioenergy,Renewables,0.0
+KAZ,Kazakhstan,2023,Bioenergy,Renewables,0.000
 KAZ,Kazakhstan,2023,Coal,Fossil,68.504
-KAZ,Kazakhstan,2023,Gas,Fossil,29.37
+KAZ,Kazakhstan,2023,Gas,Fossil,29.370
 KAZ,Kazakhstan,2023,Hydro,Renewables,8.749
 KAZ,Kazakhstan,2023,Other fossil,Fossil,0.509
 KAZ,Kazakhstan,2023,Solar,Renewables,2.065
 KAZ,Kazakhstan,2023,Wind,Renewables,3.805
-KAZ,Kazakhstan,2024,Bioenergy,Renewables,0.0
+KAZ,Kazakhstan,2024,Bioenergy,Renewables,0.000
 KAZ,Kazakhstan,2024,Coal,Fossil,68.885
 KAZ,Kazakhstan,2024,Gas,Fossil,30.905
 KAZ,Kazakhstan,2024,Hydro,Renewables,11.223
 KAZ,Kazakhstan,2024,Other fossil,Fossil,0.508
 KAZ,Kazakhstan,2024,Solar,Renewables,2.077
 KAZ,Kazakhstan,2024,Wind,Renewables,4.497
-KAZ,Kazakhstan,2025,Bioenergy,Renewables,0.0
+KAZ,Kazakhstan,2025,Bioenergy,Renewables,0.000
 KAZ,Kazakhstan,2025,Coal,Fossil,71.437
 KAZ,Kazakhstan,2025,Gas,Fossil,33.178
 KAZ,Kazakhstan,2025,Hydro,Renewables,10.492
 KAZ,Kazakhstan,2025,Other fossil,Fossil,0.524
 KAZ,Kazakhstan,2025,Solar,Renewables,2.282
-KAZ,Kazakhstan,2025,Wind,Renewables,5.4
+KAZ,Kazakhstan,2025,Wind,Renewables,5.400
 KEN,Kenya,2019,Bioenergy,Renewables,0.144
 KEN,Kenya,2019,Hydro,Renewables,3.205
 KEN,Kenya,2019,Other fossil,Fossil,1.169
@@ -1987,9 +1980,9 @@ KEN,Kenya,2019,Other renewables,Renewables,5.233
 KEN,Kenya,2019,Solar,Renewables,0.339
 KEN,Kenya,2019,Wind,Renewables,1.562
 KEN,Kenya,2020,Bioenergy,Renewables,0.093
-KEN,Kenya,2020,Hydro,Renewables,4.24
+KEN,Kenya,2020,Hydro,Renewables,4.240
 KEN,Kenya,2020,Other fossil,Fossil,0.662
-KEN,Kenya,2020,Other renewables,Renewables,5.06
+KEN,Kenya,2020,Other renewables,Renewables,5.060
 KEN,Kenya,2020,Solar,Renewables,0.483
 KEN,Kenya,2020,Wind,Renewables,1.332
 KEN,Kenya,2021,Bioenergy,Renewables,0.168
@@ -2013,71 +2006,71 @@ KEN,Kenya,2023,Wind,Renewables,2.007
 KEN,Kenya,2024,Bioenergy,Renewables,0.266
 KEN,Kenya,2024,Hydro,Renewables,3.631
 KEN,Kenya,2024,Other fossil,Fossil,0.864
-KEN,Kenya,2024,Other renewables,Renewables,5.54
-KEN,Kenya,2024,Solar,Renewables,1.53
+KEN,Kenya,2024,Other renewables,Renewables,5.540
+KEN,Kenya,2024,Solar,Renewables,1.530
 KEN,Kenya,2024,Wind,Renewables,1.797
 KEN,Kenya,2025,Bioenergy,Renewables,0.348
 KEN,Kenya,2025,Hydro,Renewables,3.463
 KEN,Kenya,2025,Other fossil,Fossil,1.132
-KEN,Kenya,2025,Other renewables,Renewables,5.98
+KEN,Kenya,2025,Other renewables,Renewables,5.980
 KEN,Kenya,2025,Solar,Renewables,1.929
 KEN,Kenya,2025,Wind,Renewables,1.948
-KGZ,Kyrgyzstan,2019,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2019,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2019,Coal,Fossil,1.103
 KGZ,Kyrgyzstan,2019,Gas,Fossil,0.086
 KGZ,Kyrgyzstan,2019,Hydro,Renewables,13.656
-KGZ,Kyrgyzstan,2019,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2019,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2019,Other fossil,Fossil,0.034
-KGZ,Kyrgyzstan,2019,Solar,Renewables,0.0
-KGZ,Kyrgyzstan,2019,Wind,Renewables,0.0
-KGZ,Kyrgyzstan,2020,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2019,Solar,Renewables,0.000
+KGZ,Kyrgyzstan,2019,Wind,Renewables,0.000
+KGZ,Kyrgyzstan,2020,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2020,Coal,Fossil,1.261
 KGZ,Kyrgyzstan,2020,Gas,Fossil,0.084
 KGZ,Kyrgyzstan,2020,Hydro,Renewables,13.784
-KGZ,Kyrgyzstan,2020,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2020,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2020,Other fossil,Fossil,0.052
-KGZ,Kyrgyzstan,2020,Solar,Renewables,0.0
-KGZ,Kyrgyzstan,2020,Wind,Renewables,0.0
-KGZ,Kyrgyzstan,2021,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2020,Solar,Renewables,0.000
+KGZ,Kyrgyzstan,2020,Wind,Renewables,0.000
+KGZ,Kyrgyzstan,2021,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2021,Coal,Fossil,1.882
 KGZ,Kyrgyzstan,2021,Gas,Fossil,0.158
 KGZ,Kyrgyzstan,2021,Hydro,Renewables,12.948
-KGZ,Kyrgyzstan,2021,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2021,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2021,Other fossil,Fossil,0.064
-KGZ,Kyrgyzstan,2021,Solar,Renewables,0.0
-KGZ,Kyrgyzstan,2021,Wind,Renewables,0.0
-KGZ,Kyrgyzstan,2022,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2021,Solar,Renewables,0.000
+KGZ,Kyrgyzstan,2021,Wind,Renewables,0.000
+KGZ,Kyrgyzstan,2022,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2022,Coal,Fossil,1.619
 KGZ,Kyrgyzstan,2022,Gas,Fossil,0.106
 KGZ,Kyrgyzstan,2022,Hydro,Renewables,11.969
-KGZ,Kyrgyzstan,2022,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2022,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2022,Other fossil,Fossil,0.062
-KGZ,Kyrgyzstan,2022,Solar,Renewables,0.0
-KGZ,Kyrgyzstan,2022,Wind,Renewables,0.0
-KGZ,Kyrgyzstan,2023,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2022,Solar,Renewables,0.000
+KGZ,Kyrgyzstan,2022,Wind,Renewables,0.000
+KGZ,Kyrgyzstan,2023,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2023,Coal,Fossil,1.462
 KGZ,Kyrgyzstan,2023,Gas,Fossil,0.186
 KGZ,Kyrgyzstan,2023,Hydro,Renewables,11.115
-KGZ,Kyrgyzstan,2023,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2023,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2023,Other fossil,Fossil,0.096
 KGZ,Kyrgyzstan,2023,Solar,Renewables,0.008
-KGZ,Kyrgyzstan,2023,Wind,Renewables,0.0
-KGZ,Kyrgyzstan,2024,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2023,Wind,Renewables,0.000
+KGZ,Kyrgyzstan,2024,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2024,Coal,Fossil,2.196
-KGZ,Kyrgyzstan,2024,Gas,Fossil,0.28
+KGZ,Kyrgyzstan,2024,Gas,Fossil,0.280
 KGZ,Kyrgyzstan,2024,Hydro,Renewables,13.733
-KGZ,Kyrgyzstan,2024,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2024,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2024,Other fossil,Fossil,0.285
 KGZ,Kyrgyzstan,2024,Solar,Renewables,0.032
-KGZ,Kyrgyzstan,2024,Wind,Renewables,0.0
-KGZ,Kyrgyzstan,2025,Bioenergy,Renewables,0.0
+KGZ,Kyrgyzstan,2024,Wind,Renewables,0.000
+KGZ,Kyrgyzstan,2025,Bioenergy,Renewables,0.000
 KGZ,Kyrgyzstan,2025,Coal,Fossil,1.394
 KGZ,Kyrgyzstan,2025,Gas,Fossil,0.182
 KGZ,Kyrgyzstan,2025,Hydro,Renewables,11.743
-KGZ,Kyrgyzstan,2025,Nuclear,Nuclear,0.0
+KGZ,Kyrgyzstan,2025,Nuclear,Nuclear,0.000
 KGZ,Kyrgyzstan,2025,Other fossil,Fossil,0.094
 KGZ,Kyrgyzstan,2025,Solar,Renewables,0.078
-KGZ,Kyrgyzstan,2025,Wind,Renewables,0.0
+KGZ,Kyrgyzstan,2025,Wind,Renewables,0.000
 KOR,South Korea,2019,Bioenergy,Renewables,7.738
 KOR,South Korea,2019,Coal,Fossil,225.582
 KOR,South Korea,2019,Gas,Fossil,145.123
@@ -2088,27 +2081,27 @@ KOR,South Korea,2019,Other renewables,Renewables,0.476
 KOR,South Korea,2019,Solar,Renewables,11.709
 KOR,South Korea,2019,Wind,Renewables,2.655
 KOR,South Korea,2020,Bioenergy,Renewables,6.554
-KOR,South Korea,2020,Coal,Fossil,196.28
+KOR,South Korea,2020,Coal,Fossil,196.280
 KOR,South Korea,2020,Gas,Fossil,149.266
 KOR,South Korea,2020,Hydro,Renewables,3.991
 KOR,South Korea,2020,Nuclear,Nuclear,160.183
 KOR,South Korea,2020,Other fossil,Fossil,12.427
 KOR,South Korea,2020,Other renewables,Renewables,0.457
-KOR,South Korea,2020,Solar,Renewables,16.36
+KOR,South Korea,2020,Solar,Renewables,16.360
 KOR,South Korea,2020,Wind,Renewables,3.133
 KOR,South Korea,2021,Bioenergy,Renewables,7.857
-KOR,South Korea,2021,Coal,Fossil,197.6
+KOR,South Korea,2021,Coal,Fossil,197.600
 KOR,South Korea,2021,Gas,Fossil,172.929
 KOR,South Korea,2021,Hydro,Renewables,3.053
 KOR,South Korea,2021,Nuclear,Nuclear,158.015
-KOR,South Korea,2021,Other fossil,Fossil,7.86
+KOR,South Korea,2021,Other fossil,Fossil,7.860
 KOR,South Korea,2021,Other renewables,Renewables,0.455
 KOR,South Korea,2021,Solar,Renewables,21.811
 KOR,South Korea,2021,Wind,Renewables,3.167
 KOR,South Korea,2022,Bioenergy,Renewables,11.441
-KOR,South Korea,2022,Coal,Fossil,193.19
+KOR,South Korea,2022,Coal,Fossil,193.190
 KOR,South Korea,2022,Gas,Fossil,168.957
-KOR,South Korea,2022,Hydro,Renewables,3.54
+KOR,South Korea,2022,Hydro,Renewables,3.540
 KOR,South Korea,2022,Nuclear,Nuclear,176.056
 KOR,South Korea,2022,Other fossil,Fossil,6.578
 KOR,South Korea,2022,Other renewables,Renewables,0.424
@@ -2131,7 +2124,7 @@ KOR,South Korea,2024,Nuclear,Nuclear,188.756
 KOR,South Korea,2024,Other fossil,Fossil,6.739
 KOR,South Korea,2024,Other renewables,Renewables,0.679
 KOR,South Korea,2024,Solar,Renewables,32.721
-KOR,South Korea,2024,Wind,Renewables,3.37
+KOR,South Korea,2024,Wind,Renewables,3.370
 KOR,South Korea,2025,Bioenergy,Renewables,11.853
 KOR,South Korea,2025,Coal,Fossil,170.967
 KOR,South Korea,2025,Gas,Fossil,170.947
@@ -2139,9 +2132,9 @@ KOR,South Korea,2025,Hydro,Renewables,3.805
 KOR,South Korea,2025,Nuclear,Nuclear,184.674
 KOR,South Korea,2025,Other fossil,Fossil,5.922
 KOR,South Korea,2025,Other renewables,Renewables,0.889
-KOR,South Korea,2025,Solar,Renewables,37.8
+KOR,South Korea,2025,Solar,Renewables,37.800
 KOR,South Korea,2025,Wind,Renewables,3.664
-LKA,Sri Lanka,2019,Bioenergy,Renewables,0.0
+LKA,Sri Lanka,2019,Bioenergy,Renewables,0.000
 LKA,Sri Lanka,2019,Coal,Fossil,5.359
 LKA,Sri Lanka,2019,Hydro,Renewables,3.783
 LKA,Sri Lanka,2019,Other fossil,Fossil,5.015
@@ -2155,10 +2148,10 @@ LKA,Sri Lanka,2020,Solar,Renewables,0.889
 LKA,Sri Lanka,2020,Wind,Renewables,0.766
 LKA,Sri Lanka,2021,Bioenergy,Renewables,0.359
 LKA,Sri Lanka,2021,Coal,Fossil,5.517
-LKA,Sri Lanka,2021,Hydro,Renewables,5.64
+LKA,Sri Lanka,2021,Hydro,Renewables,5.640
 LKA,Sri Lanka,2021,Other fossil,Fossil,2.635
 LKA,Sri Lanka,2021,Solar,Renewables,1.155
-LKA,Sri Lanka,2021,Wind,Renewables,1.41
+LKA,Sri Lanka,2021,Wind,Renewables,1.410
 LKA,Sri Lanka,2022,Bioenergy,Renewables,0.209
 LKA,Sri Lanka,2022,Coal,Fossil,5.174
 LKA,Sri Lanka,2022,Hydro,Renewables,5.304
@@ -2170,7 +2163,7 @@ LKA,Sri Lanka,2023,Coal,Fossil,4.646
 LKA,Sri Lanka,2023,Hydro,Renewables,4.573
 LKA,Sri Lanka,2023,Other fossil,Fossil,3.135
 LKA,Sri Lanka,2023,Solar,Renewables,1.486
-LKA,Sri Lanka,2023,Wind,Renewables,1.52
+LKA,Sri Lanka,2023,Wind,Renewables,1.520
 LKA,Sri Lanka,2024,Bioenergy,Renewables,0.283
 LKA,Sri Lanka,2024,Coal,Fossil,5.482
 LKA,Sri Lanka,2024,Hydro,Renewables,5.426
@@ -2187,24 +2180,24 @@ LTU,Lithuania,2019,Bioenergy,Renewables,0.409
 LTU,Lithuania,2019,Gas,Fossil,0.401
 LTU,Lithuania,2019,Hydro,Renewables,0.364
 LTU,Lithuania,2019,Other fossil,Fossil,0.304
-LTU,Lithuania,2019,Solar,Renewables,0.08
+LTU,Lithuania,2019,Solar,Renewables,0.080
 LTU,Lithuania,2019,Wind,Renewables,1.418
 LTU,Lithuania,2020,Bioenergy,Renewables,0.406
 LTU,Lithuania,2020,Gas,Fossil,1.532
-LTU,Lithuania,2020,Hydro,Renewables,0.26
-LTU,Lithuania,2020,Other fossil,Fossil,0.29
+LTU,Lithuania,2020,Hydro,Renewables,0.260
+LTU,Lithuania,2020,Other fossil,Fossil,0.290
 LTU,Lithuania,2020,Solar,Renewables,0.073
 LTU,Lithuania,2020,Wind,Renewables,1.506
 LTU,Lithuania,2021,Bioenergy,Renewables,0.401
-LTU,Lithuania,2021,Gas,Fossil,1.11
+LTU,Lithuania,2021,Gas,Fossil,1.110
 LTU,Lithuania,2021,Hydro,Renewables,0.328
 LTU,Lithuania,2021,Other fossil,Fossil,0.279
 LTU,Lithuania,2021,Solar,Renewables,0.126
 LTU,Lithuania,2021,Wind,Renewables,1.251
 LTU,Lithuania,2022,Bioenergy,Renewables,0.366
-LTU,Lithuania,2022,Gas,Fossil,0.5
+LTU,Lithuania,2022,Gas,Fossil,0.500
 LTU,Lithuania,2022,Hydro,Renewables,0.396
-LTU,Lithuania,2022,Other fossil,Fossil,0.41
+LTU,Lithuania,2022,Other fossil,Fossil,0.410
 LTU,Lithuania,2022,Solar,Renewables,0.351
 LTU,Lithuania,2022,Wind,Renewables,1.473
 LTU,Lithuania,2023,Bioenergy,Renewables,0.285
@@ -2219,7 +2212,7 @@ LTU,Lithuania,2024,Hydro,Renewables,0.379
 LTU,Lithuania,2024,Other fossil,Fossil,0.965
 LTU,Lithuania,2024,Solar,Renewables,1.394
 LTU,Lithuania,2024,Wind,Renewables,3.286
-LTU,Lithuania,2025,Bioenergy,Renewables,0.17
+LTU,Lithuania,2025,Bioenergy,Renewables,0.170
 LTU,Lithuania,2025,Gas,Fossil,1.436
 LTU,Lithuania,2025,Hydro,Renewables,0.283
 LTU,Lithuania,2025,Other fossil,Fossil,1.164
@@ -2232,7 +2225,7 @@ LUX,Luxembourg,2019,Other fossil,Fossil,0.115
 LUX,Luxembourg,2019,Solar,Renewables,0.136
 LUX,Luxembourg,2019,Wind,Renewables,0.282
 LUX,Luxembourg,2020,Bioenergy,Renewables,0.272
-LUX,Luxembourg,2020,Gas,Fossil,0.22
+LUX,Luxembourg,2020,Gas,Fossil,0.220
 LUX,Luxembourg,2020,Hydro,Renewables,0.079
 LUX,Luxembourg,2020,Other fossil,Fossil,0.094
 LUX,Luxembourg,2020,Solar,Renewables,0.165
@@ -2248,7 +2241,7 @@ LUX,Luxembourg,2022,Gas,Fossil,0.135
 LUX,Luxembourg,2022,Hydro,Renewables,0.057
 LUX,Luxembourg,2022,Other fossil,Fossil,0.092
 LUX,Luxembourg,2022,Solar,Renewables,0.288
-LUX,Luxembourg,2022,Wind,Renewables,0.31
+LUX,Luxembourg,2022,Wind,Renewables,0.310
 LUX,Luxembourg,2023,Bioenergy,Renewables,0.173
 LUX,Luxembourg,2023,Gas,Fossil,0.083
 LUX,Luxembourg,2023,Hydro,Renewables,0.077
@@ -2261,16 +2254,16 @@ LUX,Luxembourg,2024,Hydro,Renewables,0.103
 LUX,Luxembourg,2024,Other fossil,Fossil,0.093
 LUX,Luxembourg,2024,Solar,Renewables,0.408
 LUX,Luxembourg,2024,Wind,Renewables,0.467
-LUX,Luxembourg,2025,Bioenergy,Renewables,0.23
-LUX,Luxembourg,2025,Gas,Fossil,0.06
+LUX,Luxembourg,2025,Bioenergy,Renewables,0.230
+LUX,Luxembourg,2025,Gas,Fossil,0.060
 LUX,Luxembourg,2025,Hydro,Renewables,0.071
 LUX,Luxembourg,2025,Other fossil,Fossil,0.094
 LUX,Luxembourg,2025,Solar,Renewables,0.661
 LUX,Luxembourg,2025,Wind,Renewables,0.464
 LVA,Latvia,2019,Bioenergy,Renewables,0.596
 LVA,Latvia,2019,Gas,Fossil,2.764
-LVA,Latvia,2019,Hydro,Renewables,2.04
-LVA,Latvia,2019,Other fossil,Fossil,0.62
+LVA,Latvia,2019,Hydro,Renewables,2.040
+LVA,Latvia,2019,Other fossil,Fossil,0.620
 LVA,Latvia,2019,Wind,Renewables,0.131
 LVA,Latvia,2020,Bioenergy,Renewables,0.528
 LVA,Latvia,2020,Gas,Fossil,1.693
@@ -2290,24 +2283,24 @@ LVA,Latvia,2022,Solar,Renewables,0.029
 LVA,Latvia,2022,Wind,Renewables,0.171
 LVA,Latvia,2023,Bioenergy,Renewables,0.223
 LVA,Latvia,2023,Gas,Fossil,1.354
-LVA,Latvia,2023,Hydro,Renewables,3.71
+LVA,Latvia,2023,Hydro,Renewables,3.710
 LVA,Latvia,2023,Other fossil,Fossil,0.151
 LVA,Latvia,2023,Solar,Renewables,0.127
 LVA,Latvia,2023,Wind,Renewables,0.253
-LVA,Latvia,2024,Bioenergy,Renewables,0.44
+LVA,Latvia,2024,Bioenergy,Renewables,0.440
 LVA,Latvia,2024,Gas,Fossil,1.604
 LVA,Latvia,2024,Hydro,Renewables,3.191
-LVA,Latvia,2024,Other fossil,Fossil,0.0
+LVA,Latvia,2024,Other fossil,Fossil,0.000
 LVA,Latvia,2024,Solar,Renewables,0.399
 LVA,Latvia,2024,Wind,Renewables,0.274
 LVA,Latvia,2025,Bioenergy,Renewables,0.396
 LVA,Latvia,2025,Gas,Fossil,1.572
 LVA,Latvia,2025,Hydro,Renewables,2.942
-LVA,Latvia,2025,Other fossil,Fossil,0.0
+LVA,Latvia,2025,Other fossil,Fossil,0.000
 LVA,Latvia,2025,Solar,Renewables,0.679
 LVA,Latvia,2025,Wind,Renewables,0.199
 MAR,Morocco,2019,Coal,Fossil,24.867
-MAR,Morocco,2019,Gas,Fossil,3.69
+MAR,Morocco,2019,Gas,Fossil,3.690
 MAR,Morocco,2019,Hydro,Renewables,1.653
 MAR,Morocco,2019,Other fossil,Fossil,0.691
 MAR,Morocco,2019,Solar,Renewables,2.087
@@ -2315,20 +2308,20 @@ MAR,Morocco,2019,Wind,Renewables,4.556
 MAR,Morocco,2020,Coal,Fossil,25.022
 MAR,Morocco,2020,Gas,Fossil,2.864
 MAR,Morocco,2020,Hydro,Renewables,1.288
-MAR,Morocco,2020,Other fossil,Fossil,0.6
+MAR,Morocco,2020,Other fossil,Fossil,0.600
 MAR,Morocco,2020,Solar,Renewables,2.109
 MAR,Morocco,2020,Wind,Renewables,4.517
 MAR,Morocco,2021,Coal,Fossil,25.761
-MAR,Morocco,2021,Gas,Fossil,3.48
+MAR,Morocco,2021,Gas,Fossil,3.480
 MAR,Morocco,2021,Hydro,Renewables,1.211
 MAR,Morocco,2021,Other fossil,Fossil,0.684
-MAR,Morocco,2021,Solar,Renewables,2.58
-MAR,Morocco,2021,Wind,Renewables,5.07
+MAR,Morocco,2021,Solar,Renewables,2.580
+MAR,Morocco,2021,Wind,Renewables,5.070
 MAR,Morocco,2022,Coal,Fossil,26.963
 MAR,Morocco,2022,Gas,Fossil,2.108
 MAR,Morocco,2022,Hydro,Renewables,0.679
 MAR,Morocco,2022,Other fossil,Fossil,0.869
-MAR,Morocco,2022,Solar,Renewables,2.42
+MAR,Morocco,2022,Solar,Renewables,2.420
 MAR,Morocco,2022,Wind,Renewables,5.291
 MAR,Morocco,2023,Coal,Fossil,25.291
 MAR,Morocco,2023,Gas,Fossil,3.499
@@ -2336,17 +2329,17 @@ MAR,Morocco,2023,Hydro,Renewables,0.516
 MAR,Morocco,2023,Other fossil,Fossil,0.793
 MAR,Morocco,2023,Solar,Renewables,3.505
 MAR,Morocco,2023,Wind,Renewables,6.474
-MAR,Morocco,2024,Coal,Fossil,24.16
+MAR,Morocco,2024,Coal,Fossil,24.160
 MAR,Morocco,2024,Gas,Fossil,3.662
 MAR,Morocco,2024,Hydro,Renewables,0.686
 MAR,Morocco,2024,Other fossil,Fossil,0.782
 MAR,Morocco,2024,Solar,Renewables,3.608
 MAR,Morocco,2024,Wind,Renewables,9.254
 MAR,Morocco,2025,Coal,Fossil,25.519
-MAR,Morocco,2025,Gas,Fossil,4.12
+MAR,Morocco,2025,Gas,Fossil,4.120
 MAR,Morocco,2025,Hydro,Renewables,0.798
 MAR,Morocco,2025,Other fossil,Fossil,0.813
-MAR,Morocco,2025,Solar,Renewables,4.74
+MAR,Morocco,2025,Solar,Renewables,4.740
 MAR,Morocco,2025,Wind,Renewables,8.882
 MEX,Mexico,2019,Bioenergy,Renewables,0.107
 MEX,Mexico,2019,Coal,Fossil,24.295
@@ -2373,7 +2366,7 @@ MEX,Mexico,2021,Hydro,Renewables,34.719
 MEX,Mexico,2021,Nuclear,Nuclear,11.605
 MEX,Mexico,2021,Other fossil,Fossil,47.745
 MEX,Mexico,2021,Other renewables,Renewables,4.205
-MEX,Mexico,2021,Solar,Renewables,17.43
+MEX,Mexico,2021,Solar,Renewables,17.430
 MEX,Mexico,2021,Wind,Renewables,21.076
 MEX,Mexico,2022,Bioenergy,Renewables,0.095
 MEX,Mexico,2022,Coal,Fossil,23.016
@@ -2393,7 +2386,7 @@ MEX,Mexico,2023,Other fossil,Fossil,30.095
 MEX,Mexico,2023,Other renewables,Renewables,4.113
 MEX,Mexico,2023,Solar,Renewables,21.989
 MEX,Mexico,2023,Wind,Renewables,20.701
-MEX,Mexico,2024,Bioenergy,Renewables,0.1
+MEX,Mexico,2024,Bioenergy,Renewables,0.100
 MEX,Mexico,2024,Coal,Fossil,27.511
 MEX,Mexico,2024,Gas,Fossil,217.798
 MEX,Mexico,2024,Hydro,Renewables,23.805
@@ -2413,149 +2406,149 @@ MEX,Mexico,2025,Solar,Renewables,27.279
 MEX,Mexico,2025,Wind,Renewables,21.626
 MKD,North Macedonia,2019,Bioenergy,Renewables,0.057
 MKD,North Macedonia,2019,Coal,Fossil,3.241
-MKD,North Macedonia,2019,Gas,Fossil,0.93
+MKD,North Macedonia,2019,Gas,Fossil,0.930
 MKD,North Macedonia,2019,Hydro,Renewables,1.156
-MKD,North Macedonia,2019,Nuclear,Nuclear,0.0
-MKD,North Macedonia,2019,Other fossil,Fossil,0.0
-MKD,North Macedonia,2019,Other renewables,Renewables,0.0
+MKD,North Macedonia,2019,Nuclear,Nuclear,0.000
+MKD,North Macedonia,2019,Other fossil,Fossil,0.000
+MKD,North Macedonia,2019,Other renewables,Renewables,0.000
 MKD,North Macedonia,2019,Solar,Renewables,0.027
 MKD,North Macedonia,2019,Wind,Renewables,0.101
 MKD,North Macedonia,2020,Bioenergy,Renewables,0.058
 MKD,North Macedonia,2020,Coal,Fossil,2.453
 MKD,North Macedonia,2020,Gas,Fossil,1.112
 MKD,North Macedonia,2020,Hydro,Renewables,1.272
-MKD,North Macedonia,2020,Nuclear,Nuclear,0.0
-MKD,North Macedonia,2020,Other fossil,Fossil,0.0
-MKD,North Macedonia,2020,Other renewables,Renewables,0.0
+MKD,North Macedonia,2020,Nuclear,Nuclear,0.000
+MKD,North Macedonia,2020,Other fossil,Fossil,0.000
+MKD,North Macedonia,2020,Other renewables,Renewables,0.000
 MKD,North Macedonia,2020,Solar,Renewables,0.035
 MKD,North Macedonia,2020,Wind,Renewables,0.116
 MKD,North Macedonia,2021,Bioenergy,Renewables,0.054
 MKD,North Macedonia,2021,Coal,Fossil,2.037
 MKD,North Macedonia,2021,Gas,Fossil,1.528
 MKD,North Macedonia,2021,Hydro,Renewables,1.445
-MKD,North Macedonia,2021,Nuclear,Nuclear,0.0
-MKD,North Macedonia,2021,Other fossil,Fossil,0.0
-MKD,North Macedonia,2021,Other renewables,Renewables,0.0
+MKD,North Macedonia,2021,Nuclear,Nuclear,0.000
+MKD,North Macedonia,2021,Other fossil,Fossil,0.000
+MKD,North Macedonia,2021,Other renewables,Renewables,0.000
 MKD,North Macedonia,2021,Solar,Renewables,0.055
 MKD,North Macedonia,2021,Wind,Renewables,0.103
-MKD,North Macedonia,2022,Bioenergy,Renewables,0.05
+MKD,North Macedonia,2022,Bioenergy,Renewables,0.050
 MKD,North Macedonia,2022,Coal,Fossil,2.723
 MKD,North Macedonia,2022,Gas,Fossil,0.932
 MKD,North Macedonia,2022,Hydro,Renewables,1.339
-MKD,North Macedonia,2022,Nuclear,Nuclear,0.0
+MKD,North Macedonia,2022,Nuclear,Nuclear,0.000
 MKD,North Macedonia,2022,Other fossil,Fossil,0.248
-MKD,North Macedonia,2022,Other renewables,Renewables,0.0
-MKD,North Macedonia,2022,Solar,Renewables,0.14
+MKD,North Macedonia,2022,Other renewables,Renewables,0.000
+MKD,North Macedonia,2022,Solar,Renewables,0.140
 MKD,North Macedonia,2022,Wind,Renewables,0.107
 MKD,North Macedonia,2023,Bioenergy,Renewables,0.061
 MKD,North Macedonia,2023,Coal,Fossil,2.563
 MKD,North Macedonia,2023,Gas,Fossil,1.346
 MKD,North Macedonia,2023,Hydro,Renewables,1.617
-MKD,North Macedonia,2023,Nuclear,Nuclear,0.0
-MKD,North Macedonia,2023,Other fossil,Fossil,0.38
-MKD,North Macedonia,2023,Other renewables,Renewables,0.0
+MKD,North Macedonia,2023,Nuclear,Nuclear,0.000
+MKD,North Macedonia,2023,Other fossil,Fossil,0.380
+MKD,North Macedonia,2023,Other renewables,Renewables,0.000
 MKD,North Macedonia,2023,Solar,Renewables,0.479
 MKD,North Macedonia,2023,Wind,Renewables,0.159
 MKD,North Macedonia,2024,Bioenergy,Renewables,0.059
 MKD,North Macedonia,2024,Coal,Fossil,2.247
 MKD,North Macedonia,2024,Gas,Fossil,1.257
 MKD,North Macedonia,2024,Hydro,Renewables,1.362
-MKD,North Macedonia,2024,Nuclear,Nuclear,0.0
-MKD,North Macedonia,2024,Other fossil,Fossil,0.0
-MKD,North Macedonia,2024,Other renewables,Renewables,0.0
+MKD,North Macedonia,2024,Nuclear,Nuclear,0.000
+MKD,North Macedonia,2024,Other fossil,Fossil,0.000
+MKD,North Macedonia,2024,Other renewables,Renewables,0.000
 MKD,North Macedonia,2024,Solar,Renewables,1.001
 MKD,North Macedonia,2024,Wind,Renewables,0.166
 MKD,North Macedonia,2025,Bioenergy,Renewables,0.052
 MKD,North Macedonia,2025,Coal,Fossil,2.071
 MKD,North Macedonia,2025,Gas,Fossil,1.118
 MKD,North Macedonia,2025,Hydro,Renewables,1.265
-MKD,North Macedonia,2025,Nuclear,Nuclear,0.0
-MKD,North Macedonia,2025,Other fossil,Fossil,0.0
-MKD,North Macedonia,2025,Other renewables,Renewables,0.0
+MKD,North Macedonia,2025,Nuclear,Nuclear,0.000
+MKD,North Macedonia,2025,Other fossil,Fossil,0.000
+MKD,North Macedonia,2025,Other renewables,Renewables,0.000
 MKD,North Macedonia,2025,Solar,Renewables,1.307
 MKD,North Macedonia,2025,Wind,Renewables,0.276
-MLT,Malta,2019,Bioenergy,Renewables,0.0
-MLT,Malta,2019,Coal,Fossil,0.0
+MLT,Malta,2019,Bioenergy,Renewables,0.000
+MLT,Malta,2019,Coal,Fossil,0.000
 MLT,Malta,2019,Gas,Fossil,1.776
-MLT,Malta,2019,Hydro,Renewables,0.0
-MLT,Malta,2019,Nuclear,Nuclear,0.0
+MLT,Malta,2019,Hydro,Renewables,0.000
+MLT,Malta,2019,Nuclear,Nuclear,0.000
 MLT,Malta,2019,Other fossil,Fossil,0.023
-MLT,Malta,2019,Other renewables,Renewables,0.0
+MLT,Malta,2019,Other renewables,Renewables,0.000
 MLT,Malta,2019,Solar,Renewables,0.195
-MLT,Malta,2019,Wind,Renewables,0.0
-MLT,Malta,2020,Bioenergy,Renewables,0.0
-MLT,Malta,2020,Coal,Fossil,0.0
+MLT,Malta,2019,Wind,Renewables,0.000
+MLT,Malta,2020,Bioenergy,Renewables,0.000
+MLT,Malta,2020,Coal,Fossil,0.000
 MLT,Malta,2020,Gas,Fossil,1.785
-MLT,Malta,2020,Hydro,Renewables,0.0
-MLT,Malta,2020,Nuclear,Nuclear,0.0
+MLT,Malta,2020,Hydro,Renewables,0.000
+MLT,Malta,2020,Nuclear,Nuclear,0.000
 MLT,Malta,2020,Other fossil,Fossil,0.053
-MLT,Malta,2020,Other renewables,Renewables,0.0
+MLT,Malta,2020,Other renewables,Renewables,0.000
 MLT,Malta,2020,Solar,Renewables,0.234
-MLT,Malta,2020,Wind,Renewables,0.0
-MLT,Malta,2021,Bioenergy,Renewables,0.0
-MLT,Malta,2021,Coal,Fossil,0.0
+MLT,Malta,2020,Wind,Renewables,0.000
+MLT,Malta,2021,Bioenergy,Renewables,0.000
+MLT,Malta,2021,Coal,Fossil,0.000
 MLT,Malta,2021,Gas,Fossil,1.853
-MLT,Malta,2021,Hydro,Renewables,0.0
-MLT,Malta,2021,Nuclear,Nuclear,0.0
+MLT,Malta,2021,Hydro,Renewables,0.000
+MLT,Malta,2021,Nuclear,Nuclear,0.000
 MLT,Malta,2021,Other fossil,Fossil,0.042
-MLT,Malta,2021,Other renewables,Renewables,0.0
-MLT,Malta,2021,Solar,Renewables,0.0
-MLT,Malta,2021,Wind,Renewables,0.0
-MLT,Malta,2022,Bioenergy,Renewables,0.0
-MLT,Malta,2022,Coal,Fossil,0.0
+MLT,Malta,2021,Other renewables,Renewables,0.000
+MLT,Malta,2021,Solar,Renewables,0.000
+MLT,Malta,2021,Wind,Renewables,0.000
+MLT,Malta,2022,Bioenergy,Renewables,0.000
+MLT,Malta,2022,Coal,Fossil,0.000
 MLT,Malta,2022,Gas,Fossil,1.887
-MLT,Malta,2022,Hydro,Renewables,0.0
-MLT,Malta,2022,Nuclear,Nuclear,0.0
+MLT,Malta,2022,Hydro,Renewables,0.000
+MLT,Malta,2022,Nuclear,Nuclear,0.000
 MLT,Malta,2022,Other fossil,Fossil,0.057
-MLT,Malta,2022,Other renewables,Renewables,0.0
+MLT,Malta,2022,Other renewables,Renewables,0.000
 MLT,Malta,2022,Solar,Renewables,0.076
-MLT,Malta,2022,Wind,Renewables,0.0
-MLT,Malta,2023,Bioenergy,Renewables,0.0
-MLT,Malta,2023,Coal,Fossil,0.0
-MLT,Malta,2023,Gas,Fossil,1.96
-MLT,Malta,2023,Hydro,Renewables,0.0
-MLT,Malta,2023,Nuclear,Nuclear,0.0
+MLT,Malta,2022,Wind,Renewables,0.000
+MLT,Malta,2023,Bioenergy,Renewables,0.000
+MLT,Malta,2023,Coal,Fossil,0.000
+MLT,Malta,2023,Gas,Fossil,1.960
+MLT,Malta,2023,Hydro,Renewables,0.000
+MLT,Malta,2023,Nuclear,Nuclear,0.000
 MLT,Malta,2023,Other fossil,Fossil,0.016
-MLT,Malta,2023,Other renewables,Renewables,0.0
+MLT,Malta,2023,Other renewables,Renewables,0.000
 MLT,Malta,2023,Solar,Renewables,0.306
-MLT,Malta,2023,Wind,Renewables,0.0
+MLT,Malta,2023,Wind,Renewables,0.000
 MLT,Malta,2024,Bioenergy,Renewables,0.012
-MLT,Malta,2024,Coal,Fossil,0.0
+MLT,Malta,2024,Coal,Fossil,0.000
 MLT,Malta,2024,Gas,Fossil,1.794
-MLT,Malta,2024,Hydro,Renewables,0.0
-MLT,Malta,2024,Nuclear,Nuclear,0.0
+MLT,Malta,2024,Hydro,Renewables,0.000
+MLT,Malta,2024,Nuclear,Nuclear,0.000
 MLT,Malta,2024,Other fossil,Fossil,0.007
-MLT,Malta,2024,Other renewables,Renewables,0.0
+MLT,Malta,2024,Other renewables,Renewables,0.000
 MLT,Malta,2024,Solar,Renewables,0.327
-MLT,Malta,2024,Wind,Renewables,0.0
+MLT,Malta,2024,Wind,Renewables,0.000
 MLT,Malta,2025,Bioenergy,Renewables,0.012
-MLT,Malta,2025,Coal,Fossil,0.0
-MLT,Malta,2025,Gas,Fossil,1.8
-MLT,Malta,2025,Hydro,Renewables,0.0
-MLT,Malta,2025,Nuclear,Nuclear,0.0
+MLT,Malta,2025,Coal,Fossil,0.000
+MLT,Malta,2025,Gas,Fossil,1.800
+MLT,Malta,2025,Hydro,Renewables,0.000
+MLT,Malta,2025,Nuclear,Nuclear,0.000
 MLT,Malta,2025,Other fossil,Fossil,0.013
-MLT,Malta,2025,Other renewables,Renewables,0.0
+MLT,Malta,2025,Other renewables,Renewables,0.000
 MLT,Malta,2025,Solar,Renewables,0.352
-MLT,Malta,2025,Wind,Renewables,0.0
+MLT,Malta,2025,Wind,Renewables,0.000
 MNE,Montenegro,2019,Coal,Fossil,1.385
 MNE,Montenegro,2019,Hydro,Renewables,1.608
-MNE,Montenegro,2019,Other renewables,Renewables,0.0
-MNE,Montenegro,2019,Solar,Renewables,0.0
-MNE,Montenegro,2019,Wind,Renewables,0.29
+MNE,Montenegro,2019,Other renewables,Renewables,0.000
+MNE,Montenegro,2019,Solar,Renewables,0.000
+MNE,Montenegro,2019,Wind,Renewables,0.290
 MNE,Montenegro,2020,Coal,Fossil,1.487
 MNE,Montenegro,2020,Hydro,Renewables,1.319
-MNE,Montenegro,2020,Other renewables,Renewables,0.0
-MNE,Montenegro,2020,Solar,Renewables,0.0
+MNE,Montenegro,2020,Other renewables,Renewables,0.000
+MNE,Montenegro,2020,Solar,Renewables,0.000
 MNE,Montenegro,2020,Wind,Renewables,0.303
 MNE,Montenegro,2021,Coal,Fossil,1.332
 MNE,Montenegro,2021,Hydro,Renewables,1.828
-MNE,Montenegro,2021,Other renewables,Renewables,0.0
-MNE,Montenegro,2021,Solar,Renewables,0.0
+MNE,Montenegro,2021,Other renewables,Renewables,0.000
+MNE,Montenegro,2021,Solar,Renewables,0.000
 MNE,Montenegro,2021,Wind,Renewables,0.319
 MNE,Montenegro,2022,Coal,Fossil,1.455
 MNE,Montenegro,2022,Hydro,Renewables,1.279
-MNE,Montenegro,2022,Other renewables,Renewables,0.0
-MNE,Montenegro,2022,Solar,Renewables,0.0
+MNE,Montenegro,2022,Other renewables,Renewables,0.000
+MNE,Montenegro,2022,Solar,Renewables,0.000
 MNE,Montenegro,2022,Wind,Renewables,0.324
 MNE,Montenegro,2023,Coal,Fossil,1.526
 MNE,Montenegro,2023,Hydro,Renewables,1.966
@@ -2574,14 +2567,14 @@ MNG,Mongolia,2019,Wind,Renewables,0.634
 MNG,Mongolia,2020,Coal,Fossil,6.254
 MNG,Mongolia,2020,Solar,Renewables,0.206
 MNG,Mongolia,2020,Wind,Renewables,0.632
-MNG,Mongolia,2021,Coal,Fossil,7.02
+MNG,Mongolia,2021,Coal,Fossil,7.020
 MNG,Mongolia,2021,Solar,Renewables,0.226
 MNG,Mongolia,2021,Wind,Renewables,0.788
-MNG,Mongolia,2022,Coal,Fossil,7.21
+MNG,Mongolia,2022,Coal,Fossil,7.210
 MNG,Mongolia,2022,Solar,Renewables,0.275
 MNG,Mongolia,2022,Wind,Renewables,0.723
 MNG,Mongolia,2023,Coal,Fossil,7.512
-MNG,Mongolia,2023,Solar,Renewables,0.34
+MNG,Mongolia,2023,Solar,Renewables,0.340
 MNG,Mongolia,2023,Wind,Renewables,0.739
 MNG,Mongolia,2024,Coal,Fossil,7.915
 MNG,Mongolia,2024,Solar,Renewables,0.418
@@ -2589,7 +2582,7 @@ MNG,Mongolia,2024,Wind,Renewables,0.793
 MNG,Mongolia,2025,Coal,Fossil,8.761
 MNG,Mongolia,2025,Solar,Renewables,0.451
 MNG,Mongolia,2025,Wind,Renewables,0.833
-MYS,Malaysia,2019,Bioenergy,Renewables,0.38
+MYS,Malaysia,2019,Bioenergy,Renewables,0.380
 MYS,Malaysia,2019,Coal,Fossil,75.223
 MYS,Malaysia,2019,Gas,Fossil,64.165
 MYS,Malaysia,2019,Hydro,Renewables,25.802
@@ -2600,11 +2593,11 @@ MYS,Malaysia,2020,Coal,Fossil,84.283
 MYS,Malaysia,2020,Gas,Fossil,47.154
 MYS,Malaysia,2020,Hydro,Renewables,27.146
 MYS,Malaysia,2020,Other fossil,Fossil,0.641
-MYS,Malaysia,2020,Solar,Renewables,1.38
+MYS,Malaysia,2020,Solar,Renewables,1.380
 MYS,Malaysia,2021,Bioenergy,Renewables,0.482
-MYS,Malaysia,2021,Coal,Fossil,78.13
+MYS,Malaysia,2021,Coal,Fossil,78.130
 MYS,Malaysia,2021,Gas,Fossil,53.548
-MYS,Malaysia,2021,Hydro,Renewables,30.25
+MYS,Malaysia,2021,Hydro,Renewables,30.250
 MYS,Malaysia,2021,Other fossil,Fossil,0.864
 MYS,Malaysia,2021,Solar,Renewables,1.933
 MYS,Malaysia,2022,Bioenergy,Renewables,0.546
@@ -2612,7 +2605,7 @@ MYS,Malaysia,2022,Coal,Fossil,76.582
 MYS,Malaysia,2022,Gas,Fossil,60.483
 MYS,Malaysia,2022,Hydro,Renewables,30.925
 MYS,Malaysia,2022,Other fossil,Fossil,1.582
-MYS,Malaysia,2022,Solar,Renewables,2.93
+MYS,Malaysia,2022,Solar,Renewables,2.930
 MYS,Malaysia,2023,Bioenergy,Renewables,0.609
 MYS,Malaysia,2023,Coal,Fossil,80.286
 MYS,Malaysia,2023,Gas,Fossil,61.335
@@ -2622,7 +2615,7 @@ MYS,Malaysia,2023,Solar,Renewables,4.028
 MYS,Malaysia,2024,Bioenergy,Renewables,0.757
 MYS,Malaysia,2024,Coal,Fossil,84.508
 MYS,Malaysia,2024,Gas,Fossil,63.445
-MYS,Malaysia,2024,Hydro,Renewables,32.92
+MYS,Malaysia,2024,Hydro,Renewables,32.920
 MYS,Malaysia,2024,Other fossil,Fossil,1.004
 MYS,Malaysia,2024,Solar,Renewables,6.272
 MYS,Malaysia,2025,Bioenergy,Renewables,0.748
@@ -2638,7 +2631,7 @@ NGA,Nigeria,2020,Gas,Fossil,20.795
 NGA,Nigeria,2020,Hydro,Renewables,6.698
 NGA,Nigeria,2020,Solar,Renewables,0.309
 NGA,Nigeria,2021,Gas,Fossil,23.168
-NGA,Nigeria,2021,Hydro,Renewables,7.47
+NGA,Nigeria,2021,Hydro,Renewables,7.470
 NGA,Nigeria,2021,Solar,Renewables,0.513
 NGA,Nigeria,2022,Gas,Fossil,23.115
 NGA,Nigeria,2022,Hydro,Renewables,8.231
@@ -2659,17 +2652,17 @@ NLD,Netherlands,2019,Hydro,Renewables,0.073
 NLD,Netherlands,2019,Nuclear,Nuclear,3.701
 NLD,Netherlands,2019,Other fossil,Fossil,3.209
 NLD,Netherlands,2019,Other renewables,Renewables,1.868
-NLD,Netherlands,2019,Solar,Renewables,5.4
-NLD,Netherlands,2019,Wind,Renewables,11.51
+NLD,Netherlands,2019,Solar,Renewables,5.400
+NLD,Netherlands,2019,Wind,Renewables,11.510
 NLD,Netherlands,2020,Bioenergy,Renewables,7.893
-NLD,Netherlands,2020,Coal,Fossil,9.6
+NLD,Netherlands,2020,Coal,Fossil,9.600
 NLD,Netherlands,2020,Gas,Fossil,71.197
 NLD,Netherlands,2020,Hydro,Renewables,0.047
 NLD,Netherlands,2020,Nuclear,Nuclear,3.864
-NLD,Netherlands,2020,Other fossil,Fossil,3.29
+NLD,Netherlands,2020,Other fossil,Fossil,3.290
 NLD,Netherlands,2020,Other renewables,Renewables,1.741
 NLD,Netherlands,2020,Solar,Renewables,8.566
-NLD,Netherlands,2020,Wind,Renewables,15.28
+NLD,Netherlands,2020,Wind,Renewables,15.280
 NLD,Netherlands,2021,Bioenergy,Renewables,10.801
 NLD,Netherlands,2021,Coal,Fossil,14.224
 NLD,Netherlands,2021,Gas,Fossil,59.342
@@ -2680,7 +2673,7 @@ NLD,Netherlands,2021,Solar,Renewables,12.298
 NLD,Netherlands,2021,Wind,Renewables,17.966
 NLD,Netherlands,2022,Bioenergy,Renewables,10.326
 NLD,Netherlands,2022,Coal,Fossil,14.364
-NLD,Netherlands,2022,Gas,Fossil,48.85
+NLD,Netherlands,2022,Gas,Fossil,48.850
 NLD,Netherlands,2022,Nuclear,Nuclear,3.931
 NLD,Netherlands,2022,Other fossil,Fossil,3.361
 NLD,Netherlands,2022,Other renewables,Renewables,2.112
@@ -2703,53 +2696,53 @@ NLD,Netherlands,2024,Other renewables,Renewables,1.939
 NLD,Netherlands,2024,Solar,Renewables,24.733
 NLD,Netherlands,2024,Wind,Renewables,33.257
 NLD,Netherlands,2025,Bioenergy,Renewables,6.543
-NLD,Netherlands,2025,Coal,Fossil,9.47
-NLD,Netherlands,2025,Gas,Fossil,47.6
-NLD,Netherlands,2025,Nuclear,Nuclear,3.8
+NLD,Netherlands,2025,Coal,Fossil,9.470
+NLD,Netherlands,2025,Gas,Fossil,47.600
+NLD,Netherlands,2025,Nuclear,Nuclear,3.800
 NLD,Netherlands,2025,Other fossil,Fossil,3.125
 NLD,Netherlands,2025,Other renewables,Renewables,1.934
-NLD,Netherlands,2025,Solar,Renewables,31.42
+NLD,Netherlands,2025,Solar,Renewables,31.420
 NLD,Netherlands,2025,Wind,Renewables,33.471
-NOR,Norway,2019,Gas,Fossil,2.96
+NOR,Norway,2019,Gas,Fossil,2.960
 NOR,Norway,2019,Hydro,Renewables,124.997
 NOR,Norway,2019,Other fossil,Fossil,0.192
 NOR,Norway,2019,Solar,Renewables,0.089
-NOR,Norway,2019,Wind,Renewables,5.23
+NOR,Norway,2019,Wind,Renewables,5.230
 NOR,Norway,2020,Gas,Fossil,2.046
 NOR,Norway,2020,Hydro,Renewables,138.314
 NOR,Norway,2020,Other fossil,Fossil,0.413
-NOR,Norway,2020,Other renewables,Renewables,0.12
+NOR,Norway,2020,Other renewables,Renewables,0.120
 NOR,Norway,2020,Solar,Renewables,0.122
 NOR,Norway,2020,Wind,Renewables,9.295
-NOR,Norway,2021,Bioenergy,Renewables,0.0
-NOR,Norway,2021,Gas,Fossil,0.74
+NOR,Norway,2021,Bioenergy,Renewables,0.000
+NOR,Norway,2021,Gas,Fossil,0.740
 NOR,Norway,2021,Hydro,Renewables,135.918
 NOR,Norway,2021,Other fossil,Fossil,0.235
 NOR,Norway,2021,Other renewables,Renewables,0.342
 NOR,Norway,2021,Solar,Renewables,0.138
 NOR,Norway,2021,Wind,Renewables,10.657
-NOR,Norway,2022,Bioenergy,Renewables,0.0
+NOR,Norway,2022,Bioenergy,Renewables,0.000
 NOR,Norway,2022,Gas,Fossil,1.251
 NOR,Norway,2022,Hydro,Renewables,126.853
 NOR,Norway,2022,Other fossil,Fossil,0.245
 NOR,Norway,2022,Other renewables,Renewables,0.398
 NOR,Norway,2022,Solar,Renewables,0.195
 NOR,Norway,2022,Wind,Renewables,14.816
-NOR,Norway,2023,Bioenergy,Renewables,0.0
+NOR,Norway,2023,Bioenergy,Renewables,0.000
 NOR,Norway,2023,Gas,Fossil,1.462
 NOR,Norway,2023,Hydro,Renewables,134.569
 NOR,Norway,2023,Other fossil,Fossil,0.278
 NOR,Norway,2023,Other renewables,Renewables,0.432
 NOR,Norway,2023,Solar,Renewables,0.396
-NOR,Norway,2023,Wind,Renewables,13.9
-NOR,Norway,2024,Bioenergy,Renewables,0.0
-NOR,Norway,2024,Gas,Fossil,1.63
-NOR,Norway,2024,Hydro,Renewables,136.37
+NOR,Norway,2023,Wind,Renewables,13.900
+NOR,Norway,2024,Bioenergy,Renewables,0.000
+NOR,Norway,2024,Gas,Fossil,1.630
+NOR,Norway,2024,Hydro,Renewables,136.370
 NOR,Norway,2024,Other fossil,Fossil,0.306
 NOR,Norway,2024,Other renewables,Renewables,0.398
 NOR,Norway,2024,Solar,Renewables,0.593
 NOR,Norway,2024,Wind,Renewables,14.532
-NOR,Norway,2025,Bioenergy,Renewables,0.0
+NOR,Norway,2025,Bioenergy,Renewables,0.000
 NOR,Norway,2025,Gas,Fossil,1.088
 NOR,Norway,2025,Hydro,Renewables,141.598
 NOR,Norway,2025,Other fossil,Fossil,0.272
@@ -2761,10 +2754,10 @@ NZL,New Zealand,2019,Coal,Fossil,1.612
 NZL,New Zealand,2019,Gas,Fossil,5.467
 NZL,New Zealand,2019,Hydro,Renewables,24.658
 NZL,New Zealand,2019,Other fossil,Fossil,0.002
-NZL,New Zealand,2019,Other renewables,Renewables,7.21
+NZL,New Zealand,2019,Other renewables,Renewables,7.210
 NZL,New Zealand,2019,Solar,Renewables,0.128
 NZL,New Zealand,2019,Wind,Renewables,1.829
-NZL,New Zealand,2020,Bioenergy,Renewables,0.24
+NZL,New Zealand,2020,Bioenergy,Renewables,0.240
 NZL,New Zealand,2020,Coal,Fossil,1.734
 NZL,New Zealand,2020,Gas,Fossil,5.543
 NZL,New Zealand,2020,Hydro,Renewables,23.403
@@ -2774,8 +2767,8 @@ NZL,New Zealand,2020,Solar,Renewables,0.156
 NZL,New Zealand,2020,Wind,Renewables,2.138
 NZL,New Zealand,2021,Bioenergy,Renewables,0.243
 NZL,New Zealand,2021,Coal,Fossil,2.541
-NZL,New Zealand,2021,Gas,Fossil,4.79
-NZL,New Zealand,2021,Hydro,Renewables,23.34
+NZL,New Zealand,2021,Gas,Fossil,4.790
+NZL,New Zealand,2021,Hydro,Renewables,23.340
 NZL,New Zealand,2021,Other fossil,Fossil,0.017
 NZL,New Zealand,2021,Other renewables,Renewables,7.563
 NZL,New Zealand,2021,Solar,Renewables,0.195
@@ -2792,7 +2785,7 @@ NZL,New Zealand,2023,Bioenergy,Renewables,0.205
 NZL,New Zealand,2023,Coal,Fossil,1.564
 NZL,New Zealand,2023,Gas,Fossil,3.239
 NZL,New Zealand,2023,Hydro,Renewables,25.372
-NZL,New Zealand,2023,Other fossil,Fossil,0.0
+NZL,New Zealand,2023,Other fossil,Fossil,0.000
 NZL,New Zealand,2023,Other renewables,Renewables,7.143
 NZL,New Zealand,2023,Solar,Renewables,0.332
 NZL,New Zealand,2023,Wind,Renewables,3.074
@@ -2808,7 +2801,7 @@ NZL,New Zealand,2025,Bioenergy,Renewables,0.021
 NZL,New Zealand,2025,Coal,Fossil,1.168
 NZL,New Zealand,2025,Gas,Fossil,3.654
 NZL,New Zealand,2025,Hydro,Renewables,23.051
-NZL,New Zealand,2025,Other fossil,Fossil,0.0
+NZL,New Zealand,2025,Other fossil,Fossil,0.000
 NZL,New Zealand,2025,Other renewables,Renewables,9.192
 NZL,New Zealand,2025,Solar,Renewables,0.794
 NZL,New Zealand,2025,Wind,Renewables,3.664
@@ -2819,69 +2812,69 @@ OMN,Oman,2020,Solar,Renewables,0.589
 OMN,Oman,2021,Gas,Fossil,39.934
 OMN,Oman,2021,Solar,Renewables,1.329
 OMN,Oman,2022,Gas,Fossil,41.174
-OMN,Oman,2022,Solar,Renewables,2.12
+OMN,Oman,2022,Solar,Renewables,2.120
 OMN,Oman,2023,Gas,Fossil,43.611
 OMN,Oman,2023,Solar,Renewables,2.912
 OMN,Oman,2024,Gas,Fossil,48.047
 OMN,Oman,2024,Solar,Renewables,3.806
 OMN,Oman,2025,Gas,Fossil,50.161
 OMN,Oman,2025,Solar,Renewables,6.507
-PAK,Pakistan,2019,Bioenergy,Renewables,0.64
-PAK,Pakistan,2019,Coal,Fossil,21.07
-PAK,Pakistan,2019,Gas,Fossil,46.97
-PAK,Pakistan,2019,Hydro,Renewables,35.83
-PAK,Pakistan,2019,Nuclear,Nuclear,9.04
-PAK,Pakistan,2019,Other fossil,Fossil,6.16
+PAK,Pakistan,2019,Bioenergy,Renewables,0.617
+PAK,Pakistan,2019,Coal,Fossil,21.063
+PAK,Pakistan,2019,Gas,Fossil,46.973
+PAK,Pakistan,2019,Hydro,Renewables,35.830
+PAK,Pakistan,2019,Nuclear,Nuclear,9.037
+PAK,Pakistan,2019,Other fossil,Fossil,6.152
 PAK,Pakistan,2019,Solar,Renewables,2.569
-PAK,Pakistan,2019,Wind,Renewables,3.15
-PAK,Pakistan,2020,Bioenergy,Renewables,0.65
-PAK,Pakistan,2020,Coal,Fossil,25.56
-PAK,Pakistan,2020,Gas,Fossil,38.8
-PAK,Pakistan,2020,Hydro,Renewables,39.99
-PAK,Pakistan,2020,Nuclear,Nuclear,9.38
-PAK,Pakistan,2020,Other fossil,Fossil,5.11
+PAK,Pakistan,2019,Wind,Renewables,3.150
+PAK,Pakistan,2020,Bioenergy,Renewables,0.664
+PAK,Pakistan,2020,Coal,Fossil,25.555
+PAK,Pakistan,2020,Gas,Fossil,38.811
+PAK,Pakistan,2020,Hydro,Renewables,39.981
+PAK,Pakistan,2020,Nuclear,Nuclear,9.383
+PAK,Pakistan,2020,Other fossil,Fossil,5.117
 PAK,Pakistan,2020,Solar,Renewables,4.034
-PAK,Pakistan,2020,Wind,Renewables,2.73
-PAK,Pakistan,2021,Bioenergy,Renewables,0.71
-PAK,Pakistan,2021,Coal,Fossil,27.06
-PAK,Pakistan,2021,Gas,Fossil,39.54
-PAK,Pakistan,2021,Hydro,Renewables,37.69
-PAK,Pakistan,2021,Nuclear,Nuclear,15.53
-PAK,Pakistan,2021,Other fossil,Fossil,10.21
+PAK,Pakistan,2020,Wind,Renewables,2.732
+PAK,Pakistan,2021,Bioenergy,Renewables,0.700
+PAK,Pakistan,2021,Coal,Fossil,27.075
+PAK,Pakistan,2021,Gas,Fossil,39.526
+PAK,Pakistan,2021,Hydro,Renewables,37.688
+PAK,Pakistan,2021,Nuclear,Nuclear,15.532
+PAK,Pakistan,2021,Other fossil,Fossil,10.187
 PAK,Pakistan,2021,Solar,Renewables,5.717
-PAK,Pakistan,2021,Wind,Renewables,3.43
-PAK,Pakistan,2022,Bioenergy,Renewables,0.9
-PAK,Pakistan,2022,Coal,Fossil,23.71
-PAK,Pakistan,2022,Gas,Fossil,38.01
-PAK,Pakistan,2022,Hydro,Renewables,35.1
-PAK,Pakistan,2022,Nuclear,Nuclear,22.22
-PAK,Pakistan,2022,Other fossil,Fossil,11.39
+PAK,Pakistan,2021,Wind,Renewables,3.432
+PAK,Pakistan,2022,Bioenergy,Renewables,0.897
+PAK,Pakistan,2022,Coal,Fossil,23.705
+PAK,Pakistan,2022,Gas,Fossil,38.008
+PAK,Pakistan,2022,Hydro,Renewables,35.130
+PAK,Pakistan,2022,Nuclear,Nuclear,22.228
+PAK,Pakistan,2022,Other fossil,Fossil,11.384
 PAK,Pakistan,2022,Solar,Renewables,7.734
-PAK,Pakistan,2022,Wind,Renewables,4.67
-PAK,Pakistan,2023,Bioenergy,Renewables,0.76
-PAK,Pakistan,2023,Coal,Fossil,22.66
-PAK,Pakistan,2023,Gas,Fossil,36.54
-PAK,Pakistan,2023,Hydro,Renewables,38.42
-PAK,Pakistan,2023,Nuclear,Nuclear,22.38
-PAK,Pakistan,2023,Other fossil,Fossil,3.23
+PAK,Pakistan,2022,Wind,Renewables,4.673
+PAK,Pakistan,2023,Bioenergy,Renewables,0.769
+PAK,Pakistan,2023,Coal,Fossil,22.679
+PAK,Pakistan,2023,Gas,Fossil,36.560
+PAK,Pakistan,2023,Hydro,Renewables,38.432
+PAK,Pakistan,2023,Nuclear,Nuclear,22.372
+PAK,Pakistan,2023,Other fossil,Fossil,3.239
 PAK,Pakistan,2023,Solar,Renewables,11.482
-PAK,Pakistan,2023,Wind,Renewables,4.38
-PAK,Pakistan,2024,Bioenergy,Renewables,0.81
-PAK,Pakistan,2024,Coal,Fossil,20.58
-PAK,Pakistan,2024,Gas,Fossil,35.01
-PAK,Pakistan,2024,Hydro,Renewables,38.79
-PAK,Pakistan,2024,Nuclear,Nuclear,22.82
-PAK,Pakistan,2024,Other fossil,Fossil,1.38
+PAK,Pakistan,2023,Wind,Renewables,4.380
+PAK,Pakistan,2024,Bioenergy,Renewables,0.797
+PAK,Pakistan,2024,Coal,Fossil,20.580
+PAK,Pakistan,2024,Gas,Fossil,35.014
+PAK,Pakistan,2024,Hydro,Renewables,38.777
+PAK,Pakistan,2024,Nuclear,Nuclear,22.805
+PAK,Pakistan,2024,Other fossil,Fossil,1.385
 PAK,Pakistan,2024,Solar,Renewables,20.171
-PAK,Pakistan,2024,Wind,Renewables,3.5
-PAK,Pakistan,2025,Bioenergy,Renewables,0.66
-PAK,Pakistan,2025,Coal,Fossil,25.13
-PAK,Pakistan,2025,Gas,Fossil,32.08
-PAK,Pakistan,2025,Hydro,Renewables,39.87
-PAK,Pakistan,2025,Nuclear,Nuclear,23.65
-PAK,Pakistan,2025,Other fossil,Fossil,0.71
+PAK,Pakistan,2024,Wind,Renewables,3.477
+PAK,Pakistan,2025,Bioenergy,Renewables,0.648
+PAK,Pakistan,2025,Coal,Fossil,25.125
+PAK,Pakistan,2025,Gas,Fossil,32.093
+PAK,Pakistan,2025,Hydro,Renewables,39.878
+PAK,Pakistan,2025,Nuclear,Nuclear,23.638
+PAK,Pakistan,2025,Other fossil,Fossil,0.712
 PAK,Pakistan,2025,Solar,Renewables,36.221
-PAK,Pakistan,2025,Wind,Renewables,4.07
+PAK,Pakistan,2025,Wind,Renewables,4.074
 PER,Peru,2019,Bioenergy,Renewables,0.251
 PER,Peru,2019,Coal,Fossil,0.036
 PER,Peru,2019,Gas,Fossil,19.808
@@ -2898,34 +2891,34 @@ PER,Peru,2020,Solar,Renewables,1.157
 PER,Peru,2020,Wind,Renewables,1.803
 PER,Peru,2021,Bioenergy,Renewables,0.356
 PER,Peru,2021,Coal,Fossil,0.028
-PER,Peru,2021,Gas,Fossil,20.31
+PER,Peru,2021,Gas,Fossil,20.310
 PER,Peru,2021,Hydro,Renewables,30.665
 PER,Peru,2021,Other fossil,Fossil,0.028
 PER,Peru,2021,Solar,Renewables,1.206
 PER,Peru,2021,Wind,Renewables,1.801
 PER,Peru,2022,Bioenergy,Renewables,0.354
-PER,Peru,2022,Coal,Fossil,0.09
+PER,Peru,2022,Coal,Fossil,0.090
 PER,Peru,2022,Gas,Fossil,24.108
 PER,Peru,2022,Hydro,Renewables,28.488
 PER,Peru,2022,Other fossil,Fossil,0.294
-PER,Peru,2022,Solar,Renewables,1.28
+PER,Peru,2022,Solar,Renewables,1.280
 PER,Peru,2022,Wind,Renewables,1.929
 PER,Peru,2023,Bioenergy,Renewables,0.341
-PER,Peru,2023,Coal,Fossil,0.0
+PER,Peru,2023,Coal,Fossil,0.000
 PER,Peru,2023,Gas,Fossil,26.009
 PER,Peru,2023,Hydro,Renewables,27.862
-PER,Peru,2023,Other fossil,Fossil,0.87
+PER,Peru,2023,Other fossil,Fossil,0.870
 PER,Peru,2023,Solar,Renewables,1.455
 PER,Peru,2023,Wind,Renewables,2.352
 PER,Peru,2024,Bioenergy,Renewables,0.375
-PER,Peru,2024,Coal,Fossil,0.0
+PER,Peru,2024,Coal,Fossil,0.000
 PER,Peru,2024,Gas,Fossil,23.335
 PER,Peru,2024,Hydro,Renewables,30.811
 PER,Peru,2024,Other fossil,Fossil,0.331
 PER,Peru,2024,Solar,Renewables,1.777
 PER,Peru,2024,Wind,Renewables,3.912
 PER,Peru,2025,Bioenergy,Renewables,0.429
-PER,Peru,2025,Coal,Fossil,0.0
+PER,Peru,2025,Coal,Fossil,0.000
 PER,Peru,2025,Gas,Fossil,21.933
 PER,Peru,2025,Hydro,Renewables,32.682
 PER,Peru,2025,Other fossil,Fossil,0.064
@@ -2941,9 +2934,9 @@ PHL,The Philippines,2019,Solar,Renewables,1.578
 PHL,The Philippines,2019,Wind,Renewables,1.043
 PHL,The Philippines,2020,Bioenergy,Renewables,1.163
 PHL,The Philippines,2020,Coal,Fossil,55.755
-PHL,The Philippines,2020,Gas,Fossil,19.67
-PHL,The Philippines,2020,Hydro,Renewables,7.11
-PHL,The Philippines,2020,Other fossil,Fossil,0.57
+PHL,The Philippines,2020,Gas,Fossil,19.670
+PHL,The Philippines,2020,Hydro,Renewables,7.110
+PHL,The Philippines,2020,Other fossil,Fossil,0.570
 PHL,The Philippines,2020,Other renewables,Renewables,10.462
 PHL,The Philippines,2020,Solar,Renewables,1.883
 PHL,The Philippines,2020,Wind,Renewables,1.005
@@ -2952,11 +2945,11 @@ PHL,The Philippines,2021,Coal,Fossil,59.439
 PHL,The Philippines,2021,Gas,Fossil,19.178
 PHL,The Philippines,2021,Hydro,Renewables,9.225
 PHL,The Philippines,2021,Other fossil,Fossil,1.034
-PHL,The Philippines,2021,Other renewables,Renewables,9.37
+PHL,The Philippines,2021,Other renewables,Renewables,9.370
 PHL,The Philippines,2021,Solar,Renewables,2.222
 PHL,The Philippines,2021,Wind,Renewables,1.218
 PHL,The Philippines,2022,Bioenergy,Renewables,1.139
-PHL,The Philippines,2022,Coal,Fossil,63.0
+PHL,The Philippines,2022,Coal,Fossil,63.000
 PHL,The Philippines,2022,Gas,Fossil,18.261
 PHL,The Philippines,2022,Hydro,Renewables,10.028
 PHL,The Philippines,2022,Other fossil,Fossil,1.476
@@ -2984,18 +2977,18 @@ PHL,The Philippines,2025,Coal,Fossil,68.102
 PHL,The Philippines,2025,Gas,Fossil,21.335
 PHL,The Philippines,2025,Hydro,Renewables,13.417
 PHL,The Philippines,2025,Other fossil,Fossil,0.648
-PHL,The Philippines,2025,Other renewables,Renewables,9.66
+PHL,The Philippines,2025,Other renewables,Renewables,9.660
 PHL,The Philippines,2025,Solar,Renewables,9.192
-PHL,The Philippines,2025,Wind,Renewables,1.18
+PHL,The Philippines,2025,Wind,Renewables,1.180
 POL,Poland,2019,Bioenergy,Renewables,2.066
 POL,Poland,2019,Coal,Fossil,113.996
 POL,Poland,2019,Gas,Fossil,10.579
-POL,Poland,2019,Hydro,Renewables,1.53
+POL,Poland,2019,Hydro,Renewables,1.530
 POL,Poland,2019,Other fossil,Fossil,2.173
 POL,Poland,2019,Solar,Renewables,0.722
 POL,Poland,2019,Wind,Renewables,14.566
 POL,Poland,2020,Bioenergy,Renewables,2.085
-POL,Poland,2020,Coal,Fossil,105.04
+POL,Poland,2020,Coal,Fossil,105.040
 POL,Poland,2020,Gas,Fossil,12.464
 POL,Poland,2020,Hydro,Renewables,1.625
 POL,Poland,2020,Other fossil,Fossil,1.886
@@ -3035,58 +3028,58 @@ POL,Poland,2025,Coal,Fossil,82.812
 POL,Poland,2025,Gas,Fossil,20.992
 POL,Poland,2025,Hydro,Renewables,1.459
 POL,Poland,2025,Other fossil,Fossil,8.172
-POL,Poland,2025,Other renewables,Renewables,0.52
+POL,Poland,2025,Other renewables,Renewables,0.520
 POL,Poland,2025,Solar,Renewables,19.228
 POL,Poland,2025,Wind,Renewables,21.894
-PRI,Puerto Rico,2019,Bioenergy,Renewables,0.0
-PRI,Puerto Rico,2019,Coal,Fossil,3.53
+PRI,Puerto Rico,2019,Bioenergy,Renewables,0.000
+PRI,Puerto Rico,2019,Coal,Fossil,3.530
 PRI,Puerto Rico,2019,Gas,Fossil,7.359
-PRI,Puerto Rico,2019,Hydro,Renewables,0.0
+PRI,Puerto Rico,2019,Hydro,Renewables,0.000
 PRI,Puerto Rico,2019,Other fossil,Fossil,6.845
 PRI,Puerto Rico,2019,Solar,Renewables,0.311
 PRI,Puerto Rico,2019,Wind,Renewables,0.155
-PRI,Puerto Rico,2020,Bioenergy,Renewables,0.0
+PRI,Puerto Rico,2020,Bioenergy,Renewables,0.000
 PRI,Puerto Rico,2020,Coal,Fossil,3.067
 PRI,Puerto Rico,2020,Gas,Fossil,5.628
-PRI,Puerto Rico,2020,Hydro,Renewables,0.0
+PRI,Puerto Rico,2020,Hydro,Renewables,0.000
 PRI,Puerto Rico,2020,Other fossil,Fossil,9.095
-PRI,Puerto Rico,2020,Solar,Renewables,0.36
+PRI,Puerto Rico,2020,Solar,Renewables,0.360
 PRI,Puerto Rico,2020,Wind,Renewables,0.142
-PRI,Puerto Rico,2021,Bioenergy,Renewables,0.0
+PRI,Puerto Rico,2021,Bioenergy,Renewables,0.000
 PRI,Puerto Rico,2021,Coal,Fossil,3.256
 PRI,Puerto Rico,2021,Gas,Fossil,7.943
-PRI,Puerto Rico,2021,Hydro,Renewables,0.0
+PRI,Puerto Rico,2021,Hydro,Renewables,0.000
 PRI,Puerto Rico,2021,Other fossil,Fossil,6.904
 PRI,Puerto Rico,2021,Solar,Renewables,0.477
 PRI,Puerto Rico,2021,Wind,Renewables,0.164
-PRI,Puerto Rico,2022,Bioenergy,Renewables,0.0
+PRI,Puerto Rico,2022,Bioenergy,Renewables,0.000
 PRI,Puerto Rico,2022,Coal,Fossil,2.962
 PRI,Puerto Rico,2022,Gas,Fossil,5.781
-PRI,Puerto Rico,2022,Hydro,Renewables,0.0
+PRI,Puerto Rico,2022,Hydro,Renewables,0.000
 PRI,Puerto Rico,2022,Other fossil,Fossil,8.628
 PRI,Puerto Rico,2022,Solar,Renewables,0.626
 PRI,Puerto Rico,2022,Wind,Renewables,0.155
-PRI,Puerto Rico,2023,Bioenergy,Renewables,0.0
+PRI,Puerto Rico,2023,Bioenergy,Renewables,0.000
 PRI,Puerto Rico,2023,Coal,Fossil,2.653
 PRI,Puerto Rico,2023,Gas,Fossil,7.622
 PRI,Puerto Rico,2023,Hydro,Renewables,0.038
 PRI,Puerto Rico,2023,Other fossil,Fossil,6.823
 PRI,Puerto Rico,2023,Solar,Renewables,0.938
 PRI,Puerto Rico,2023,Wind,Renewables,0.107
-PRI,Puerto Rico,2024,Bioenergy,Renewables,0.0
+PRI,Puerto Rico,2024,Bioenergy,Renewables,0.000
 PRI,Puerto Rico,2024,Coal,Fossil,2.913
 PRI,Puerto Rico,2024,Gas,Fossil,6.636
 PRI,Puerto Rico,2024,Hydro,Renewables,0.049
 PRI,Puerto Rico,2024,Other fossil,Fossil,6.355
 PRI,Puerto Rico,2024,Solar,Renewables,1.136
 PRI,Puerto Rico,2024,Wind,Renewables,0.147
-PRI,Puerto Rico,2025,Bioenergy,Renewables,0.0
-PRI,Puerto Rico,2025,Coal,Fossil,2.78
+PRI,Puerto Rico,2025,Bioenergy,Renewables,0.000
+PRI,Puerto Rico,2025,Coal,Fossil,2.780
 PRI,Puerto Rico,2025,Gas,Fossil,7.001
-PRI,Puerto Rico,2025,Hydro,Renewables,0.0
+PRI,Puerto Rico,2025,Hydro,Renewables,0.000
 PRI,Puerto Rico,2025,Other fossil,Fossil,5.724
 PRI,Puerto Rico,2025,Solar,Renewables,1.385
-PRI,Puerto Rico,2025,Wind,Renewables,0.19
+PRI,Puerto Rico,2025,Wind,Renewables,0.190
 PRT,Portugal,2019,Bioenergy,Renewables,2.709
 PRT,Portugal,2019,Coal,Fossil,5.172
 PRT,Portugal,2019,Gas,Fossil,16.127
@@ -3096,7 +3089,7 @@ PRT,Portugal,2019,Solar,Renewables,1.292
 PRT,Portugal,2019,Wind,Renewables,13.423
 PRT,Portugal,2020,Bioenergy,Renewables,3.255
 PRT,Portugal,2020,Coal,Fossil,2.219
-PRT,Portugal,2020,Gas,Fossil,16.61
+PRT,Portugal,2020,Gas,Fossil,16.610
 PRT,Portugal,2020,Hydro,Renewables,10.514
 PRT,Portugal,2020,Other fossil,Fossil,0.246
 PRT,Portugal,2020,Solar,Renewables,1.647
@@ -3107,30 +3100,30 @@ PRT,Portugal,2021,Gas,Fossil,14.537
 PRT,Portugal,2021,Hydro,Renewables,9.793
 PRT,Portugal,2021,Other fossil,Fossil,0.235
 PRT,Portugal,2021,Solar,Renewables,2.106
-PRT,Portugal,2021,Wind,Renewables,12.92
+PRT,Portugal,2021,Wind,Renewables,12.920
 PRT,Portugal,2022,Bioenergy,Renewables,3.308
-PRT,Portugal,2022,Coal,Fossil,0.0
+PRT,Portugal,2022,Coal,Fossil,0.000
 PRT,Portugal,2022,Gas,Fossil,16.425
 PRT,Portugal,2022,Hydro,Renewables,5.448
 PRT,Portugal,2022,Other fossil,Fossil,0.194
 PRT,Portugal,2022,Solar,Renewables,3.177
 PRT,Portugal,2022,Wind,Renewables,12.935
 PRT,Portugal,2023,Bioenergy,Renewables,2.895
-PRT,Portugal,2023,Coal,Fossil,0.0
+PRT,Portugal,2023,Coal,Fossil,0.000
 PRT,Portugal,2023,Gas,Fossil,9.893
 PRT,Portugal,2023,Hydro,Renewables,9.877
 PRT,Portugal,2023,Other fossil,Fossil,0.191
 PRT,Portugal,2023,Solar,Renewables,5.154
 PRT,Portugal,2023,Wind,Renewables,12.925
 PRT,Portugal,2024,Bioenergy,Renewables,3.163
-PRT,Portugal,2024,Coal,Fossil,0.0
+PRT,Portugal,2024,Coal,Fossil,0.000
 PRT,Portugal,2024,Gas,Fossil,4.923
-PRT,Portugal,2024,Hydro,Renewables,12.01
+PRT,Portugal,2024,Hydro,Renewables,12.010
 PRT,Portugal,2024,Other fossil,Fossil,0.246
 PRT,Portugal,2024,Solar,Renewables,7.028
 PRT,Portugal,2024,Wind,Renewables,14.143
 PRT,Portugal,2025,Bioenergy,Renewables,2.796
-PRT,Portugal,2025,Coal,Fossil,0.0
+PRT,Portugal,2025,Coal,Fossil,0.000
 PRT,Portugal,2025,Gas,Fossil,7.719
 PRT,Portugal,2025,Hydro,Renewables,12.324
 PRT,Portugal,2025,Other fossil,Fossil,0.222
@@ -3138,16 +3131,16 @@ PRT,Portugal,2025,Solar,Renewables,8.792
 PRT,Portugal,2025,Wind,Renewables,13.481
 ROU,Romania,2019,Bioenergy,Renewables,0.433
 ROU,Romania,2019,Coal,Fossil,13.857
-ROU,Romania,2019,Gas,Fossil,9.32
+ROU,Romania,2019,Gas,Fossil,9.320
 ROU,Romania,2019,Hydro,Renewables,15.709
 ROU,Romania,2019,Nuclear,Nuclear,11.284
 ROU,Romania,2019,Solar,Renewables,1.372
-ROU,Romania,2019,Wind,Renewables,6.68
+ROU,Romania,2019,Wind,Renewables,6.680
 ROU,Romania,2020,Bioenergy,Renewables,0.479
 ROU,Romania,2020,Coal,Fossil,9.619
 ROU,Romania,2020,Gas,Fossil,10.175
 ROU,Romania,2020,Hydro,Renewables,15.411
-ROU,Romania,2020,Nuclear,Nuclear,11.49
+ROU,Romania,2020,Nuclear,Nuclear,11.490
 ROU,Romania,2020,Solar,Renewables,1.342
 ROU,Romania,2020,Wind,Renewables,6.886
 ROU,Romania,2021,Bioenergy,Renewables,0.589
@@ -3158,7 +3151,7 @@ ROU,Romania,2021,Nuclear,Nuclear,11.307
 ROU,Romania,2021,Solar,Renewables,1.295
 ROU,Romania,2021,Wind,Renewables,6.496
 ROU,Romania,2022,Bioenergy,Renewables,0.564
-ROU,Romania,2022,Coal,Fossil,10.55
+ROU,Romania,2022,Coal,Fossil,10.550
 ROU,Romania,2022,Gas,Fossil,10.618
 ROU,Romania,2022,Hydro,Renewables,14.055
 ROU,Romania,2022,Nuclear,Nuclear,11.115
@@ -3166,9 +3159,9 @@ ROU,Romania,2022,Solar,Renewables,1.509
 ROU,Romania,2022,Wind,Renewables,6.916
 ROU,Romania,2023,Bioenergy,Renewables,0.388
 ROU,Romania,2023,Coal,Fossil,8.172
-ROU,Romania,2023,Gas,Fossil,9.59
+ROU,Romania,2023,Gas,Fossil,9.590
 ROU,Romania,2023,Hydro,Renewables,18.344
-ROU,Romania,2023,Nuclear,Nuclear,11.21
+ROU,Romania,2023,Nuclear,Nuclear,11.210
 ROU,Romania,2023,Solar,Renewables,2.127
 ROU,Romania,2023,Wind,Renewables,7.455
 ROU,Romania,2024,Bioenergy,Renewables,0.438
@@ -3181,7 +3174,7 @@ ROU,Romania,2024,Wind,Renewables,6.336
 ROU,Romania,2025,Bioenergy,Renewables,0.435
 ROU,Romania,2025,Coal,Fossil,6.558
 ROU,Romania,2025,Gas,Fossil,9.564
-ROU,Romania,2025,Hydro,Renewables,12.15
+ROU,Romania,2025,Hydro,Renewables,12.150
 ROU,Romania,2025,Nuclear,Nuclear,10.107
 ROU,Romania,2025,Solar,Renewables,5.621
 ROU,Romania,2025,Wind,Renewables,5.878
@@ -3239,13 +3232,13 @@ RUS,Russia,2025,Gas,Fossil,518.881
 RUS,Russia,2025,Hydro,Renewables,194.031
 RUS,Russia,2025,Nuclear,Nuclear,218.172
 RUS,Russia,2025,Other fossil,Fossil,11.371
-RUS,Russia,2025,Solar,Renewables,2.94
+RUS,Russia,2025,Solar,Renewables,2.940
 RUS,Russia,2025,Wind,Renewables,4.246
 SGP,Singapore,2019,Gas,Fossil,52.771
 SGP,Singapore,2019,Other fossil,Fossil,1.178
 SGP,Singapore,2019,Solar,Renewables,0.194
 SGP,Singapore,2020,Gas,Fossil,51.714
-SGP,Singapore,2020,Other fossil,Fossil,1.06
+SGP,Singapore,2020,Other fossil,Fossil,1.060
 SGP,Singapore,2020,Solar,Renewables,0.296
 SGP,Singapore,2021,Gas,Fossil,54.262
 SGP,Singapore,2021,Other fossil,Fossil,1.129
@@ -3267,10 +3260,10 @@ SRB,Serbia,2019,Coal,Fossil,23.177
 SRB,Serbia,2019,Gas,Fossil,0.012
 SRB,Serbia,2019,Hydro,Renewables,9.491
 SRB,Serbia,2019,Other fossil,Fossil,0.478
-SRB,Serbia,2019,Solar,Renewables,0.04
+SRB,Serbia,2019,Solar,Renewables,0.040
 SRB,Serbia,2019,Wind,Renewables,0.893
 SRB,Serbia,2020,Bioenergy,Renewables,0.172
-SRB,Serbia,2020,Coal,Fossil,24.36
+SRB,Serbia,2020,Coal,Fossil,24.360
 SRB,Serbia,2020,Gas,Fossil,0.012
 SRB,Serbia,2020,Hydro,Renewables,9.051
 SRB,Serbia,2020,Other fossil,Fossil,0.338
@@ -3307,11 +3300,11 @@ SRB,Serbia,2024,Wind,Renewables,1.093
 SRB,Serbia,2025,Bioenergy,Renewables,0.309
 SRB,Serbia,2025,Coal,Fossil,21.904
 SRB,Serbia,2025,Gas,Fossil,1.565
-SRB,Serbia,2025,Hydro,Renewables,8.07
+SRB,Serbia,2025,Hydro,Renewables,8.070
 SRB,Serbia,2025,Other fossil,Fossil,0.214
 SRB,Serbia,2025,Solar,Renewables,0.477
 SRB,Serbia,2025,Wind,Renewables,1.349
-SVK,Slovakia,2019,Bioenergy,Renewables,0.82
+SVK,Slovakia,2019,Bioenergy,Renewables,0.820
 SVK,Slovakia,2019,Coal,Fossil,1.639
 SVK,Slovakia,2019,Gas,Fossil,2.696
 SVK,Slovakia,2019,Hydro,Renewables,4.306
@@ -3325,9 +3318,9 @@ SVK,Slovakia,2020,Coal,Fossil,1.128
 SVK,Slovakia,2020,Gas,Fossil,3.327
 SVK,Slovakia,2020,Hydro,Renewables,4.488
 SVK,Slovakia,2020,Nuclear,Nuclear,15.421
-SVK,Slovakia,2020,Other fossil,Fossil,1.61
-SVK,Slovakia,2020,Other renewables,Renewables,0.51
-SVK,Slovakia,2020,Solar,Renewables,0.52
+SVK,Slovakia,2020,Other fossil,Fossil,1.610
+SVK,Slovakia,2020,Other renewables,Renewables,0.510
+SVK,Slovakia,2020,Solar,Renewables,0.520
 SVK,Slovakia,2020,Wind,Renewables,0.001
 SVK,Slovakia,2021,Bioenergy,Renewables,0.894
 SVK,Slovakia,2021,Coal,Fossil,1.384
@@ -3353,9 +3346,9 @@ SVK,Slovakia,2023,Gas,Fossil,2.049
 SVK,Slovakia,2023,Hydro,Renewables,4.591
 SVK,Slovakia,2023,Nuclear,Nuclear,18.309
 SVK,Slovakia,2023,Other fossil,Fossil,1.399
-SVK,Slovakia,2023,Other renewables,Renewables,0.43
+SVK,Slovakia,2023,Other renewables,Renewables,0.430
 SVK,Slovakia,2023,Solar,Renewables,0.488
-SVK,Slovakia,2023,Wind,Renewables,0.0
+SVK,Slovakia,2023,Wind,Renewables,0.000
 SVK,Slovakia,2024,Bioenergy,Renewables,0.892
 SVK,Slovakia,2024,Coal,Fossil,0.254
 SVK,Slovakia,2024,Gas,Fossil,2.437
@@ -3374,20 +3367,20 @@ SVK,Slovakia,2025,Other fossil,Fossil,1.238
 SVK,Slovakia,2025,Other renewables,Renewables,0.467
 SVK,Slovakia,2025,Solar,Renewables,0.569
 SVK,Slovakia,2025,Wind,Renewables,0.002
-SVN,Slovenia,2019,Bioenergy,Renewables,0.09
-SVN,Slovenia,2019,Coal,Fossil,4.02
+SVN,Slovenia,2019,Bioenergy,Renewables,0.090
+SVN,Slovenia,2019,Coal,Fossil,4.020
 SVN,Slovenia,2019,Gas,Fossil,0.357
 SVN,Slovenia,2019,Hydro,Renewables,4.342
 SVN,Slovenia,2019,Nuclear,Nuclear,5.532
 SVN,Slovenia,2019,Other fossil,Fossil,0.072
 SVN,Slovenia,2019,Solar,Renewables,0.267
 SVN,Slovenia,2019,Wind,Renewables,0.004
-SVN,Slovenia,2020,Bioenergy,Renewables,0.1
+SVN,Slovenia,2020,Bioenergy,Renewables,0.100
 SVN,Slovenia,2020,Coal,Fossil,3.905
 SVN,Slovenia,2020,Gas,Fossil,0.418
 SVN,Slovenia,2020,Hydro,Renewables,4.788
 SVN,Slovenia,2020,Nuclear,Nuclear,6.041
-SVN,Slovenia,2020,Other fossil,Fossil,0.08
+SVN,Slovenia,2020,Other fossil,Fossil,0.080
 SVN,Slovenia,2020,Solar,Renewables,0.288
 SVN,Slovenia,2020,Wind,Renewables,0.005
 SVN,Slovenia,2021,Bioenergy,Renewables,0.074
@@ -3395,11 +3388,11 @@ SVN,Slovenia,2021,Coal,Fossil,3.459
 SVN,Slovenia,2021,Gas,Fossil,0.481
 SVN,Slovenia,2021,Hydro,Renewables,4.574
 SVN,Slovenia,2021,Nuclear,Nuclear,5.418
-SVN,Slovenia,2021,Other fossil,Fossil,0.09
+SVN,Slovenia,2021,Other fossil,Fossil,0.090
 SVN,Slovenia,2021,Solar,Renewables,0.302
 SVN,Slovenia,2021,Wind,Renewables,0.002
 SVN,Slovenia,2022,Bioenergy,Renewables,0.063
-SVN,Slovenia,2022,Coal,Fossil,2.8
+SVN,Slovenia,2022,Coal,Fossil,2.800
 SVN,Slovenia,2022,Gas,Fossil,0.456
 SVN,Slovenia,2022,Hydro,Renewables,3.041
 SVN,Slovenia,2022,Nuclear,Nuclear,5.311
@@ -3422,7 +3415,7 @@ SVN,Slovenia,2024,Nuclear,Nuclear,5.551
 SVN,Slovenia,2024,Other fossil,Fossil,0.045
 SVN,Slovenia,2024,Solar,Renewables,1.108
 SVN,Slovenia,2024,Wind,Renewables,0.007
-SVN,Slovenia,2025,Bioenergy,Renewables,0.12
+SVN,Slovenia,2025,Bioenergy,Renewables,0.120
 SVN,Slovenia,2025,Coal,Fossil,1.846
 SVN,Slovenia,2025,Gas,Fossil,0.966
 SVN,Slovenia,2025,Hydro,Renewables,3.851
@@ -3439,7 +3432,7 @@ SWE,Sweden,2020,Bioenergy,Renewables,6.808
 SWE,Sweden,2020,Hydro,Renewables,73.106
 SWE,Sweden,2020,Nuclear,Nuclear,47.465
 SWE,Sweden,2020,Solar,Renewables,0.459
-SWE,Sweden,2020,Wind,Renewables,26.87
+SWE,Sweden,2020,Wind,Renewables,26.870
 SWE,Sweden,2021,Bioenergy,Renewables,8.948
 SWE,Sweden,2021,Gas,Fossil,0.007
 SWE,Sweden,2021,Hydro,Renewables,74.202
@@ -3450,16 +3443,16 @@ SWE,Sweden,2022,Bioenergy,Renewables,8.576
 SWE,Sweden,2022,Gas,Fossil,0.005
 SWE,Sweden,2022,Hydro,Renewables,69.695
 SWE,Sweden,2022,Nuclear,Nuclear,50.139
-SWE,Sweden,2022,Other renewables,Renewables,0.0
+SWE,Sweden,2022,Other renewables,Renewables,0.000
 SWE,Sweden,2022,Solar,Renewables,1.963
-SWE,Sweden,2022,Wind,Renewables,32.76
-SWE,Sweden,2023,Bioenergy,Renewables,7.26
-SWE,Sweden,2023,Gas,Fossil,0.0
+SWE,Sweden,2022,Wind,Renewables,32.760
+SWE,Sweden,2023,Bioenergy,Renewables,7.260
+SWE,Sweden,2023,Gas,Fossil,0.000
 SWE,Sweden,2023,Hydro,Renewables,65.906
 SWE,Sweden,2023,Nuclear,Nuclear,46.589
 SWE,Sweden,2023,Solar,Renewables,3.098
 SWE,Sweden,2023,Wind,Renewables,34.161
-SWE,Sweden,2024,Bioenergy,Renewables,5.97
+SWE,Sweden,2024,Bioenergy,Renewables,5.970
 SWE,Sweden,2024,Gas,Fossil,0.004
 SWE,Sweden,2024,Hydro,Renewables,64.834
 SWE,Sweden,2024,Nuclear,Nuclear,48.597
@@ -3470,18 +3463,18 @@ SWE,Sweden,2025,Gas,Fossil,0.017
 SWE,Sweden,2025,Hydro,Renewables,68.419
 SWE,Sweden,2025,Nuclear,Nuclear,44.581
 SWE,Sweden,2025,Solar,Renewables,4.431
-SWE,Sweden,2025,Wind,Renewables,38.8
+SWE,Sweden,2025,Wind,Renewables,38.800
 THA,Thailand,2019,Bioenergy,Renewables,12.553
 THA,Thailand,2019,Coal,Fossil,35.825
-THA,Thailand,2019,Gas,Fossil,121.84
-THA,Thailand,2019,Hydro,Renewables,6.31
+THA,Thailand,2019,Gas,Fossil,121.840
+THA,Thailand,2019,Hydro,Renewables,6.310
 THA,Thailand,2019,Other fossil,Fossil,1.124
 THA,Thailand,2019,Solar,Renewables,5.232
 THA,Thailand,2019,Wind,Renewables,3.619
 THA,Thailand,2020,Bioenergy,Renewables,12.305
 THA,Thailand,2020,Coal,Fossil,36.821
 THA,Thailand,2020,Gas,Fossil,113.859
-THA,Thailand,2020,Hydro,Renewables,4.54
+THA,Thailand,2020,Hydro,Renewables,4.540
 THA,Thailand,2020,Other fossil,Fossil,0.721
 THA,Thailand,2020,Solar,Renewables,4.935
 THA,Thailand,2020,Wind,Renewables,3.288
@@ -3506,8 +3499,8 @@ THA,Thailand,2023,Hydro,Renewables,6.588
 THA,Thailand,2023,Other fossil,Fossil,0.887
 THA,Thailand,2023,Solar,Renewables,5.141
 THA,Thailand,2023,Wind,Renewables,3.741
-THA,Thailand,2024,Bioenergy,Renewables,14.27
-THA,Thailand,2024,Coal,Fossil,33.26
+THA,Thailand,2024,Bioenergy,Renewables,14.270
+THA,Thailand,2024,Coal,Fossil,33.260
 THA,Thailand,2024,Gas,Fossil,136.371
 THA,Thailand,2024,Hydro,Renewables,6.416
 THA,Thailand,2024,Other fossil,Fossil,0.274
@@ -3518,83 +3511,83 @@ THA,Thailand,2025,Coal,Fossil,33.578
 THA,Thailand,2025,Gas,Fossil,123.335
 THA,Thailand,2025,Hydro,Renewables,7.618
 THA,Thailand,2025,Other fossil,Fossil,0.132
-THA,Thailand,2025,Solar,Renewables,9.99
+THA,Thailand,2025,Solar,Renewables,9.990
 THA,Thailand,2025,Wind,Renewables,3.562
-TJK,Tajikistan,2019,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2019,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2019,Coal,Fossil,1.243
 TJK,Tajikistan,2019,Gas,Fossil,0.263
 TJK,Tajikistan,2019,Hydro,Renewables,19.044
-TJK,Tajikistan,2019,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2019,Other fossil,Fossil,0.0
-TJK,Tajikistan,2019,Solar,Renewables,0.0
-TJK,Tajikistan,2019,Wind,Renewables,0.0
-TJK,Tajikistan,2020,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2019,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2019,Other fossil,Fossil,0.000
+TJK,Tajikistan,2019,Solar,Renewables,0.000
+TJK,Tajikistan,2019,Wind,Renewables,0.000
+TJK,Tajikistan,2020,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2020,Coal,Fossil,1.381
 TJK,Tajikistan,2020,Gas,Fossil,0.276
 TJK,Tajikistan,2020,Hydro,Renewables,17.891
-TJK,Tajikistan,2020,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2020,Other fossil,Fossil,0.0
-TJK,Tajikistan,2020,Solar,Renewables,0.0
-TJK,Tajikistan,2020,Wind,Renewables,0.0
-TJK,Tajikistan,2021,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2020,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2020,Other fossil,Fossil,0.000
+TJK,Tajikistan,2020,Solar,Renewables,0.000
+TJK,Tajikistan,2020,Wind,Renewables,0.000
+TJK,Tajikistan,2021,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2021,Coal,Fossil,1.359
-TJK,Tajikistan,2021,Gas,Fossil,0.24
-TJK,Tajikistan,2021,Hydro,Renewables,18.7
-TJK,Tajikistan,2021,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2021,Other fossil,Fossil,0.0
-TJK,Tajikistan,2021,Solar,Renewables,0.0
-TJK,Tajikistan,2021,Wind,Renewables,0.0
-TJK,Tajikistan,2022,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2021,Gas,Fossil,0.240
+TJK,Tajikistan,2021,Hydro,Renewables,18.700
+TJK,Tajikistan,2021,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2021,Other fossil,Fossil,0.000
+TJK,Tajikistan,2021,Solar,Renewables,0.000
+TJK,Tajikistan,2021,Wind,Renewables,0.000
+TJK,Tajikistan,2022,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2022,Coal,Fossil,1.204
 TJK,Tajikistan,2022,Gas,Fossil,0.274
 TJK,Tajikistan,2022,Hydro,Renewables,19.721
-TJK,Tajikistan,2022,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2022,Other fossil,Fossil,0.0
-TJK,Tajikistan,2022,Solar,Renewables,0.0
-TJK,Tajikistan,2022,Wind,Renewables,0.0
-TJK,Tajikistan,2023,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2022,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2022,Other fossil,Fossil,0.000
+TJK,Tajikistan,2022,Solar,Renewables,0.000
+TJK,Tajikistan,2022,Wind,Renewables,0.000
+TJK,Tajikistan,2023,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2023,Coal,Fossil,1.006
 TJK,Tajikistan,2023,Gas,Fossil,0.222
 TJK,Tajikistan,2023,Hydro,Renewables,20.421
-TJK,Tajikistan,2023,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2023,Other fossil,Fossil,0.0
-TJK,Tajikistan,2023,Solar,Renewables,0.0
-TJK,Tajikistan,2023,Wind,Renewables,0.0
-TJK,Tajikistan,2024,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2023,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2023,Other fossil,Fossil,0.000
+TJK,Tajikistan,2023,Solar,Renewables,0.000
+TJK,Tajikistan,2023,Wind,Renewables,0.000
+TJK,Tajikistan,2024,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2024,Coal,Fossil,1.244
 TJK,Tajikistan,2024,Gas,Fossil,0.248
 TJK,Tajikistan,2024,Hydro,Renewables,20.491
-TJK,Tajikistan,2024,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2024,Other fossil,Fossil,0.0
+TJK,Tajikistan,2024,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2024,Other fossil,Fossil,0.000
 TJK,Tajikistan,2024,Solar,Renewables,0.003
-TJK,Tajikistan,2024,Wind,Renewables,0.0
-TJK,Tajikistan,2025,Bioenergy,Renewables,0.0
+TJK,Tajikistan,2024,Wind,Renewables,0.000
+TJK,Tajikistan,2025,Bioenergy,Renewables,0.000
 TJK,Tajikistan,2025,Coal,Fossil,1.366
 TJK,Tajikistan,2025,Gas,Fossil,0.273
 TJK,Tajikistan,2025,Hydro,Renewables,22.162
-TJK,Tajikistan,2025,Nuclear,Nuclear,0.0
-TJK,Tajikistan,2025,Other fossil,Fossil,0.0
+TJK,Tajikistan,2025,Nuclear,Nuclear,0.000
+TJK,Tajikistan,2025,Other fossil,Fossil,0.000
 TJK,Tajikistan,2025,Solar,Renewables,0.024
-TJK,Tajikistan,2025,Wind,Renewables,0.0
+TJK,Tajikistan,2025,Wind,Renewables,0.000
 TUR,Türkiye,2019,Bioenergy,Renewables,3.403
 TUR,Türkiye,2019,Coal,Fossil,112.866
-TUR,Türkiye,2019,Gas,Fossil,54.88
+TUR,Türkiye,2019,Gas,Fossil,54.880
 TUR,Türkiye,2019,Hydro,Renewables,88.641
 TUR,Türkiye,2019,Other fossil,Fossil,1.635
-TUR,Türkiye,2019,Other renewables,Renewables,8.23
+TUR,Türkiye,2019,Other renewables,Renewables,8.230
 TUR,Türkiye,2019,Solar,Renewables,9.574
 TUR,Türkiye,2019,Wind,Renewables,21.626
 TUR,Türkiye,2020,Bioenergy,Renewables,4.339
 TUR,Türkiye,2020,Coal,Fossil,106.265
 TUR,Türkiye,2020,Gas,Fossil,68.071
-TUR,Türkiye,2020,Hydro,Renewables,77.86
+TUR,Türkiye,2020,Hydro,Renewables,77.860
 TUR,Türkiye,2020,Other fossil,Fossil,1.041
 TUR,Türkiye,2020,Other renewables,Renewables,9.314
 TUR,Türkiye,2020,Solar,Renewables,11.199
 TUR,Türkiye,2020,Wind,Renewables,24.606
 TUR,Türkiye,2021,Bioenergy,Renewables,6.148
 TUR,Türkiye,2021,Coal,Fossil,104.115
-TUR,Türkiye,2021,Gas,Fossil,107.34
+TUR,Türkiye,2021,Gas,Fossil,107.340
 TUR,Türkiye,2021,Hydro,Renewables,55.509
 TUR,Türkiye,2021,Other fossil,Fossil,1.175
 TUR,Türkiye,2021,Other renewables,Renewables,10.106
@@ -3606,8 +3599,8 @@ TUR,Türkiye,2022,Gas,Fossil,71.865
 TUR,Türkiye,2022,Hydro,Renewables,66.662
 TUR,Türkiye,2022,Other fossil,Fossil,1.488
 TUR,Türkiye,2022,Other renewables,Renewables,10.224
-TUR,Türkiye,2022,Solar,Renewables,15.16
-TUR,Türkiye,2022,Wind,Renewables,34.69
+TUR,Türkiye,2022,Solar,Renewables,15.160
+TUR,Türkiye,2022,Wind,Renewables,34.690
 TUR,Türkiye,2023,Bioenergy,Renewables,8.206
 TUR,Türkiye,2023,Coal,Fossil,118.174
 TUR,Türkiye,2023,Gas,Fossil,66.378
@@ -3623,8 +3616,8 @@ TUR,Türkiye,2024,Hydro,Renewables,74.611
 TUR,Türkiye,2024,Other fossil,Fossil,1.708
 TUR,Türkiye,2024,Other renewables,Renewables,10.232
 TUR,Türkiye,2024,Solar,Renewables,25.679
-TUR,Türkiye,2024,Wind,Renewables,36.6
-TUR,Türkiye,2025,Bioenergy,Renewables,8.48
+TUR,Türkiye,2024,Wind,Renewables,36.600
+TUR,Türkiye,2025,Bioenergy,Renewables,8.480
 TUR,Türkiye,2025,Coal,Fossil,121.404
 TUR,Türkiye,2025,Gas,Fossil,78.364
 TUR,Türkiye,2025,Hydro,Renewables,57.266
@@ -3638,16 +3631,16 @@ TWN,Taiwan (China),2019,Gas,Fossil,91.145
 TWN,Taiwan (China),2019,Hydro,Renewables,5.545
 TWN,Taiwan (China),2019,Nuclear,Nuclear,32.324
 TWN,Taiwan (China),2019,Other fossil,Fossil,9.484
-TWN,Taiwan (China),2019,Other renewables,Renewables,0.0
+TWN,Taiwan (China),2019,Other renewables,Renewables,0.000
 TWN,Taiwan (China),2019,Solar,Renewables,3.965
 TWN,Taiwan (China),2019,Wind,Renewables,1.891
 TWN,Taiwan (China),2020,Bioenergy,Renewables,0.213
 TWN,Taiwan (China),2020,Coal,Fossil,125.907
 TWN,Taiwan (China),2020,Gas,Fossil,99.887
 TWN,Taiwan (China),2020,Hydro,Renewables,3.018
-TWN,Taiwan (China),2020,Nuclear,Nuclear,31.44
+TWN,Taiwan (China),2020,Nuclear,Nuclear,31.440
 TWN,Taiwan (China),2020,Other fossil,Fossil,7.989
-TWN,Taiwan (China),2020,Other renewables,Renewables,0.0
+TWN,Taiwan (China),2020,Other renewables,Renewables,0.000
 TWN,Taiwan (China),2020,Solar,Renewables,6.246
 TWN,Taiwan (China),2020,Wind,Renewables,2.309
 TWN,Taiwan (China),2021,Bioenergy,Renewables,0.202
@@ -3657,7 +3650,7 @@ TWN,Taiwan (China),2021,Hydro,Renewables,3.476
 TWN,Taiwan (China),2021,Nuclear,Nuclear,27.788
 TWN,Taiwan (China),2021,Other fossil,Fossil,8.936
 TWN,Taiwan (China),2021,Other renewables,Renewables,0.013
-TWN,Taiwan (China),2021,Solar,Renewables,8.35
+TWN,Taiwan (China),2021,Solar,Renewables,8.350
 TWN,Taiwan (China),2021,Wind,Renewables,2.271
 TWN,Taiwan (China),2022,Bioenergy,Renewables,0.166
 TWN,Taiwan (China),2022,Coal,Fossil,121.026
@@ -3670,12 +3663,12 @@ TWN,Taiwan (China),2022,Solar,Renewables,10.901
 TWN,Taiwan (China),2022,Wind,Renewables,3.576
 TWN,Taiwan (China),2023,Bioenergy,Renewables,0.244
 TWN,Taiwan (China),2023,Coal,Fossil,119.168
-TWN,Taiwan (China),2023,Gas,Fossil,111.63
+TWN,Taiwan (China),2023,Gas,Fossil,111.630
 TWN,Taiwan (China),2023,Hydro,Renewables,3.963
 TWN,Taiwan (China),2023,Nuclear,Nuclear,17.803
-TWN,Taiwan (China),2023,Other fossil,Fossil,7.4
+TWN,Taiwan (China),2023,Other fossil,Fossil,7.400
 TWN,Taiwan (China),2023,Other renewables,Renewables,0.024
-TWN,Taiwan (China),2023,Solar,Renewables,13.34
+TWN,Taiwan (China),2023,Solar,Renewables,13.340
 TWN,Taiwan (China),2023,Wind,Renewables,6.238
 TWN,Taiwan (China),2024,Bioenergy,Renewables,0.238
 TWN,Taiwan (China),2024,Coal,Fossil,113.311
@@ -3701,7 +3694,7 @@ URY,Uruguay,2019,Other fossil,Fossil,0.284
 URY,Uruguay,2019,Solar,Renewables,0.389
 URY,Uruguay,2019,Wind,Renewables,4.736
 URY,Uruguay,2020,Bioenergy,Renewables,1.027
-URY,Uruguay,2020,Hydro,Renewables,3.95
+URY,Uruguay,2020,Hydro,Renewables,3.950
 URY,Uruguay,2020,Other fossil,Fossil,0.805
 URY,Uruguay,2020,Solar,Renewables,0.423
 URY,Uruguay,2020,Wind,Renewables,5.457
@@ -3716,19 +3709,19 @@ URY,Uruguay,2022,Other fossil,Fossil,1.283
 URY,Uruguay,2022,Solar,Renewables,0.439
 URY,Uruguay,2022,Wind,Renewables,4.764
 URY,Uruguay,2023,Bioenergy,Renewables,1.136
-URY,Uruguay,2023,Hydro,Renewables,3.43
-URY,Uruguay,2023,Other fossil,Fossil,0.94
+URY,Uruguay,2023,Hydro,Renewables,3.430
+URY,Uruguay,2023,Other fossil,Fossil,0.940
 URY,Uruguay,2023,Solar,Renewables,0.412
 URY,Uruguay,2023,Wind,Renewables,4.743
 URY,Uruguay,2024,Bioenergy,Renewables,1.823
-URY,Uruguay,2024,Hydro,Renewables,7.18
+URY,Uruguay,2024,Hydro,Renewables,7.180
 URY,Uruguay,2024,Other fossil,Fossil,0.132
 URY,Uruguay,2024,Solar,Renewables,0.427
 URY,Uruguay,2024,Wind,Renewables,4.729
 URY,Uruguay,2025,Bioenergy,Renewables,1.793
-URY,Uruguay,2025,Hydro,Renewables,5.96
-URY,Uruguay,2025,Other fossil,Fossil,0.24
-URY,Uruguay,2025,Solar,Renewables,0.49
+URY,Uruguay,2025,Hydro,Renewables,5.960
+URY,Uruguay,2025,Other fossil,Fossil,0.240
+URY,Uruguay,2025,Solar,Renewables,0.490
 URY,Uruguay,2025,Wind,Renewables,4.436
 USA,United States,2019,Bioenergy,Renewables,57.505
 USA,United States,2019,Coal,Fossil,964.958
@@ -3742,28 +3735,28 @@ USA,United States,2019,Wind,Renewables,295.882
 USA,United States,2020,Bioenergy,Renewables,54.703
 USA,United States,2020,Coal,Fossil,773.393
 USA,United States,2020,Gas,Fossil,1624.168
-USA,United States,2020,Hydro,Renewables,279.95
+USA,United States,2020,Hydro,Renewables,279.950
 USA,United States,2020,Nuclear,Nuclear,789.878
 USA,United States,2020,Other fossil,Fossil,34.335
-USA,United States,2020,Other renewables,Renewables,18.09
-USA,United States,2020,Solar,Renewables,130.72
+USA,United States,2020,Other renewables,Renewables,18.090
+USA,United States,2020,Solar,Renewables,130.720
 USA,United States,2020,Wind,Renewables,337.937
 USA,United States,2021,Bioenergy,Renewables,54.251
-USA,United States,2021,Coal,Fossil,898.0
-USA,United States,2021,Gas,Fossil,1579.19
+USA,United States,2021,Coal,Fossil,898.000
+USA,United States,2021,Gas,Fossil,1579.190
 USA,United States,2021,Hydro,Renewables,246.474
 USA,United States,2021,Nuclear,Nuclear,779.643
-USA,United States,2021,Other fossil,Fossil,35.2
+USA,United States,2021,Other fossil,Fossil,35.200
 USA,United States,2021,Other renewables,Renewables,18.243
 USA,United States,2021,Solar,Renewables,164.422
 USA,United States,2021,Wind,Renewables,378.198
 USA,United States,2022,Bioenergy,Renewables,51.849
 USA,United States,2022,Coal,Fossil,831.511
 USA,United States,2022,Gas,Fossil,1687.065
-USA,United States,2022,Hydro,Renewables,248.76
+USA,United States,2022,Hydro,Renewables,248.760
 USA,United States,2022,Nuclear,Nuclear,771.537
 USA,United States,2022,Other fossil,Fossil,38.641
-USA,United States,2022,Other renewables,Renewables,18.16
+USA,United States,2022,Other renewables,Renewables,18.160
 USA,United States,2022,Solar,Renewables,205.074
 USA,United States,2022,Wind,Renewables,434.299
 USA,United States,2023,Bioenergy,Renewables,47.198
@@ -3780,12 +3773,12 @@ USA,United States,2024,Coal,Fossil,652.155
 USA,United States,2024,Gas,Fossil,1869.903
 USA,United States,2024,Hydro,Renewables,237.046
 USA,United States,2024,Nuclear,Nuclear,781.865
-USA,United States,2024,Other fossil,Fossil,30.47
+USA,United States,2024,Other fossil,Fossil,30.470
 USA,United States,2024,Other renewables,Renewables,17.522
 USA,United States,2024,Solar,Renewables,303.753
 USA,United States,2024,Wind,Renewables,451.904
 USA,United States,2025,Bioenergy,Renewables,46.187
-USA,United States,2025,Coal,Fossil,737.15
+USA,United States,2025,Coal,Fossil,737.150
 USA,United States,2025,Gas,Fossil,1807.338
 USA,United States,2025,Hydro,Renewables,241.703
 USA,United States,2025,Nuclear,Nuclear,784.781
@@ -3808,13 +3801,13 @@ VNM,Viet Nam,2020,Wind,Renewables,1.244
 VNM,Viet Nam,2021,Coal,Fossil,117.698
 VNM,Viet Nam,2021,Gas,Fossil,27.773
 VNM,Viet Nam,2021,Hydro,Renewables,78.747
-VNM,Viet Nam,2021,Other fossil,Fossil,0.0
+VNM,Viet Nam,2021,Other fossil,Fossil,0.000
 VNM,Viet Nam,2021,Solar,Renewables,27.354
 VNM,Viet Nam,2021,Wind,Renewables,2.293
 VNM,Viet Nam,2022,Coal,Fossil,104.414
 VNM,Viet Nam,2022,Gas,Fossil,29.409
 VNM,Viet Nam,2022,Hydro,Renewables,102.369
-VNM,Viet Nam,2022,Other fossil,Fossil,0.0
+VNM,Viet Nam,2022,Other fossil,Fossil,0.000
 VNM,Viet Nam,2022,Solar,Renewables,27.856
 VNM,Viet Nam,2022,Wind,Renewables,8.542
 VNM,Viet Nam,2023,Coal,Fossil,130.725
@@ -3829,7 +3822,7 @@ VNM,Viet Nam,2024,Hydro,Renewables,88.761
 VNM,Viet Nam,2024,Other fossil,Fossil,1.215
 VNM,Viet Nam,2024,Solar,Renewables,26.944
 VNM,Viet Nam,2024,Wind,Renewables,12.722
-VNM,Viet Nam,2025,Coal,Fossil,145.89
+VNM,Viet Nam,2025,Coal,Fossil,145.890
 VNM,Viet Nam,2025,Gas,Fossil,20.327
 VNM,Viet Nam,2025,Hydro,Renewables,105.088
 VNM,Viet Nam,2025,Other fossil,Fossil,1.248
@@ -3852,10 +3845,10 @@ ZAF,South Africa,2020,Other renewables,Renewables,0.086
 ZAF,South Africa,2020,Solar,Renewables,5.767
 ZAF,South Africa,2020,Wind,Renewables,6.626
 ZAF,South Africa,2021,Coal,Fossil,212.046
-ZAF,South Africa,2021,Gas,Fossil,0.0
+ZAF,South Africa,2021,Gas,Fossil,0.000
 ZAF,South Africa,2021,Hydro,Renewables,1.579
 ZAF,South Africa,2021,Nuclear,Nuclear,12.161
-ZAF,South Africa,2021,Other fossil,Fossil,3.21
+ZAF,South Africa,2021,Other fossil,Fossil,3.210
 ZAF,South Africa,2021,Other renewables,Renewables,0.124
 ZAF,South Africa,2021,Solar,Renewables,6.932
 ZAF,South Africa,2021,Wind,Renewables,8.359
@@ -3863,19 +3856,19 @@ ZAF,South Africa,2022,Coal,Fossil,198.669
 ZAF,South Africa,2022,Gas,Fossil,0.004
 ZAF,South Africa,2022,Hydro,Renewables,3.137
 ZAF,South Africa,2022,Nuclear,Nuclear,10.077
-ZAF,South Africa,2022,Other fossil,Fossil,3.62
+ZAF,South Africa,2022,Other fossil,Fossil,3.620
 ZAF,South Africa,2022,Other renewables,Renewables,0.217
 ZAF,South Africa,2022,Solar,Renewables,9.493
 ZAF,South Africa,2022,Wind,Renewables,9.692
 ZAF,South Africa,2023,Coal,Fossil,183.596
 ZAF,South Africa,2023,Gas,Fossil,0.007
-ZAF,South Africa,2023,Hydro,Renewables,1.99
+ZAF,South Africa,2023,Hydro,Renewables,1.990
 ZAF,South Africa,2023,Nuclear,Nuclear,8.128
 ZAF,South Africa,2023,Other fossil,Fossil,5.169
 ZAF,South Africa,2023,Other renewables,Renewables,0.241
 ZAF,South Africa,2023,Solar,Renewables,13.835
 ZAF,South Africa,2023,Wind,Renewables,11.575
-ZAF,South Africa,2024,Coal,Fossil,194.74
+ZAF,South Africa,2024,Coal,Fossil,194.740
 ZAF,South Africa,2024,Gas,Fossil,0.005
 ZAF,South Africa,2024,Hydro,Renewables,1.076
 ZAF,South Africa,2024,Nuclear,Nuclear,7.796
@@ -3884,10 +3877,10 @@ ZAF,South Africa,2024,Other renewables,Renewables,0.248
 ZAF,South Africa,2024,Solar,Renewables,17.485
 ZAF,South Africa,2024,Wind,Renewables,11.135
 ZAF,South Africa,2025,Coal,Fossil,185.469
-ZAF,South Africa,2025,Gas,Fossil,0.01
+ZAF,South Africa,2025,Gas,Fossil,0.010
 ZAF,South Africa,2025,Hydro,Renewables,1.795
 ZAF,South Africa,2025,Nuclear,Nuclear,10.209
 ZAF,South Africa,2025,Other fossil,Fossil,3.359
 ZAF,South Africa,2025,Other renewables,Renewables,0.282
-ZAF,South Africa,2025,Solar,Renewables,18.63
+ZAF,South Africa,2025,Solar,Renewables,18.630
 ZAF,South Africa,2025,Wind,Renewables,11.344

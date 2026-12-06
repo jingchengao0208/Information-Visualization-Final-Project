@@ -1,53 +1,61 @@
 import { buildData, scopeLabel, metricLabel } from "./dataUtils.js";
-import { GROUP_OF } from "./palette.js";
+import { initialState, reduceState } from "./state.js";
+import { hideTip } from "./tooltip.js";
 import * as story from "./story.js";
 import * as globe from "./globe.js";
 import * as trend from "./trend.js";
 import * as treemap from "./treemap.js";
 import * as fingerprints from "./fingerprints.js";
 
-const DEFAULTS = { selectedCountry: null, selectedMetric: "Renewables", treemapPath: [] };
-
-const state = { mode: "story", activeStep: 0, ...DEFAULTS };
+let state = initialState();
 const views = [];
 let data;
 
-function setState(patch) {
-  Object.assign(state, patch);
-  views.forEach(v => v.update(state));
+function dispatch(action, first = false) {
+  const previous = state;
+  state = reduceState(state, action);
+  story.update(state);
+  const changed = first || previous.selectedCountry !== state.selectedCountry ||
+    previous.selectedMetric !== state.selectedMetric || previous.treemapPath.join() !== state.treemapPath.join();
+  if (!changed) return;
+  hideTip();
+  views.forEach(view => view.update(state));
   d3.select("#selection-status").text(
     `Showing ${scopeLabel(data, state.selectedCountry)} · metric: ${metricLabel(state.selectedMetric)}`
   );
+  d3.select("#h-globe").text(`Change in ${metricLabel(state.selectedMetric)} share, 2019–2025`);
   d3.select("#reset").property("disabled", !state.selectedCountry && state.selectedMetric === "Renewables" && !state.treemapPath.length);
 }
 
 const actions = {
   onCountryClick(iso3) {
-    setState({ selectedCountry: iso3 && state.selectedCountry !== iso3 ? iso3 : null });
+    if (iso3 && !data.names.has(iso3)) return;
+    dispatch({ type: "country", iso3: iso3 || null });
   },
   onFuelClick(metric, path) {
-    const group = GROUP_OF.get(metric) || metric;
-    setState({ selectedMetric: metric, treemapPath: path || [group] });
+    dispatch({ type: "fuel", metric, path });
   },
   onStep(i) {
-    setState({ activeStep: i, mode: "story" });
+    if (state.activeStep !== i || state.mode !== "story") dispatch({ type: "step", index: i });
   },
   onModeChange(mode) {
-    if (mode !== state.mode) setState({ mode });
+    if (mode !== state.mode) dispatch({ type: "mode", mode });
   },
   onReset() {
-    setState({ ...DEFAULTS });
+    dispatch({ type: "reset" });
   },
-  getState: () => ({ ...state })
+  getState: () => ({ ...state, treemapPath: [...state.treemapPath] })
 };
 
 Promise.all([
   d3.csv("data/yearly.csv", d3.autoType),
-  d3.csv("data/countries.csv", d3.autoType)
-]).then(([yearly, countries]) => {
-  data = buildData(yearly, countries);
+  d3.csv("data/countries.csv", d3.autoType),
+  d3.json("data/world.geojson"),
+  d3.json("data/metadata.json")
+]).then(([yearly, countries, geojson, metadata]) => {
+  data = { ...buildData(yearly, countries), geojson, metadata };
+  if (countries.length !== metadata.cohort.count) throw new Error("Country metadata does not match the CSV files.");
   const mounts = [
-    [story, "#story"],
     [globe, "#explore-globe"],
     [trend, "#trend"],
     [treemap, "#treemap"],
@@ -59,9 +67,15 @@ Promise.all([
     view.init(container, data, actions);
     views.push(view);
   }
+  story.init(document.querySelector("#story"), data, actions);
   d3.select("#reset").on("click", () => actions.onReset());
-  setState({});
+  d3.select("#source-date").text(metadata.source.downloaded_at);
+  document.querySelectorAll("[data-country-count]").forEach(el => { el.textContent = countries.length; });
+  dispatch({}, true);
+  document.body.dataset.ready = "true";
+  document.querySelector("main").setAttribute("aria-busy", "false");
 }).catch(err => {
   console.error(err);
-  d3.select("#load-error").attr("hidden", null).text("Could not load the data files. Run the site from a local server (e.g. VS Code Live Server).");
+  d3.select("#load-error").attr("hidden", null).text("Power Atlas could not load. Serve this folder over HTTP and check that all files in data/ are available.");
+  document.querySelector("main").setAttribute("aria-busy", "false");
 });

@@ -1,23 +1,26 @@
 import { FUELS, GROUPS, FUEL_COLOR, fmtTWh, fmtPct, fmtPP } from "./palette.js";
 import { mix, total, metricShare, metricLabel } from "./dataUtils.js";
-import { showTip, hideTip } from "./tooltip.js";
+import { showTip, hideTip, escapeHTML } from "./tooltip.js";
 
 const COUNT = 24;
 const SIZE = 10, GAP = 1;
 
-let data, actions, cards, items;
+let data, actions, cards, items, selectedMetric = "Renewables";
 
 export function allocate(m) {
-  const sum = total(m);
-  const rows = FUELS.map(f => {
-    const exact = sum > 0 ? (m.get(f.fuel) / sum) * 100 : 0;
-    return { fuel: f.fuel, exact, n: Math.floor(exact), rem: exact - Math.floor(exact) };
+  const values = FUELS.map(f => Math.max(0, Number(m.get(f.fuel)) || 0))
+    .map(v => Number.isFinite(v) ? v : 0);
+  const sum = values.reduce((a, b) => a + b, 0);
+  if (!sum) return [];
+  const rows = FUELS.map((f, index) => {
+    const exact = (values[index] / sum) * 100;
+    return { fuel: f.fuel, exact, n: Math.floor(exact), rem: exact - Math.floor(exact), index };
   });
-  let left = 100 - d3.sum(rows, r => r.n);
-  [...rows].sort((a, b) => b.rem - a.rem).forEach(r => {
+  let left = 100 - rows.reduce((n, r) => n + r.n, 0);
+  [...rows].sort((a, b) => b.rem - a.rem || a.index - b.index).forEach(r => {
     if (left > 0 && r.exact > 0) { r.n += 1; left -= 1; }
   });
-  return rows.flatMap(r => d3.range(r.n).map(() => r.fuel));
+  return rows.flatMap(r => Array(r.n).fill(r.fuel));
 }
 
 export function init(container, d, a) {
@@ -26,6 +29,7 @@ export function init(container, d, a) {
   items = d.countries
     .map(c => ({ iso3: c.iso3, name: c.country, m19: mix(d, c.iso3, 2019), m25: mix(d, c.iso3, 2025) }))
     .map(c => ({ ...c, total25: total(c.m25), squares: allocate(c.m25) }))
+    .filter(c => c.total25 > 0)
     .sort((x, y) => y.total25 - x.total25)
     .slice(0, COUNT);
 
@@ -33,7 +37,7 @@ export function init(container, d, a) {
 
   cards = d3.select(container).selectAll("button.card").data(items, c => c.iso3).join("button")
     .attr("class", "card").attr("type", "button")
-    .on("click", (event, c) => actions.onCountryClick(c.iso3))
+    .on("click", (event, c) => { hideTip(); actions.onCountryClick(c.iso3); })
     .on("pointerenter pointermove focus", (event, c) => tip(event, c))
     .on("pointerleave blur", hideTip);
   cards.append("div").attr("class", "card-name").text(c => c.name);
@@ -62,17 +66,20 @@ function legend() {
 
 export function update(state) {
   const metric = state.selectedMetric;
+  selectedMetric = metric;
   items.forEach(c => {
     c.s19 = metricShare(c.m19, metric);
     c.s25 = metricShare(c.m25, metric);
     c.change = c.s25 - c.s19;
   });
+  const focusedCard = cards.nodes().find(card => card === document.activeElement);
   cards.sort((a, b) => b.change - a.change || b.total25 - a.total25).order();
+  if (focusedCard && document.activeElement !== focusedCard) focusedCard.focus({ preventScroll: true });
   cards.classed("selected", c => c.iso3 === state.selectedCountry)
     .attr("aria-pressed", c => (c.iso3 === state.selectedCountry ? "true" : "false"))
     .attr("aria-label", c => `${c.name}: ${metricLabel(metric)} share ${fmtPct(c.s25)} in 2025, ${fmtPP(c.change)} since 2019. Select to show this country.`);
   cards.select(".card-meta").html(c => `<span class="chg">${fmtPP(c.change)}</span>${cap(metricLabel(metric))} ${fmtPct(c.s25)} in 2025`);
-  d3.select("#fp-sub").text(`${COUNT} largest producers in 2025 · one square = 1% of 2025 generation · sorted by change in ${metricLabel(metric)} share, 2019→2025`);
+  d3.select("#fp-sub").text(`${items.length} largest producers in this cohort, 2025 · one square ≈ 1% of generation (rounded) · sorted by change in ${metricLabel(metric)} share, 2019→2025`);
 }
 
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -82,7 +89,7 @@ function tip(event, c) {
     const v = c.m25.get(f.fuel);
     return `<div class="tt-row"><span><span class="tt-sw" style="background:${f.color}"></span>${f.fuel}</span><b>${fmtPct((v / c.total25) * 100)}</b></div>`;
   }).join("");
-  const r19 = metricShare(c.m19, "Renewables"), r25 = metricShare(c.m25, "Renewables");
-  showTip(event, `<div class="tt-title">${c.name} · 2025 · ${fmtTWh(c.total25)}</div>${rows}
-    <div class="tt-row" style="margin-top:4px"><span>Renewables 2019→2025</span><b>${fmtPct(r19)} → ${fmtPct(r25)}</b></div>`);
+  const s19 = metricShare(c.m19, selectedMetric), s25 = metricShare(c.m25, selectedMetric);
+  showTip(event, `<div class="tt-title">${escapeHTML(c.name)} · 2025 · ${fmtTWh(c.total25)}</div>${rows}
+    <div class="tt-row" style="margin-top:4px"><span>${escapeHTML(cap(metricLabel(selectedMetric)))} 2019→2025</span><b>${fmtPct(s19)} → ${fmtPct(s25)}</b></div>`);
 }

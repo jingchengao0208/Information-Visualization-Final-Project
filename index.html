@@ -11,17 +11,27 @@
   <script src="js/main.js" type="module"></script>
 </head>
 <body>
+  <a class="skip-link" href="#explore">Skip to explorer</a>
+  <main aria-busy="true">
   <header class="hero">
     <p class="eyebrow">Information Visualization · Final project · 2026</p>
     <h1>Power Atlas</h1>
     <p class="lede">Is renewable power replacing fossil power? Electricity generation in 79 countries, 2019–2025.</p>
-    <a class="scroll-cue" href="#story">Scroll to start the story ↓</a>
+    <a class="scroll-cue" href="#story">Start the story</a>
     <p id="load-error" class="load-error" hidden></p>
   </header>
 
   <section id="story" class="story" aria-label="Story">
     <div class="story-graphic">
-      <div id="story-globe" class="globe-slot"></div>
+      <div class="story-visual">
+        <div id="story-globe" class="globe-slot"></div>
+        <nav id="story-controls" class="story-nav" aria-label="Story steps">
+          <button type="button" data-previous>Previous step</button>
+          <span data-step-status>Step 1 of 5</span>
+          <button type="button" data-next>Next step</button>
+          <a href="#explore">Explore the data</a>
+        </nav>
+      </div>
     </div>
     <div class="story-steps">
       <article class="step" data-step="0">
@@ -36,26 +46,26 @@
       </article>
       <article class="step" data-step="2">
         <span class="step-num">3</span>
-        <h2>Germany: replacing</h2>
+        <h2>Germany: renewables up, fossil down</h2>
         <p>Germany's renewable share rose from 40% to 58% while its fossil generation fell from 271 to 200 TWh.</p>
       </article>
       <article class="step" data-step="3">
         <span class="step-num">4</span>
-        <h2>China: adding</h2>
+        <h2>China: both sources grew</h2>
         <p>China doubled its renewable generation (1,864 → 3,756 TWh), yet its fossil generation still rose from 5,120 to 6,155 TWh.</p>
       </article>
       <article class="step" data-step="4">
         <span class="step-num">5</span>
         <h2>Overall, fossil power still grew</h2>
-        <p>Fossil generation across the 79 countries rose from 14,393 to 15,291 TWh. Renewables supplied about 79% of the extra electricity, not all of it.</p>
+        <p>Fossil generation across the 79 countries rose from 14,392 to 15,290 TWh. Renewable growth accounted for 79.1% of the net generation increase.</p>
       </article>
     </div>
   </section>
 
-  <section id="explore" class="explore" aria-label="Explorer">
+  <section id="explore" class="explore" aria-label="Explorer" tabindex="-1">
     <div class="explore-head">
       <div>
-        <h2>Explore the 79 countries</h2>
+        <h2>Explore the <span data-country-count>79</span> countries</h2>
         <p class="hint">Click a country on the globe or a fingerprint card. Click a fuel group in the treemap. Hover any mark for exact values.</p>
       </div>
       <div class="controls">
@@ -93,11 +103,14 @@
       </section>
     </div>
   </section>
+  </main>
 
   <footer class="site-footer">
-    <p><strong>Data:</strong> <a href="https://ember-energy.org/data/monthly-electricity-data/">Ember, Monthly Electricity Data</a> (CC BY 4.0), downloaded November 2026. Country boundaries: Natural Earth 1:110m (public domain). Built with <a href="https://d3js.org">D3 v7</a>.</p>
-    <p>Results describe the 79 countries with complete monthly data for 2019–2025, not the whole world. Changes show patterns, not causes.</p>
+    <p><strong>Data:</strong> <a href="https://ember-energy.org/data/monthly-electricity-data/">Ember, Monthly Electricity Data</a> (CC BY 4.0), downloaded <span id="source-date">2026-12-06</span>. Boundaries: <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:110m, with 1:10m Malta/Singapore (public domain). Built with <a href="https://d3js.org">D3 v7</a>.</p>
+    <p>Results describe a fixed cohort of 79 countries with complete monthly data for 2019–2025, not the whole world. Changes show patterns, not causes.</p>
+    <p>Annual shares use summed generation, not averaged percentages. Nuclear is separate from renewables; hydro depends on rainfall. Fingerprint squares are rounded; hover or focus for exact shares. <a href="data/metadata.json">Source and processing record</a>.</p>
     <p>Rohan Ahmad (ra4059) · Jingchen Gao (jg7920)</p>
   </footer>
+  <noscript><p class="hero">Enable JavaScript to explore the data and interactive charts.</p></noscript>
 </body>
 </html>

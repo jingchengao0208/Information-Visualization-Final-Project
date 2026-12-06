@@ -1,78 +1,106 @@
 # Power Atlas
 
-Is renewable power replacing fossil power? A scroll story and linked explorer built with D3 v7 on Ember's Monthly Electricity Data (79 countries, 2019–2025).
+Is renewable power replacing fossil power? A five-step scroll story and linked D3 explorer of electricity generation in a fixed cohort of 79 countries and economies, 2019–2025.
 
-## Run it locally
+Rohan Ahmad (ra4059) and Jingchen Gao (jg7920) · Information Visualization final project, 2026.
 
-Open the folder in VS Code and start **Live Server** on `index.html`. The page loads CSV files, so it must run on `http://`, not by double-clicking the file.
+[GitHub Pages website](https://jingchengao0208.github.io/Information-Visualization-Final-Project/)
 
-## Folder structure
+## Run locally
 
-```
-index.html            page layout: hero, story (5 steps), explorer grid, footer
-styles.css            all styling
-lib/d3.v7.9.0.min.js  D3 (local copy)
-data/yearly.csv       iso3, country, year, fuel, group, twh
-data/countries.csv    iso3, country, share_2019, share_2025, change_pp
-js/main.js            loads data, holds shared state, calls update() on every view
-js/palette.js         fuel order and colours, number formats
-js/dataUtils.js       mix(), metricShare(), scopeLabel() helpers
-js/tooltip.js         shared tooltip
-js/trend.js           renewables vs fossil line chart              (Rohan)
-js/treemap.js         zoomable 2025 mix treemap                    (Rohan)
-js/fingerprints.js    24 country 10x10 fuel grids                  (Rohan)
-js/globe.js           placeholder, replace with the 3D globe       (Jingchen)
-js/story.js           scroll observer starter, add globe presets   (Jingchen)
-tools/make_test_data.py   temporary CSV builder, replace with prepare_data.py (Jingchen)
+From the project folder:
+
+```bash
+python3 -m http.server 4173
 ```
 
-## Interface contract
+Open [localhost:4173](http://localhost:4173/). D3 v7.9.0, the prepared data and map boundaries are stored locally. The website has no npm dependencies or build step; it needs HTTP to load its CSV and JSON files.
 
-Every view is an ES module that exports two functions:
+## Explore
 
-```js
-export function init(container, data, actions) {}
-export function update(state) {}
+Scroll through the story or use its Previous/Next buttons. In the explorer, rotate the globe by dragging, arrow keys or the rotation buttons. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe and fingerprint highlights. Reset restores all 79 countries, Renewables and the treemap root.
+
+The line chart compares renewable and fossil generation in TWh. The globe shows the selected metric's change in generation share, in percentage points. The treemap shows the 2025 mix; its percentages always refer to all generation, including when a group is expanded. Fingerprints show the 24 largest generators in the cohort using rounded 100-square fuel mixes; hover or keyboard focus gives exact values.
+
+## Modules
+
+| File | Responsibility |
+|---|---|
+| `js/globe.js` | Rotatable globe, country selection, legends and shared story/explorer globe renderer — Jingchen |
+| `js/story.js` | Scroll navigation, globe presets and story text calculated from the data — Jingchen |
+| `prepare_data.py` | Monthly source validation and annual data preparation — Jingchen |
+| `js/trend.js` | Renewable and fossil generation line chart — Rohan |
+| `js/treemap.js` | Fuel mix and group zoom — Rohan |
+| `js/fingerprints.js` | Country fuel grids and selection — Rohan |
+| `js/main.js`, `js/state.js` | Data loading, shared state and linked interactions |
+| `js/dataUtils.js`, `js/palette.js`, `js/tooltip.js` | Aggregation, fuel definitions, formatting and tooltips |
+| `index.html`, `styles.css` | Page structure and responsive layout |
+
+View modules expose `init(container, data, actions)` and `update(state)`. `main.js` passes selections through `state.js`; views call actions rather than changing shared state directly. The data model contains annual rows, country summaries, country names, country/year/fuel totals and cohort/year/fuel totals.
+
+## Data and preparation
+
+Source: [Ember Monthly Electricity Data](https://ember-energy.org/data/monthly-electricity-data/), [official generation CSV](https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv), [methodology](https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf). The checked-in data uses the **December 1, 2026 release, retrieved December 6, 2026**, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The source contains 88 countries/economies; 81 have complete coverage for this period. `data/cohort.csv` preserves the project's original 79-country cohort. Dominican Republic (`DOM`) and Iran (`IRN`), now also eligible, remain outside that fixed cohort. Other exclusions and missing months are listed in `data/metadata.json`.
+
+The standard-library Python pipeline:
+
+- Keeps nine non-aggregated fuels and excludes regional totals, demand, net imports and aggregate fuel groups.
+- Requires 12 distinct valid months in every year from 2019 through 2025 for each included country/economy.
+- Checks duplicate keys, non-negative finite generation and each country's monthly fuel sum against source Total generation, allowing source rounding.
+- Preserves reported zeros and does not fill missing values or absent fuel rows.
+- Sums monthly TWh and calculates annual shares from annual generation totals, rather than averaging monthly percentages.
+
+| Prepared file | Contents |
+|---|---|
+| `data/yearly.csv` | 3,885 country/year/fuel records: `iso3,country,year,fuel,group,twh` |
+| `data/countries.csv` | 79 country summaries: `iso3,country,share_2019,share_2025,change_pp` |
+| `data/cohort.csv` | Fixed country/economy codes and names |
+| `data/metadata.json` | Source URL, dates, SHA256, license, exclusions, checks and summary values |
+| `data/world.geojson` | Natural Earth boundaries with ISO3 identifiers |
+
+To refresh from the current official source:
+
+```bash
+python3 prepare_data.py
 ```
 
-`container` is the DOM element the view draws into: `#explore-globe`, `#trend`, `#treemap`, `#fingerprints` (the story globe slot is `#story-globe`).
+The download URL is updated over time, so a fresh download may revise historical values. To reproduce the checked-in snapshot, use a local source CSV matching the SHA256 in `data/metadata.json`:
 
-`data` (built once in `main.js`):
+```bash
+python3 prepare_data.py \
+  --source /tmp/power-atlas-ember-monthly.csv \
+  --cohort data/cohort.csv \
+  --output data \
+  --retrieved-at 2026-12-06 \
+  --release-date 2026-12-01 \
+  --source-last-modified 'Tue, 01 Dec 2026 19:21:58 GMT'
+```
 
-| field | meaning |
-|---|---|
-| `yearly` | rows of yearly.csv |
-| `countries` | rows of countries.csv |
-| `names` | Map iso3 → country name |
-| `byCountry` | Map iso3 → year → fuel → TWh |
-| `cohort` | Map year → fuel → TWh (all 79 countries) |
+The raw monthly CSV is not committed. The pipeline stops before writing if a fixed-cohort country loses complete coverage or the source fails validation.
 
-`state` (owned by `main.js`):
+## Checks
 
-| field | values |
-|---|---|
-| `mode` | `"story"` or `"explore"` |
-| `activeStep` | 0–4 |
-| `selectedCountry` | ISO3 code or `null` (null = all 79 countries) |
-| `selectedMetric` | a group (`Renewables`, `Fossil`, `Nuclear`) or one fuel |
-| `treemapPath` | `[]` for the root, or `[group]` when zoomed |
+```bash
+python3 -m unittest discover -s tests -p 'test_*.py' -v
+node --test tests/*.test.mjs
+```
 
-`actions` (views call these, never change state directly):
+Python tests exercise the preprocessing CLI with temporary fixtures. Node's built-in tests cover data and interaction logic; no package installation is required.
 
-| action | effect |
-|---|---|
-| `onCountryClick(iso3)` | select a country; clicking it again clears it |
-| `onFuelClick(metric, path)` | set the metric and treemap zoom |
-| `onStep(i)` | story step i is active |
-| `onModeChange(mode)` | story / explore |
-| `onReset()` | all countries, Renewables, treemap root |
+## Interpretation and limits
 
-Fuels: Solar, Wind, Bioenergy, Hydro, Other renewables (group Renewables); Nuclear (Nuclear); Gas, Coal, Other fossil (Fossil). Shares are computed from annual TWh totals, never averaged monthly percentages.
+Results describe this fixed cohort, not the entire world or a representative sample. These are generation figures, not installed capacity or electricity consumption; imports are excluded from the generation denominator. Monthly sums can differ from Ember's separately reconciled annual dataset, and national coverage and estimates vary by source.
 
-## Publish
+Renewables include solar, wind, hydro, bioenergy and other renewables. Nuclear is separate. Renewable does not mean zero emissions, and hydro output is sensitive to rainfall. A higher renewable share can coexist with growing fossil generation; the comparisons show patterns and do not establish causation.
 
-Push to GitHub → Settings → Pages → Deploy from a branch → `main` / root. Keep all paths relative (`data/yearly.csv`, not `/data/yearly.csv`).
+## Credits and deployment
 
-## Data credit
+- Electricity data: [Ember](https://ember-energy.org/data/monthly-electricity-data/), CC BY 4.0; transformations and cohort selection are documented above.
+- Boundaries: [Natural Earth](https://www.naturalearthdata.com/), public domain. The map uses 1:110m countries, with 1:10m geometry for Malta and Singapore.
+- Visualization library: [D3](https://d3js.org/), v7.9.0, [ISC license](lib/D3-LICENSE); local copy in `lib/`.
 
-Ember, Monthly Electricity Data (CC BY 4.0), downloaded November 2026. Natural Earth 1:110m boundaries (public domain).
+Codex assisted with Jingchen's globe, story and data preparation modules, data checks, and integration fixes across the shared website. This assistance is disclosed as part of the project implementation.
+
+For GitHub Pages, select Deploy from a branch, `main`, and the root folder in the repository's Pages settings. All asset paths are relative so the site works under the repository's Pages URL.

@@ -1,0 +1,543 @@
+{
+  "dataset": "Ember Monthly Electricity Data",
+  "source": {
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv",
+    "landing_url": "https://ember-energy.org/data/monthly-electricity-data/",
+    "methodology_url": "https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "downloaded_at": "2026-12-06",
+    "published_at": "2026-12-01",
+    "last_modified": "Tue, 01 Dec 2026 19:21:58 GMT",
+    "sha256": "bd3648ef53097f5eb0c0a1e69856826de994c9717ae35d233e24b37ab3115685",
+    "bytes": 30148288,
+    "rows": 188106
+  },
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "fuel_groups": {
+    "Solar": "Renewables",
+    "Wind": "Renewables",
+    "Bioenergy": "Renewables",
+    "Hydro": "Renewables",
+    "Other renewables": "Renewables",
+    "Nuclear": "Nuclear",
+    "Gas": "Fossil",
+    "Coal": "Fossil",
+    "Other fossil": "Fossil"
+  },
+  "unit": "TWh",
+  "cohort": {
+    "policy": "Fixed proposal cohort; all included economies must retain 12 valid months in each year.",
+    "file": "cohort.csv",
+    "sha256": "53fd6cf760c68931e8105431fa6f2eb4a60d080d0b1a113d681029221fa4838f",
+    "count": 79,
+    "iso3": [
+      "ARG",
+      "ARM",
+      "AUS",
+      "AUT",
+      "AZE",
+      "BEL",
+      "BGD",
+      "BGR",
+      "BIH",
+      "BLR",
+      "BOL",
+      "BRA",
+      "CAN",
+      "CHE",
+      "CHL",
+      "CHN",
+      "COL",
+      "CRI",
+      "CYP",
+      "CZE",
+      "DEU",
+      "DNK",
+      "ECU",
+      "EGY",
+      "ESP",
+      "EST",
+      "FIN",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GRC",
+      "HRV",
+      "HUN",
+      "IND",
+      "IRL",
+      "ISL",
+      "ITA",
+      "JPN",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KOR",
+      "LKA",
+      "LTU",
+      "LUX",
+      "LVA",
+      "MAR",
+      "MEX",
+      "MKD",
+      "MLT",
+      "MNE",
+      "MNG",
+      "MYS",
+      "NGA",
+      "NLD",
+      "NOR",
+      "NZL",
+      "OMN",
+      "PAK",
+      "PER",
+      "PHL",
+      "POL",
+      "PRI",
+      "PRT",
+      "ROU",
+      "RUS",
+      "SGP",
+      "SRB",
+      "SVK",
+      "SVN",
+      "SWE",
+      "THA",
+      "TJK",
+      "TUR",
+      "TWN",
+      "URY",
+      "USA",
+      "VNM",
+      "ZAF"
+    ],
+    "source_country_economy_count": 88,
+    "eligible_count": 81,
+    "eligible_outside_fixed_cohort": [
+      {
+        "iso3": "DOM",
+        "country": "Dominican Republic"
+      },
+      {
+        "iso3": "IRN",
+        "country": "Iran"
+      }
+    ],
+    "incomplete_or_invalid": [
+      {
+        "iso3": "KWT",
+        "country": "Kuwait",
+        "missing_months": [
+          "2025-12"
+        ],
+        "invalid_values": []
+      },
+      {
+        "iso3": "MDA",
+        "country": "Moldova",
+        "missing_months": [
+          "2019-01",
+          "2019-02",
+          "2019-03",
+          "2019-04",
+          "2019-05",
+          "2019-06",
+          "2019-07",
+          "2019-08",
+          "2019-09",
+          "2019-10",
+          "2019-11",
+          "2019-12"
+        ],
+        "invalid_values": []
+      },
+      {
+        "iso3": "QAT",
+        "country": "Qatar",
+        "missing_months": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "invalid_values": []
+      },
+      {
+        "iso3": "SLV",
+        "country": "El Salvador",
+        "missing_months": [
+          "2019-01",
+          "2019-02",
+          "2019-03",
+          "2019-04",
+          "2019-05",
+          "2019-06",
+          "2019-07",
+          "2019-08",
+          "2019-09",
+          "2019-10",
+          "2019-11",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-03",
+          "2020-04",
+          "2020-05",
+          "2020-06",
+          "2020-07",
+          "2020-08",
+          "2020-09",
+          "2020-10",
+          "2020-11",
+          "2020-12",
+          "2021-01",
+          "2021-02",
+          "2021-03",
+          "2021-04",
+          "2021-05",
+          "2021-06",
+          "2021-07",
+          "2021-08",
+          "2021-09",
+          "2021-10",
+          "2021-11",
+          "2021-12"
+        ],
+        "invalid_values": []
+      },
+      {
+        "iso3": "TUN",
+        "country": "Tunisia",
+        "missing_months": [
+          "2019-01",
+          "2019-02",
+          "2019-03",
+          "2019-04",
+          "2019-05",
+          "2019-06",
+          "2019-07",
+          "2019-08",
+          "2019-09",
+          "2019-10",
+          "2019-11",
+          "2019-12"
+        ],
+        "invalid_values": []
+      },
+      {
+        "iso3": "UKR",
+        "country": "Ukraine",
+        "missing_months": [
+          "2022-10",
+          "2022-11",
+          "2022-12",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "invalid_values": []
+      },
+      {
+        "iso3": "XKX",
+        "country": "Kosovo",
+        "missing_months": [
+          "2019-01",
+          "2019-02",
+          "2019-03",
+          "2019-04",
+          "2019-05",
+          "2019-06",
+          "2019-07",
+          "2019-08",
+          "2019-09",
+          "2019-10",
+          "2019-11",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-03",
+          "2020-04",
+          "2020-05",
+          "2020-06",
+          "2020-07",
+          "2020-08",
+          "2020-09",
+          "2020-10",
+          "2020-11",
+          "2020-12",
+          "2021-01",
+          "2021-02",
+          "2021-03",
+          "2021-04",
+          "2021-05",
+          "2021-06",
+          "2021-07",
+          "2021-08",
+          "2021-09",
+          "2021-10",
+          "2021-11",
+          "2021-12"
+        ],
+        "invalid_values": []
+      }
+    ]
+  },
+  "checks": {
+    "distinct_months_per_country": 84,
+    "duplicate_keys": 0,
+    "invalid_values_in_cohort": 0,
+    "monthly_total_reconciliation": "passed",
+    "max_absolute_monthly_rounding_difference_twh": 0.003,
+    "rounding_tolerance": "0.0005 TWh per reported fuel plus Total generation row",
+    "annual_fuel_rows": 3885
+  },
+  "processing": [
+    "Keep Country or economy rows and nine non-aggregated generation fuels only.",
+    "Exclude regional aggregates, demand, net imports and aggregate generation sources.",
+    "Preserve reported zero values; never fill missing numeric values or absent fuel rows.",
+    "Require all 84 valid monthly fuel totals and source Total generation values per included economy.",
+    "Reconcile monthly fuel sums against Total generation within source rounding precision.",
+    "Sum monthly fuel TWh; calculate annual renewable shares from annual TWh, not monthly share averages."
+  ],
+  "limitations": [
+    "The 79-country/economy cohort is not a world total or representative sample.",
+    "Monthly sums may differ from Ember's separately reconciled yearly dataset.",
+    "Ember combines national sources and estimates; missing fuel rows are not imputed.",
+    "Renewables include bioenergy under Ember's classification; renewable does not mean zero emissions.",
+    "Source revisions can change historical values; use the recorded SHA256 to identify this snapshot."
+  ],
+  "summary": {
+    "2019": {
+      "total_twh": 23321.196,
+      "group_twh": {
+        "Renewables": 6310.784,
+        "Fossil": 14391.738,
+        "Nuclear": 2618.674
+      },
+      "renewable_share_pct": 27.060293,
+      "fuel_twh": {
+        "Solar": 674.538,
+        "Wind": 1393.851,
+        "Bioenergy": 417.391,
+        "Hydro": 3747.507,
+        "Other renewables": 77.497,
+        "Nuclear": 2618.674,
+        "Gas": 4876.643,
+        "Coal": 9117.163,
+        "Other fossil": 397.932
+      }
+    },
+    "2020": {
+      "total_twh": 23243.72,
+      "group_twh": {
+        "Renewables": 6742.039,
+        "Fossil": 13978.382,
+        "Nuclear": 2523.299
+      },
+      "renewable_share_pct": 29.005852,
+      "fuel_twh": {
+        "Solar": 818.941,
+        "Wind": 1561.441,
+        "Bioenergy": 440.356,
+        "Hydro": 3841.752,
+        "Other renewables": 79.549,
+        "Nuclear": 2523.299,
+        "Gas": 4810.719,
+        "Coal": 8783.12,
+        "Other fossil": 384.543
+      }
+    },
+    "2021": {
+      "total_twh": 24643.298,
+      "group_twh": {
+        "Renewables": 7147.201,
+        "Fossil": 14876.358,
+        "Nuclear": 2619.739
+      },
+      "renewable_share_pct": 29.002616,
+      "fuel_twh": {
+        "Solar": 1012.158,
+        "Wind": 1826.026,
+        "Bioenergy": 478.393,
+        "Hydro": 3750.369,
+        "Other renewables": 80.255,
+        "Nuclear": 2619.739,
+        "Gas": 4917.883,
+        "Coal": 9527.101,
+        "Other fossil": 431.374
+      }
+    },
+    "2022": {
+      "total_twh": 25261.387,
+      "group_twh": {
+        "Renewables": 7737.254,
+        "Fossil": 15011.473,
+        "Nuclear": 2512.66
+      },
+      "renewable_share_pct": 30.628777,
+      "fuel_twh": {
+        "Solar": 1281.823,
+        "Wind": 2074.364,
+        "Bioenergy": 486.035,
+        "Hydro": 3812.983,
+        "Other renewables": 82.049,
+        "Nuclear": 2512.66,
+        "Gas": 4945.736,
+        "Coal": 9596.235,
+        "Other fossil": 469.502
+      }
+    },
+    "2023": {
+      "total_twh": 25903.72,
+      "group_twh": {
+        "Renewables": 8175.74,
+        "Fossil": 15163.147,
+        "Nuclear": 2564.833
+      },
+      "renewable_share_pct": 31.56203,
+      "fuel_twh": {
+        "Solar": 1604.438,
+        "Wind": 2284.892,
+        "Bioenergy": 485.364,
+        "Hydro": 3718.895,
+        "Other renewables": 82.151,
+        "Nuclear": 2564.833,
+        "Gas": 4998.321,
+        "Coal": 9764.758,
+        "Other fossil": 400.068
+      }
+    },
+    "2024": {
+      "total_twh": 27066.725,
+      "group_twh": {
+        "Renewables": 9040.056,
+        "Fossil": 15393.833,
+        "Nuclear": 2632.836
+      },
+      "renewable_share_pct": 33.39915,
+      "fuel_twh": {
+        "Solar": 2084.073,
+        "Wind": 2475.439,
+        "Bioenergy": 499.566,
+        "Hydro": 3898.545,
+        "Other renewables": 82.433,
+        "Nuclear": 2632.836,
+        "Gas": 5150.087,
+        "Coal": 9851.377,
+        "Other fossil": 392.369
+      }
+    },
+    "2025": {
+      "total_twh": 27837.417,
+      "group_twh": {
+        "Renewables": 9882.617,
+        "Fossil": 15289.752,
+        "Nuclear": 2665.048
+      },
+      "renewable_share_pct": 35.5012,
+      "fuel_twh": {
+        "Solar": 2718.277,
+        "Wind": 2669.342,
+        "Bioenergy": 514.412,
+        "Hydro": 3896.534,
+        "Other renewables": 84.052,
+        "Nuclear": 2665.048,
+        "Gas": 5136.275,
+        "Coal": 9763.771,
+        "Other fossil": 389.706
+      }
+    }
+  },
+  "story_countries": {
+    "DEU": {
+      "2019": {
+        "total_twh": 574.323,
+        "group_twh": {
+          "Renewables": 232.07,
+          "Fossil": 271.261,
+          "Nuclear": 70.992
+        },
+        "renewable_share_pct": 40.407576
+      },
+      "2025": {
+        "total_twh": 478.705,
+        "group_twh": {
+          "Renewables": 278.431,
+          "Fossil": 200.274,
+          "Nuclear": 0.0
+        },
+        "renewable_share_pct": 58.163378
+      }
+    },
+    "CHN": {
+      "2019": {
+        "total_twh": 7332.192,
+        "group_twh": {
+          "Renewables": 1864.281,
+          "Fossil": 5119.534,
+          "Nuclear": 348.377
+        },
+        "renewable_share_pct": 25.425971
+      },
+      "2025": {
+        "total_twh": 10391.395,
+        "group_twh": {
+          "Renewables": 3755.538,
+          "Fossil": 6154.719,
+          "Nuclear": 481.138
+        },
+        "renewable_share_pct": 36.140845
+      }
+    }
+  }
+}
