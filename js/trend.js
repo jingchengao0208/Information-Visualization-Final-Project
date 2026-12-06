@@ -1,4 +1,4 @@
-import { YEARS, GROUP_COLORS, fmtTWh, fmtPct, duration } from "./palette.js";
+import { YEARS, GROUP_COLORS, fmtTWh, fmtPct, duration, textOn } from "./palette.js";
 import { mix, total, metricValue, scopeLabel } from "./dataUtils.js";
 import { showTip, hideTip, escapeHTML } from "./tooltip.js";
 
@@ -91,7 +91,7 @@ export function update(state) {
     return g;
   }, update => update, exit => exit.remove()).call(g => {
     g.transition(t).attr("transform", (d, i) => `translate(${x(2025) + 10},${Math.max(18, Math.min(H - 22, ly[i]))})`);
-    g.select(".series-label").attr("fill", d => GROUP_COLORS[d.group]).text(d => d.group);
+    g.select(".series-label").attr("fill", "#1b2333").text(d => d.group);
     g.select(".series-value").text(d => fmtTWh(d.last.twh));
   });
 
@@ -121,6 +121,6 @@ function note(series, hasData) {
   else if (fos < 0) { pill = "Fossil fell"; color = GROUP_COLORS.Renewables; }
   else { pill = "Fossil rose"; color = GROUP_COLORS.Fossil; }
   d3.select("#trend-note").html(
-    `<span class="pill" style="background:${color}">${pill}</span>2019→2025: renewables ${signed(ren)}, fossil ${signed(fos)}`
+    `<span class="pill" style="background:${color};color:${textOn(color)}">${pill}</span>2019→2025: renewables ${signed(ren)}, fossil ${signed(fos)}`
   );
 }

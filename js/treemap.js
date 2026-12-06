@@ -1,4 +1,4 @@
-import { FUELS, GROUPS, GROUP_COLORS, FUEL_COLOR, GROUP_OF, fmtTWh, fmtPct, duration } from "./palette.js";
+import { FUELS, GROUPS, GROUP_COLORS, FUEL_COLOR, GROUP_OF, fmtTWh, fmtPct, duration, textOn } from "./palette.js";
 import { mix, scopeLabel } from "./dataUtils.js";
 import { showTip, hideTip, escapeHTML } from "./tooltip.js";
 
@@ -36,7 +36,6 @@ function tree(iso3) {
   return { tree: { name: "All fuels", children }, sum: d3.sum(children, g => d3.sum(g.children, f => f.value)) };
 }
 
-const textOn = c => (d3.lab(c).l < 58 ? "#ffffff" : "#1b2333");
 const activate = (event, fn) => {
   if (event.type === "click" || event.key === "Enter" || event.key === " ") {
     event.preventDefault();

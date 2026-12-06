@@ -18,7 +18,7 @@ Open [localhost:4173](http://localhost:4173/). D3 v7.9.0, the prepared data and 
 
 ## Explore
 
-Scroll through the story or use its Previous/Next buttons. In the explorer, rotate the globe by dragging, arrow keys or the rotation buttons. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe and fingerprint highlights. Reset restores all 79 countries, Renewables and the treemap root.
+Scroll through the story or use its Previous/Next buttons. In the explorer, rotate the globe by dragging, arrow keys or the rotation buttons. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe metric and fingerprint order and labels. Reset restores all 79 countries, Renewables and the treemap root.
 
 The line chart compares renewable and fossil generation in TWh. The globe shows the selected metric's change in generation share, in percentage points. The treemap shows the 2025 mix; its percentages always refer to all generation, including when a group is expanded. Fingerprints show the 24 largest generators in the cohort using rounded 100-square fuel mixes; hover or keyboard focus gives exact values.
 
@@ -97,7 +97,7 @@ Python tests exercise the preprocessing CLI with temporary fixtures. Node's buil
 
 ## Course deliverables
 
-[Requirement checklist](docs/requirements-checklist.md) maps the implemented features, validation and remaining course steps. A [four-page final report draft](output/pdf/power-atlas-final-report.pdf) includes the actual design, data, changes and technical reflection for team review. The report and source have not been submitted to Gradescope.
+[Requirement checklist](docs/requirements-checklist.md) maps the implemented features, validation and remaining course steps. A [four-page final report](output/pdf/power-atlas-final-report.pdf) includes the actual design, data, changes and technical reflection for team review. The report and source have not been submitted to Gradescope.
 
 The optional PDF builder uses separate dependencies; these are not needed to run the website:
 
@@ -107,6 +107,8 @@ python3 docs/build_report.py --public-verified
 ```
 
 Use `--public-verified` only after checking the current published website. The builder reads the checked-in metadata and actual browser screenshot.
+
+For the Gradescope **Source Code** assignment, run `python3 docs/package_submission.py`. Upload `output/submission/Power-Atlas-Source-Code.zip` to Q1; it contains the dataset, a complete working `src/` folder and root `package.json`. Paste the public GitHub Pages URL into Q2. The report is a separate course deliverable and is excluded from this ZIP.
 
 ## Interpretation and limits
 

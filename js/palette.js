@@ -19,6 +19,22 @@ export const GROUP_OF = new Map(FUELS.map(d => [d.fuel, d.group]));
 
 export const YEARS = [2019, 2020, 2021, 2022, 2023, 2024, 2025];
 
+const luminance = color => {
+  const rgb = d3.rgb(color);
+  const channels = [rgb.r, rgb.g, rgb.b].map(value => {
+    const channel = value / 255;
+    return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+  });
+  return channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722;
+};
+
+export const contrastRatio = (foreground, background) => {
+  const values = [luminance(foreground), luminance(background)].sort((a, b) => a - b);
+  return (values[1] + 0.05) / (values[0] + 0.05);
+};
+export const textOn = background => contrastRatio("#ffffff", background) >= contrastRatio("#000000", background)
+  ? "#ffffff" : "#000000";
+
 export const fmtTWh = v => Number.isFinite(v)
   ? d3.format(Math.abs(v) >= 100 ? ",.0f" : ",.1f")(v) + " TWh" : "No data";
 export const fmtPct = v => Number.isFinite(v)

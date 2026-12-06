@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the four-page team review report from checked-in project evidence."""
+"""Regenerate the four-page final project report from checked-in project evidence."""
 import argparse
 import json
 from pathlib import Path
@@ -71,7 +71,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFillColor(MUTED)
     canvas.setFont("Helvetica", 7.8)
-    canvas.drawString(44, 767, "POWER ATLAS  |  FINAL PROJECT REPORT  |  TEAM REVIEW DRAFT")
+    canvas.drawString(44, 767, "POWER ATLAS  |  FINAL PROJECT REPORT")
     canvas.setStrokeColor(LINE)
     canvas.line(44, 758, 568, 758)
     canvas.line(44, 35, 568, 35)
@@ -95,12 +95,15 @@ def main():
 
     body += [p("Power Atlas", "ReportTitle"),
              p("Is renewable power replacing fossil power?", "PageTitle"),
-             p("Information Visualization final project | Rohan Ahmad (ra4059) and Jingchen Gao (jg7920)", "ReportSmall"),
+             p("Final Project Report | Information Visualization | Rohan Ahmad (ra4059) and Jingchen Gao (jg7920)", "ReportSmall"),
              p(f'<b>Website:</b> <link href="{SITE}" color="#1f5fa8">{SITE.removeprefix("https://")}</link><br/>'
                f'<b>Repository:</b> <link href="{REPO}" color="#1f5fa8">{REPO.removeprefix("https://")}</link>', "ReportSmall"),
              p("Power Atlas is a static D3 website for students preparing a short comparison of countries' electricity transitions. "
                "A five-step scroll story introduces the difference between generation share and absolute output. "
                "A linked explorer then supports country, fuel and group comparisons for a fixed cohort of 79 countries and economies, 2019-2025."),
+             p("<b>Usage scenario and success criterion.</b> Aisha, a campus climate-club member preparing a five-minute Model UN briefing, "
+               "follows the story and selects Germany and China to compare their trends and mixes. Successful use means quoting share changes in percentage points "
+               "and generation in TWh, and correctly explaining that a falling fossil share can coexist with rising fossil output.", "ReportSmall"),
              table(["Task", "Question and supporting views"], [
                  ("T1 - Compare and locate", "Where did a fuel or group's generation share rise or fall? The globe maps percentage-point change; country fingerprints reorder by that change."),
                  ("T2 - Compare trends", "Did renewable growth accompany less absolute fossil generation? The trend compares annual renewable and fossil TWh for the same scope."),
@@ -121,9 +124,9 @@ def main():
                "Fossil generation nevertheless rose. Germany illustrates renewable growth alongside fossil decline; China illustrates growth in both. "
                "These comparisons describe observed changes and do not establish displacement or policy effects.", "ReportSmall"),
              heading("Fields and preparation"),
-             p("<b>Area / ISO 3 code</b> identify countries and join boundaries; <b>Area type</b> removes regional totals; "
-               "<b>Date</b> identifies months; <b>Electricity source</b> and <b>Is aggregated source</b> distinguish nine fuels from totals; "
-               "<b>Generation (TWh)</b> supplies annual values. Source monthly percentages are not averaged."),
+             p("<b>Area / ISO 3 code (nominal)</b> identify countries and join boundaries; <b>Area type (nominal)</b> removes regional totals; "
+               "<b>Date (temporal)</b> identifies months; <b>Electricity source (nominal)</b> and <b>Is aggregated source (boolean)</b> distinguish nine fuels from totals; "
+               "<b>Generation in TWh (quantitative)</b> supplies annual values. Source monthly percentages are not averaged."),
              p("The pipeline rejects duplicate keys, invalid or negative generation and incomplete cohort coverage. "
                "It reconciles each monthly fuel sum with source Total generation within rounding precision, preserving reported zeros without imputing absent records. "
                "It excludes demand, imports, regions and aggregate fuel rows from sums, then exports 3,885 reported annual fuel rows. "
@@ -156,7 +159,7 @@ def main():
              heading("Interaction trace"),
              p("Selecting a country on the globe, in the country selector or on a card updates the globe outline, trend and treemap. "
                "A card is outlined only when that country belongs to the displayed 24. Selecting a treemap fuel or group changes the globe metric, "
-               "reorders and highlights fingerprints, and sets treemap zoom while preserving the renewable/fossil trend. "
+               "reorders fingerprints, updates their selected-metric labels, and sets treemap zoom while preserving the renewable/fossil trend. "
                "Reset restores the cohort, Renewables and the root treemap without restarting the story."),
              p("Country controls remain available for all 79 economies, including small countries and those outside the cards. "
                "Selection outlines, labels, numeric summaries, keyboard controls, story Previous/Next buttons, a skip link and reduced-motion handling supplement colour. "
@@ -189,7 +192,7 @@ def main():
                  ("Optional extensions omitted", "The quiz, year slider, monthly seasonal view and WRI plant layer were not included. The final scope prioritizes the committed story, four linked views, accessible controls and data validation."),
              ], [163, WIDTH - 163]),
              heading("AI assistance and responsibility"),
-             p("Codex assisted with Jingchen's globe, story and preprocessing modules, data checks, shared integration fixes and this evidence-based report draft. "
+             p("Codex assisted with Jingchen's globe, story and preprocessing modules, data checks, shared integration fixes and this report. "
                "Existing teammate chart and layout work was retained and revised during integration. The module credits follow the team's documented allocation. "
                "The team remains responsible for checking, understanding, editing and disclosing the assisted work before submission.", "ReportSmall"),
              PageBreak()]
@@ -201,6 +204,7 @@ def main():
         ("Node 4", "Country/fuel/reset actions preserve explorer and story context."),
         ("Node 5", "Fingerprints allocate exactly 100 squares and handle empty data."),
         ("Node 6", "All five story facts derive from the same data as the explorer."),
+        ("Node 7", "Small text over every fuel/group fill meets at least 4.5:1 contrast; trend endpoint ink also meets the benchmark."),
         ("Python 1", "Missing source columns are rejected."),
         ("Python 2", "Missing months and invalid numeric values are rejected."),
         ("Python 3", "Duplicate country/fuel/month records are rejected."),
@@ -209,26 +213,26 @@ def main():
         ("Python 6", "Monthly fuel sums must reconcile separately for each country."),
     ]
     body += [p("Validation and Reflection", "PageTitle"),
-             p("The implementation record reviewed on 6 December reports <b>12 automated tests passed</b>: six Node tests in "
+             p("The implementation record reviewed on 6 December reports <b>13 automated tests passed</b>: seven Node tests in "
                "tests/project.test.mjs and six Python tests in tests/test_prepare_data.py. git diff --check also passed. "
                "These checks cover the following behaviours; they do not constitute a user study."),
              table(["Passed", "Coverage"], tests, [67, WIDTH - 67], compact=True),
              heading("Browser inspection"),
              p("Local browser QA exercised Malta selection outside the 24 cards, Germany map selection with Enter, China fingerprint selection, "
-               "Nuclear treemap selection and Escape, Reset, and story step 3. No horizontal overflow was observed at 390 px or 1440 px; "
-               "the session recorded no console errors. The public Pages site loaded without signing in; Germany linkage and Reset passed, "
-               "and 11 published application assets matched local files byte for byte. These bounded functional and layout checks are not a formal accessibility audit or evidence of audience comprehension.", "ReportSmall"),
+               "Nuclear treemap selection and Escape, and Reset. No horizontal overflow was observed at 390 px or 1440 px, and no console errors were recorded. "
+               "The public Pages site loaded without signing in; all five story navigation steps, Germany linkage and Reset passed. "
+               "Eleven published application assets matched local files byte for byte. These functional and layout checks are not a formal accessibility audit or evidence of audience comprehension.", "ReportSmall"),
              heading("Reflection"),
-             p("<b>The denominator is a design decision.</b> A rising renewable share can coexist with rising fossil TWh. Keeping the absolute trend beside the "
+             p("<b>Lesson: the denominator is a design decision.</b> A rising renewable share can coexist with rising fossil TWh. Keeping the absolute trend beside the "
                "share map and preserving the treemap's total-generation denominator makes that distinction inspectable. Germany also changed total and nuclear generation, "
                "so paired lines support comparison rather than a causal claim."),
-             p("<b>Completeness is different from a zero.</b> The source changed between proposal and implementation, and not every fuel is reported for every country. "
+             p("<b>Challenge: completeness is different from a zero.</b> The source changed between proposal and implementation, and not every fuel is reported for every country. "
                "The fixed cohort, explicit source hash, per-country reconciliation and preservation of reported zeros prevent an apparently tidy grid from silently changing the evidence."),
-             p("<b>The globe creates tradeoffs.</b> Rotation adds geographic context but hides one hemisphere and makes tiny countries difficult to select. "
+             p("<b>Future improvements: navigation and evaluation.</b> Rotation adds geographic context but hides one hemisphere and makes tiny countries difficult to select. "
                "A complete country selector and detailed Malta/Singapore polygons address access, while fingerprints provide a stable comparison surface. "
                "The next evaluation should test whether students can correctly distinguish share change from output change and complete T1-T3 with keyboard and touch. "
                "That evaluation has not been conducted.", "ReportSmall"),
-             heading("Limits, sources and delivery status"),
+             heading("Limitations and sources"),
              p("The cohort is neither a world total nor a representative sample; much of Africa is absent. Generation is not capacity, consumption or emissions. "
                "Hydro varies with rainfall, bioenergy is classified as renewable, monthly sums may differ from Ember's reconciled yearly dataset, and later revisions can change history.", "ReportSmall"),
              p('<link href="https://ember-energy.org/data/monthly-electricity-data/" color="#1f5fa8">Ember Monthly Electricity Data</link> '
@@ -237,12 +241,11 @@ def main():
                '<link href="https://d3js.org/" color="#1f5fa8">D3 v7.9.0</link> (ISC). '
                'Implementation evidence: README.md, data/metadata.json, docs/requirements-checklist.md and the two test suites. '
                'Design baseline: the team\'s submitted three-page proposal, 25 November 2026.', "ReportSmall"),
-             p(("The current public deployment has been inspected. " if args.public_verified else
-                "This report records local implementation and validation; public deployment is not attested here. ") +
-               "Presentation participation and Gradescope submission are not recorded as completed. This draft requires team review before course submission.", "ReportSmall")]
+             p(("The current public deployment has been inspected. " if args.public_verified else "") +
+               "Implementation and validation are recorded as of 6 December 2026.", "ReportSmall")]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(str(args.output), pagesize=letter, rightMargin=44, leftMargin=44,
-                            topMargin=45, bottomMargin=48, title="Power Atlas - Final Project Report Draft",
+                            topMargin=45, bottomMargin=48, title="Power Atlas - Final Project Report",
                             author="Rohan Ahmad and Jingchen Gao", subject="Information Visualization final project")
     doc.build(body, onFirstPage=footer, onLaterPages=footer)
     from pypdf import PdfReader
