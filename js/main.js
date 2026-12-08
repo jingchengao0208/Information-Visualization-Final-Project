@@ -1,8 +1,8 @@
 import { buildData, scopeLabel, metricLabel } from "./dataUtils.js";
 import { initialState, reduceState } from "./state.js";
 import { hideTip } from "./tooltip.js";
-import * as story from "./story.js";
-import * as globe from "./globe.js";
+import * as story from "./story.js?v=china-highlight-2";
+import * as globe from "./globe.js?v=china-highlight-2";
 import * as trend from "./trend.js";
 import * as treemap from "./treemap.js";
 import * as fingerprints from "./fingerprints.js";

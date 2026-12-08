@@ -63,6 +63,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
   const paths = svg.append("g").attr("class", "globe-countries").selectAll("path")
     .data(features, codeOf).join("path")
     .attr("class", "globe-country")
+    .attr("data-iso3", codeOf)
     .attr("vector-effect", "non-scaling-stroke")
     .attr("role", f => !story && countryCodes.has(codeOf(f)) ? "button" : null)
     .style("cursor", f => !story && countryCodes.has(codeOf(f)) ? "pointer" : "grab")
