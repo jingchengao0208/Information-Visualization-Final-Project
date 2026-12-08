@@ -1,12 +1,12 @@
 export const FUELS = [
-  { fuel: "Solar", group: "Renewables", color: "#d89a00" },
+  { fuel: "Solar", group: "Renewables", color: "#cc9200" },
   { fuel: "Wind", group: "Renewables", color: "#3a9fd0" },
   { fuel: "Bioenergy", group: "Renewables", color: "#5a9a2a" },
   { fuel: "Hydro", group: "Renewables", color: "#1f5fa8" },
   { fuel: "Other renewables", group: "Renewables", color: "#14a89a" },
   { fuel: "Nuclear", group: "Nuclear", color: "#9b6bc4" },
   { fuel: "Gas", group: "Fossil", color: "#e07a3f" },
-  { fuel: "Coal", group: "Fossil", color: "#8b4513" },
+  { fuel: "Coal", group: "Fossil", color: "#8c5216" },
   { fuel: "Other fossil", group: "Fossil", color: "#c2577a" }
 ];
 

@@ -168,5 +168,5 @@ function crumbs(groupName) {
     .property("disabled", !groupName)
     .on("click", () => { hideTip(); actions.onFuelClick(lastState.selectedMetric, []); });
   nav.selectAll("span").data(groupName ? ["›", groupName] : []).join("span")
-    .text(d => d).style("color", "#1b2333").style("font-weight", 600);
+    .text(d => d).style("color", "var(--ink)").style("font-weight", 600);
 }
