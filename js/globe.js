@@ -4,7 +4,8 @@ import { reducedMotion } from "./palette.js";
 let instanceId = 0;
 let explorer;
 const HOME = [-15, -20, 0];
-const NO_DATA = "#dce1e7";
+const NO_DATA = "#2c3c4d";
+const SHARE_COLORS = ["#ed789d", "#758fa7", "#62d9f6"];
 const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
 const number = v => d3.format(".2f")(v);
 const signed = v => `${v > 0 ? "+" : v < 0 ? "−" : ""}${number(Math.abs(v))}`;
@@ -29,26 +30,42 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     .style("touch-action", "none").style("cursor", "grab");
   svg.append("title").text("Electricity generation share change, 2019 to 2025");
   const defs = svg.append("defs");
-  const ocean = defs.append("radialGradient").attr("id", `${id}-ocean`).attr("cx", "35%").attr("cy", "30%");
-  ocean.append("stop").attr("offset", "0%").attr("stop-color", "#fbfdff");
-  ocean.append("stop").attr("offset", "100%").attr("stop-color", "#e8f1f8");
-  const sphere = svg.append("path").datum({ type: "Sphere" })
-    .attr("fill", `url(#${id}-ocean)`).attr("stroke", "#b9cbdc").attr("stroke-width", 1);
+  function radialGradient(name, cx, cy, stops) {
+    const gradient = defs.append("radialGradient").attr("id", `${id}-${name}`)
+      .attr("cx", cx).attr("cy", cy).attr("r", "70%");
+    for (const [offset, color, opacity = 1] of stops) {
+      gradient.append("stop").attr("offset", offset).attr("stop-color", color).attr("stop-opacity", opacity);
+    }
+    return `url(#${id}-${name})`;
+  }
+  const oceanFill = radialGradient("ocean", "34%", "28%", [
+    ["0%", "#244967"], ["52%", "#112b42"], ["100%", "#050f1d"]
+  ]);
+  const atmosphereFill = radialGradient("atmosphere", "50%", "50%", [
+    ["0%", "#3b91c7", 0], ["63%", "#3b91c7", 0], ["66%", "#72d6ff", .48], ["72%", "#3b91c7", 0]
+  ]);
+  const limbFill = radialGradient("limb", "39%", "34%", [
+    ["0%", "#c6e7ff", .04], ["60%", "#c6e7ff", 0], ["79%", "#041125", .12], ["100%", "#041125", .28]
+  ]);
+  const rimGradient = defs.append("linearGradient").attr("id", `${id}-rim`)
+    .attr("x1", "12%").attr("y1", "3%").attr("x2", "88%").attr("y2", "100%");
+  for (const [offset, color] of [["0%", "#b8eaff"], ["42%", "#5cadde"], ["100%", "#204a66"]]) {
+    rimGradient.append("stop").attr("offset", offset).attr("stop-color", color);
+  }
+  const atmosphere = svg.append("circle").attr("fill", atmosphereFill).attr("pointer-events", "none");
+  const orbit = svg.append("circle").attr("class", "globe-orbit").attr("pointer-events", "none");
+  const sphere = svg.append("circle").attr("fill", oceanFill);
   const graticule = svg.append("path").datum(d3.geoGraticule10())
-    .attr("fill", "none").attr("stroke", "#cad7e3").attr("stroke-width", 0.55).attr("opacity", 0.6)
-    .attr("pointer-events", "none");
+    .attr("class", "globe-graticule").attr("pointer-events", "none");
   const paths = svg.append("g").attr("class", "globe-countries").selectAll("path")
     .data(features, codeOf).join("path")
-    .attr("class", "globe-country").attr("stroke", "#fff").attr("stroke-width", 0.55)
+    .attr("class", "globe-country")
     .attr("vector-effect", "non-scaling-stroke")
     .attr("role", f => !story && countryCodes.has(codeOf(f)) ? "button" : null)
     .style("cursor", f => !story && countryCodes.has(codeOf(f)) ? "pointer" : "grab")
     .on("pointerenter", showTooltip).on("pointermove", showTooltip)
     .on("pointerleave", hideTooltip).on("blur", hideTooltip)
-    .on("focus", function(event, f) {
-      d3.select(this).attr("stroke", "#152d45").attr("stroke-width", 2);
-      showTooltip(event, f);
-    })
+    .on("focus", showTooltip)
     .on("click", (event, f) => {
       if (!story && countryCodes.has(codeOf(f)) && !event.defaultPrevented) {
         hideTooltip();
@@ -63,9 +80,13 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
         actions.onCountryClick(codeOf(f));
       }
     });
-  const selectedPath = svg.append("path").attr("class", "globe-selected")
-    .attr("fill", "none").attr("stroke", "#152d45").attr("stroke-width", 2.3)
-    .attr("vector-effect", "non-scaling-stroke").attr("pointer-events", "none");
+  const limb = svg.append("circle").attr("fill", limbFill).attr("pointer-events", "none");
+  const rim = svg.append("circle").attr("fill", "none").attr("stroke", `url(#${id}-rim)`)
+    .attr("stroke-width", 1.25).attr("pointer-events", "none");
+  const selectedPaths = svg.append("g").attr("pointer-events", "none").selectAll("path")
+    .data(["shadow", "line"]).join("path")
+    .attr("class", layer => `globe-selected globe-selected-${layer}`)
+    .attr("vector-effect", "non-scaling-stroke");
   const controls = shell.append("div").attr("class", "globe-controls")
     .attr("role", "group").attr("aria-label", "Globe rotation controls");
   for (const [label, symbol, dx, dy] of [
@@ -98,17 +119,20 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     .attr("aria-label", "Diverging scale in percentage points: pink means share fell, blue means share rose")
     .style("display", "block").style("width", "100%").style("max-width", "360px");
   const legendGradient = legendSvg.append("defs").append("linearGradient").attr("id", `${id}-legend`);
-  for (const [offset, color] of [["0%", "#d35d87"], ["50%", "#f7f8fa"], ["100%", "#287cb5"]]) {
+  for (const [index, color] of SHARE_COLORS.entries()) {
+    const offset = `${index * 50}%`;
     legendGradient.append("stop").attr("offset", offset).attr("stop-color", color);
   }
   legendSvg.append("rect").attr("x", 20).attr("y", 2).attr("width", 280).attr("height", 10)
-    .attr("rx", 3).attr("fill", `url(#${id}-legend)`).attr("stroke", "#cbd5df");
+    .attr("class", "globe-legend-swatch").attr("rx", 3).attr("fill", `url(#${id}-legend)`);
+  legendSvg.append("line").attr("class", "globe-legend-neutral")
+    .attr("x1", 160).attr("x2", 160).attr("y1", 2).attr("y2", 15);
   const legendLabels = legendSvg.selectAll("text").data([0, 1, 2]).join("text")
     .attr("x", d => [20, 160, 300][d]).attr("y", 30)
     .attr("text-anchor", d => ["start", "middle", "end"][d])
     .attr("font-size", 11).attr("fill", "#5a6375");
   const note = shell.append("p").attr("class", "globe-note")
-    .text(`Drag to rotate · grey = outside the ${data.countries.length}-country cohort.${story ? "" : " Tiny countries: use the country selector."}`);
+    .text(`Drag to rotate · dark grey = outside the ${data.countries.length}-country cohort.${story ? "" : " Tiny countries: use the country selector."}`);
   const live = shell.append("p").attr("class", "globe-selection-summary").attr("aria-live", "polite");
   const tooltip = d3.select("body").append("div").attr("class", "tooltip globe-tooltip")
     .attr("id", `${id}-tooltip`).attr("role", "tooltip").style("position", "fixed");
@@ -162,26 +186,28 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
   function resetView() { rotateTo(HOME); hideTooltip(); }
   function draw() {
     if (destroyed) return;
-    sphere.attr("d", path);
     graticule.attr("d", path);
     const center = projection.invert([width / 2, height / 2]);
     paths.attr("d", path).attr("tabindex", f => !story && countryCodes.has(codeOf(f)) &&
       d3.geoDistance(d3.geoCentroid(f), center) < Math.PI / 2 ? 0 : null);
-    selectedPath.datum(featureByCode.get(selected) || null).attr("d", f => f ? path(f) : null);
+    const selectedFeature = featureByCode.get(selected);
+    selectedPaths.attr("d", selectedFeature ? path(selectedFeature) : null);
   }
   function resize() {
-    const nextWidth = Math.max(240, Math.round(container.getBoundingClientRect().width || 400));
+    const nextWidth = Math.max(240, Math.round(canvas.node().getBoundingClientRect().width || 400));
     if (nextWidth === width && svg.attr("viewBox")) return;
     width = nextWidth;
     height = Math.round(clamp(width * (story ? 0.84 : 0.86), 230, story ? 470 : 500));
-    radius = Math.min(width, height) / 2 - 12;
+    radius = Math.min(width, height) / 2 - 14;
     svg.attr("viewBox", `0 0 ${width} ${height}`);
     projection.translate([width / 2, height / 2]).scale(radius);
+    for (const [circle, padding] of [[atmosphere, 14], [orbit, 12], [sphere, 0], [limb, 0], [rim, 0]]) {
+      circle.attr("cx", width / 2).attr("cy", height / 2).attr("r", radius + padding);
+    }
     draw();
   }
   function hideTooltip() {
     tooltip.classed("visible", false);
-    paths.attr("stroke", "#fff").attr("stroke-width", 0.55);
   }
   function showTooltip(event, feature) {
     if (destroyed || event.buttons) return;
@@ -210,7 +236,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
       }));
       const values = [...stats.values()].map(d => d.delta);
       const low = Math.min(-1, Math.floor(d3.min(values))), high = Math.max(1, Math.ceil(d3.max(values)));
-      color = d3.scaleLinear().domain([low, 0, high]).range(["#d35d87", "#f7f8fa", "#287cb5"]).clamp(true);
+      color = d3.scaleLinear().domain([low, 0, high]).range(SHARE_COLORS).clamp(true);
       legendLabels.text(i => [`${low} pp`, "0", `+${high} pp`][i]);
       paths.attr("fill", f => stats.has(codeOf(f)) ? color(stats.get(codeOf(f)).delta) : NO_DATA);
     }
@@ -236,7 +262,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     draw();
   }
   const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(resize) : null;
-  observer?.observe(container);
+  observer?.observe(canvas.node());
   if (!observer) window.addEventListener("resize", resize);
   resize();
   if (!features.length) note.text("Country boundaries could not be loaded. Country selection remains available below.");

@@ -56,6 +56,11 @@ test("fuel zoom and reset preserve exploration and story context", () => {
   state = reduceState(state, { type: "mode", mode: "explore" });
   state = reduceState(state, { type: "reset" });
   assert.deepEqual(state, { ...original, mode: "explore", activeStep: 4 });
+  const germanyLink = { type: "explore-country", iso3: "DEU" };
+  const germany = reduceState({ ...state, mode: "story" }, germanyLink);
+  assert.equal(germany.mode, "explore");
+  assert.equal(germany.selectedCountry, "DEU");
+  assert.deepEqual(reduceState(germany, germanyLink), germany);
   assert.equal(original.selectedCountry, null);
   assert.equal(reduceState(state, { type: "fuel", metric: "Demand" }), state);
   assert.equal(reduceState(state, { type: "step", index: 5 }), state);
@@ -92,4 +97,6 @@ test("story facts derive from the same generation data as the explorer", () => {
   assert.ok(metricValue(mix(data, "DEU", 2025), "Fossil") < metricValue(mix(data, "DEU", 2019), "Fossil"));
   assert.ok(metricValue(mix(data, "CHN", 2025), "Fossil") > metricValue(mix(data, "CHN", 2019), "Fossil"));
   assert.match(facts[4].text, /79\.1%/);
+  assert.equal(facts[4].shareChange, "−6.8 pp");
+  assert.equal(facts[4].generationChange, "+898 TWh");
 });

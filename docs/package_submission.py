@@ -15,9 +15,11 @@ def main():
     parser = argparse.ArgumentParser(description="Package the Gradescope source-code submission.")
     parser.add_argument("--output", type=Path, default=ROOT / "output/submission/Power-Atlas-Source-Code.zip")
     args = parser.parse_args()
-    files = [ROOT / name for name in ("index.html", "styles.css", "package.json", "prepare_data.py")]
+    files = [ROOT / name for name in ("index.html", "package.json", "prepare_data.py")]
+    files.extend(path for path in ROOT.glob("*.css") if path.is_file())
     for folder, pattern in (("js", "*.js"), ("data", "*.csv"), ("data", "*.json"),
-                            ("data", "*.geojson"), ("lib", "*"), ("tests", "*.py"), ("tests", "*.mjs")):
+                            ("data", "*.geojson"), ("lib", "*"), ("assets/chapters", "*.webp"),
+                            ("tests", "*.py"), ("tests", "*.mjs")):
         files.extend(path for path in (ROOT / folder).glob(pattern) if path.is_file() and path.name != ".DS_Store")
     payload = {f"src/{path.relative_to(ROOT).as_posix()}": path.read_bytes() for path in sorted(set(files))}
     readme = (ROOT / "README.md").read_text()

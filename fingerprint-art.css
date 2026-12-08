@@ -1,0 +1,240 @@
+.fp-compare {
+  --fp-ink: #eff9f9;
+  --fp-muted: #b4c9d0;
+  --fp-line: #304752;
+  --fp-mint: #8ee9d1;
+  --fp-amber: #ffc37b;
+  margin: 12px 0 22px;
+  padding: clamp(12px, 2.2vw, 26px);
+  color: var(--fp-ink);
+  background: #08131c;
+  border: 1px solid var(--fp-line);
+  border-radius: var(--radius);
+  font-variant-numeric: tabular-nums;
+}
+
+.fp-compare-header,
+.fp-compare-country-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.fp-compare-header {
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.fp-compare-header h4,
+.fp-compare-country-header h5 {
+  margin: 0;
+  line-height: 1.14;
+}
+
+.fp-compare-header h4 {
+  font-size: clamp(20px, 3vw, 32px);
+  letter-spacing: -.035em;
+}
+
+.fp-compare-instructions {
+  max-width: 55ch;
+  margin: 6px 0 0;
+  color: var(--fp-muted);
+  font-size: .9rem;
+}
+
+.fp-compare-years {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--fp-line);
+  border-radius: 10px;
+  background: #0d1c28;
+}
+
+.fp-compare-years button {
+  min-width: 4rem;
+  min-height: 2.5rem;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--fp-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fp-compare-years button:hover {
+  background: #1c3441;
+}
+
+.fp-compare-years button[aria-pressed="true"] {
+  color: #08131c;
+  background: var(--fp-mint);
+}
+
+.fp-compare :is(button, summary):focus-visible {
+  outline: 2px solid var(--fp-mint);
+  outline-offset: 3px;
+}
+
+.fp-compare-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.fp-compare-country {
+  min-width: 0;
+  padding: clamp(11px, 1.6vw, 19px);
+  border: 1px solid var(--fp-line);
+  border-radius: 10px;
+  background: linear-gradient(145deg, #152b38, #0f1c28 60%);
+}
+
+.fp-compare-country-header {
+  margin-bottom: 13px;
+}
+
+.fp-compare-country-header h5 {
+  font-size: clamp(19px, 2vw, 25px);
+}
+
+.fp-compare-year {
+  color: var(--fp-muted);
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.fp-compare-viz {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(10px, 1.5vw, 22px);
+  align-items: center;
+}
+
+.fp-compare-grid {
+  display: block;
+  width: min(100%, 205px);
+  height: auto;
+}
+
+.fp-compare-grid rect {
+  transition: fill 360ms ease var(--fp-cell-delay, 0ms);
+}
+
+.fp-compare-stats {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+.fp-compare-stats dt,
+.fp-compare-change span {
+  color: var(--fp-muted);
+  font-size: .78rem;
+  line-height: 1.3;
+}
+
+.fp-compare-stats dd {
+  margin: 2px 0 0;
+  font-size: clamp(15px, 2.2vw, 22px);
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.fp-compare-stats dd.fp-compare-renew {
+  color: var(--fp-mint);
+  font-size: clamp(21px, 3.25vw, 39px);
+}
+
+.fp-compare-change {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 15px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--fp-line);
+}
+
+.fp-compare-change strong {
+  color: var(--fp-amber);
+  font-size: .9rem;
+}
+
+.fp-compare-details {
+  margin-top: 7px;
+  font-size: .8rem;
+}
+
+.fp-compare-details summary {
+  width: fit-content;
+  color: var(--fp-muted);
+  cursor: pointer;
+}
+
+.fp-compare-details summary:hover {
+  color: var(--fp-ink);
+}
+
+.fp-compare-details table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.fp-compare-details :is(th, td) {
+  padding: 4px 5px;
+  border-bottom: 1px solid var(--fp-line);
+}
+
+.fp-compare-details tbody th {
+  font-weight: 500;
+}
+
+.fp-compare-details [data-year] {
+  text-align: right;
+}
+
+.fp-compare[data-year="2019"] .fp-compare-details [data-year="2019"],
+.fp-compare[data-year="2025"] .fp-compare-details [data-year="2025"] {
+  color: var(--fp-mint);
+  background: #162f39;
+  font-weight: 700;
+}
+
+.fp-compare-swatch {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+.fp-compare-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 740px) {
+  .fp-compare-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fp-compare-grid rect {
+    transition: none;
+  }
+}

@@ -1,0 +1,61 @@
+.globe-svg {
+  isolation: isolate;
+  overflow: visible;
+}
+
+.globe-orbit {
+  fill: none;
+  stroke: #8cc5e5;
+  stroke-dasharray: 1 5;
+  stroke-opacity: .25;
+  stroke-width: 1;
+}
+
+.globe-graticule {
+  fill: none;
+  stroke: #a0c3de;
+  stroke-opacity: .22;
+  stroke-width: .55;
+}
+
+.globe-country {
+  stroke: #0b1d2e;
+  stroke-linejoin: round;
+  stroke-width: .6;
+}
+
+.globe-country:hover,
+.globe-country:focus-visible {
+  stroke: #f0fbff;
+  stroke-width: 1.4;
+}
+
+.globe-country:focus-visible {
+  outline: none;
+}
+
+.globe-selected {
+  fill: none;
+  stroke-linejoin: round;
+}
+
+.globe-selected-shadow {
+  stroke: #0b1d2e;
+  stroke-width: 4;
+}
+
+.globe-selected-line {
+  stroke: #fff3d7;
+  stroke-width: 1.65;
+}
+
+.globe-legend-swatch {
+  stroke: #a7bfce;
+  stroke-opacity: .7;
+  stroke-width: .75;
+}
+
+.globe-legend-neutral {
+  stroke: #edf5fa;
+  stroke-width: 1.15;
+}

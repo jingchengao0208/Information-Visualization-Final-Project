@@ -1,9 +1,12 @@
 import { FUELS, GROUPS, FUEL_COLOR, fmtTWh, fmtPct, fmtPP } from "./palette.js";
-import { mix, total, metricShare, metricLabel } from "./dataUtils.js";
+import { mix, total, metricValue, metricShare, metricLabel } from "./dataUtils.js";
 import { showTip, hideTip, escapeHTML } from "./tooltip.js";
 
 const COUNT = 24;
 const SIZE = 10, GAP = 1;
+const GRID_WIDTH = 10 * (SIZE + GAP) - GAP;
+const COMPARE_YEARS = [2019, 2025];
+const COMPARE_COUNTRIES = ["DEU", "CHN"];
 
 let data, actions, cards, items, selectedMetric = "Renewables";
 
@@ -34,6 +37,7 @@ export function init(container, d, a) {
     .slice(0, COUNT);
 
   legend();
+  initComparison(container, d);
 
   cards = d3.select(container).selectAll("button.card").data(items, c => c.iso3).join("button")
     .attr("class", "card").attr("type", "button")
@@ -41,15 +45,114 @@ export function init(container, d, a) {
     .on("pointerenter pointermove focus", (event, c) => tip(event, c))
     .on("pointerleave blur", hideTip);
   cards.append("div").attr("class", "card-name").text(c => c.name);
-  const svg = cards.append("svg")
-    .attr("viewBox", `0 0 ${10 * (SIZE + GAP) - GAP} ${10 * (SIZE + GAP) - GAP}`)
-    .attr("aria-hidden", "true");
-  svg.selectAll("rect").data(c => c.squares).join("rect")
+  drawSquares(cards.append("svg").attr("aria-hidden", "true"), c => c.squares);
+  cards.append("div").attr("class", "card-meta");
+}
+
+function drawSquares(svg, squares) {
+  svg.attr("viewBox", `0 0 ${GRID_WIDTH} ${GRID_WIDTH}`);
+  return svg.selectAll("rect").data(squares).join("rect")
     .attr("x", (f, i) => (i % 10) * (SIZE + GAP))
     .attr("y", (f, i) => Math.floor(i / 10) * (SIZE + GAP))
     .attr("width", SIZE).attr("height", SIZE).attr("rx", 1.5)
     .attr("fill", f => FUEL_COLOR.get(f));
-  cards.append("div").attr("class", "card-meta");
+}
+
+function initComparison(container, d) {
+  if (COMPARE_COUNTRIES.some(iso3 => !d.names.has(iso3))) return;
+  const pair = COMPARE_COUNTRIES.map(iso3 => ({
+    name: d.names.get(iso3),
+    years: new Map(COMPARE_YEARS.map(year => {
+      const m = mix(d, iso3, year);
+      return [year, {
+        squares: allocate(m),
+        renewables: metricShare(m, "Renewables"),
+        fossilShare: metricShare(m, "Fossil"),
+        fossilTWh: metricValue(m, "Fossil"),
+        totalTWh: total(m),
+        sourceShares: FUELS.map(f => metricShare(m, f.fuel))
+      }];
+    }))
+  }));
+
+  const comparison = document.createElement("section");
+  comparison.className = "fp-compare";
+  comparison.setAttribute("aria-labelledby", "fp-compare-title");
+  const subtitle = container.parentElement.querySelector("#fp-sub");
+  container.parentElement.insertBefore(comparison, subtitle || container);
+
+  const root = d3.select(comparison);
+  const header = root.append("header").attr("class", "fp-compare-header");
+  const heading = header.append("div");
+  heading.append("h4").attr("id", "fp-compare-title").text("Germany and China, side by side");
+  heading.append("p").attr("class", "fp-compare-instructions")
+    .text("Switch years to see the mix change. Each square represents about 1% of electricity generation.");
+  const yearButtons = header.append("div")
+    .attr("class", "fp-compare-years").attr("role", "group").attr("aria-label", "Comparison year")
+    .selectAll("button").data(COMPARE_YEARS).join("button")
+    .attr("type", "button").text(year => year)
+    .on("click", (event, year) => showYear(year));
+
+  const pairCards = root.append("div").attr("class", "fp-compare-pair")
+    .selectAll("article").data(pair).join("article").attr("class", "fp-compare-country");
+  const countryHead = pairCards.append("header").attr("class", "fp-compare-country-header");
+  countryHead.append("h5").text(c => c.name);
+  const yearLabel = countryHead.append("span").attr("class", "fp-compare-year");
+  const body = pairCards.append("div").attr("class", "fp-compare-viz");
+  const grids = body.append("svg").attr("class", "fp-compare-grid").attr("role", "img");
+  const stats = body.append("dl").attr("class", "fp-compare-stats");
+  const renew = stat(stats, "Renewable share", "fp-compare-renew");
+  const fossil = stat(stats, "Fossil share");
+  const totalGeneration = stat(stats, "Total generation");
+  const change = pairCards.append("p").attr("class", "fp-compare-change");
+  change.append("span").text("Fossil generation, 2019 to 2025");
+  change.append("strong").text(c => COMPARE_YEARS.map(year => fmtTWh(c.years.get(year).fossilTWh)).join(" → "));
+  pairCards.each(function(c) { sourceTable(d3.select(this), c); });
+  const announcement = root.append("p").attr("class", "fp-compare-status").attr("role", "status");
+
+  function showYear(year, announce = true) {
+    yearButtons.attr("aria-pressed", value => String(value === year));
+    yearLabel.text(year);
+    root.attr("data-year", year);
+    drawSquares(grids, c => c.years.get(year).squares)
+      .style("--fp-cell-delay", (f, i) => `${(i % 10 + Math.floor(i / 10)) * 12}ms`);
+    grids.attr("aria-label", c => {
+      const snapshot = c.years.get(year);
+      return `${c.name}, ${year} electricity mix. Approximate 100-cell grid. ` +
+        `${fmtPct(snapshot.renewables)} renewable and ${fmtPct(snapshot.fossilShare)} fossil. Source shares are listed below.`;
+    });
+    renew.text(c => fmtPct(c.years.get(year).renewables));
+    fossil.text(c => fmtPct(c.years.get(year).fossilShare));
+    totalGeneration.text(c => fmtTWh(c.years.get(year).totalTWh));
+    if (announce) announcement.text(`Showing ${year} electricity mixes for Germany and China.`);
+  }
+
+  showYear(COMPARE_YEARS.at(-1), false);
+}
+
+function stat(list, label, className = "") {
+  const row = list.append("div");
+  row.append("dt").text(label);
+  return row.append("dd").attr("class", className);
+}
+
+function sourceTable(country, c) {
+  const details = country.append("details").attr("class", "fp-compare-details");
+  details.append("summary").text("Source shares by year");
+  const table = details.append("table").attr("aria-label", `${c.name} electricity generation shares by source`);
+  const heading = table.append("thead").append("tr");
+  heading.append("th").attr("scope", "col").text("Source");
+  heading.selectAll("th[data-year]").data(COMPARE_YEARS).join("th")
+    .attr("scope", "col").attr("data-year", year => year).text(year => year);
+  const rows = table.append("tbody").selectAll("tr").data(FUELS).join("tr");
+  const labels = rows.append("th").attr("scope", "row");
+  labels.append("span").attr("class", "fp-compare-swatch").attr("aria-hidden", "true")
+    .style("background-color", f => f.color);
+  labels.append("span").text(f => f.fuel);
+  rows.selectAll("td").data((f, index) => COMPARE_YEARS.map(year => ({
+    year, share: c.years.get(year).sourceShares[index]
+  }))).join("td")
+    .attr("data-year", cell => cell.year).text(cell => fmtPct(cell.share));
 }
 
 function legend() {

@@ -1,0 +1,138 @@
+.fossil-comparison {
+  --comparison-down: #8ee9d1;
+  --comparison-up: #ffc37b;
+  margin-top: 1rem;
+  padding: .65rem .75rem .55rem;
+  border: 1px solid rgba(153, 207, 223, .24);
+  border-radius: 12px;
+  background: rgba(7, 18, 27, .83);
+  color: #f0f7f8;
+  font-size: .79rem;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+.fossil-comparison-header,
+.fossil-comparison-country-header,
+.fossil-comparison-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .3rem .55rem;
+}
+
+.fossil-comparison .fossil-comparison-header h3 {
+  margin: 0;
+  font-size: .86rem;
+  font-weight: 720;
+}
+
+.fossil-comparison-toggle {
+  display: inline-flex;
+  max-width: 100%;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid rgba(153, 207, 223, .28);
+  border-radius: 7px;
+  background: #07121b;
+}
+
+.fossil-comparison-toggle button {
+  min-height: 30px;
+  padding: .24rem .38rem;
+  border: 0;
+  border-radius: 4px;
+  color: #b1c1ca;
+  background: transparent;
+  font: inherit;
+  font-size: .74rem;
+  font-weight: 680;
+  cursor: pointer;
+}
+
+.fossil-comparison-toggle button[aria-pressed="true"] {
+  color: #d8fcf2;
+  background: #214b49;
+}
+
+.fossil-comparison-toggle button:not([aria-pressed="true"]):hover { color: #fff; }
+
+.fossil-comparison-countries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem;
+  margin: .6rem 0 .4rem;
+}
+
+.fossil-comparison-country {
+  min-width: 0;
+  padding: .38rem .5rem;
+  border-radius: 6px;
+  background: rgba(125, 164, 182, .09);
+}
+
+.fossil-comparison-country h4 {
+  font: inherit;
+  font-weight: 740;
+  margin: 0;
+}
+
+.fossil-comparison-change { font-weight: 700; white-space: nowrap; }
+.fossil-comparison-change[data-direction="-1"] { color: var(--comparison-down); }
+.fossil-comparison-change[data-direction="1"] { color: var(--comparison-up); }
+
+.fossil-comparison-tracks {
+  display: grid;
+  gap: 3px;
+  margin: .35rem 0;
+}
+
+.fossil-comparison-track {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(193, 211, 218, .12);
+  overflow: hidden;
+}
+
+.fossil-comparison-track i {
+  display: block;
+  width: var(--bar-width, 0%);
+  height: 100%;
+  border-radius: inherit;
+  background: #bb8f64;
+  transition: width 280ms ease;
+}
+
+.fossil-comparison-track:last-child i { background: var(--comparison-up); }
+.fossil-comparison-reading { color: #e2eaf0; }
+
+.fossil-comparison-footer,
+.fossil-comparison-footer p {
+  margin: 0;
+  color: #b7c7d1;
+  font-size: .69rem;
+}
+
+.fossil-comparison-legend { display: flex; gap: .55rem; }
+
+.fossil-comparison-legend span::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  margin-right: .28rem;
+  background: #bb8f64;
+}
+
+.fossil-comparison-legend span:last-child::before { background: var(--comparison-up); }
+
+.fossil-comparison-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

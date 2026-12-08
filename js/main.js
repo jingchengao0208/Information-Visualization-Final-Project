@@ -32,6 +32,9 @@ const actions = {
     if (iso3 && !data.names.has(iso3)) return;
     dispatch({ type: "country", iso3: iso3 || null });
   },
+  onExploreCountry(iso3) {
+    if (data.names.has(iso3)) dispatch({ type: "explore-country", iso3 });
+  },
   onFuelClick(metric, path) {
     dispatch({ type: "fuel", metric, path });
   },

@@ -18,9 +18,11 @@ Open [localhost:4173](http://localhost:4173/). D3 v7.9.0, the prepared data and 
 
 ## Explore
 
-Scroll through the story or use its Previous/Next buttons. In the explorer, rotate the globe by dragging, arrow keys or the rotation buttons. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe metric and fingerprint order and labels. Reset restores all 79 countries, Renewables and the treemap root.
+Scroll through the story or jump directly to a chapter using the controls beneath the opening globe. In the China chapter, switch between fossil power's share and generation to compare how Germany and China changed. The Germany and China chapters both link to the explorer with the relevant country selected.
 
-The line chart compares renewable and fossil generation in TWh. The globe shows the selected metric's change in generation share, in percentage points. The treemap shows the 2025 mix; its percentages always refer to all generation, including when a group is expanded. Fingerprints show the 24 largest generators in the cohort using rounded 100-square fuel mixes; hover or keyboard focus gives exact values.
+In the explorer, rotate the globe by dragging, arrow keys or the rotation buttons. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe metric and fingerprint order and labels. Reset restores all 79 countries, Renewables and the treemap root.
+
+The line chart compares renewable and fossil generation in TWh. The globe shows the selected metric's change in generation share, in percentage points. The treemap shows the 2025 mix. Its percentages refer to all generation, including when a group is expanded. The fingerprint comparison shows Germany and China in 2019 and 2025, with exact values available in a table. The 24 largest generators in the cohort appear below as rounded 100-square fuel mixes. Hover or use keyboard focus for exact values.
 
 ## Modules
 
@@ -28,6 +30,7 @@ The line chart compares renewable and fossil generation in TWh. The globe shows 
 |---|---|
 | `js/globe.js` | Rotatable globe, country selection, legends and shared story/explorer globe renderer — Jingchen |
 | `js/story.js` | Scroll navigation, globe presets and story text calculated from the data — Jingchen |
+| `js/story-comparison.js` | Germany and China fossil power comparison in percent and TWh |
 | `prepare_data.py` | Monthly source validation and annual data preparation — Jingchen |
 | `js/trend.js` | Renewable and fossil generation line chart — Rohan |
 | `js/treemap.js` | Fuel mix and group zoom — Rohan |
@@ -121,6 +124,22 @@ Renewables include solar, wind, hydro, bioenergy and other renewables. Nuclear i
 - Electricity data: [Ember](https://ember-energy.org/data/monthly-electricity-data/), CC BY 4.0; transformations and cohort selection are documented above.
 - Boundaries: [Natural Earth](https://www.naturalearthdata.com/), public domain. The map uses 1:110m countries, with 1:10m geometry for Malta and Singapore.
 - Visualization library: [D3](https://d3js.org/), v7.9.0, [ISC license](lib/D3-LICENSE); local copy in `lib/`.
+- [Chapter art](assets/chapters) uses original ImageGen illustrations encoded as 1672 × 941 WebP files.
+
+<details>
+<summary>ImageGen prompts for the chapter art</summary>
+
+Common prompt for all five scenes
+
+> Use case: photorealistic-natural. Create one original, high-resolution ultrawide landscape photograph to serve as a semi-transparent background for the Power Atlas electricity-data website. Approximately 16:9 or wider, full bleed, sharp natural photographic detail at high resolution. [Chapter scene below.] Use clean, understated film color grading and a consistent documentary-editorial style. The web interface will supply the text, overlays and data graphics. Entire image is a scene with no letters, numbers, labels, labels on buildings, logos, borders, diagram elements, or watermarks.
+
+- **overview.webp** Night side of Earth seen from low orbit as a broad, shallow curved horizon receding across the lower third of the frame. Across the land, delicate amber city lights glimmer beneath thin cloud and a cyan atmospheric rim. Cold deep navy open space above. The camera feels like a real orbital photograph, not a globe logo or a graphical model. Composition with the brightest texture on the far right and bottom edge; deep, quiet, empty upper and left regions.
+- **solar.webp** A high drone aerial over kilometer-scale photovoltaic arrays, strong diagonal repetition of solar modules and narrow dark access lanes, subtle silver reflections off deep blue glass. The brightest panels gather in the right half of the frame. The left edge is simple, darker land and gently shadowed rows. The frame has realistic small detail, a restrained cobalt and teal palette and a faint warm horizon haze.
+- **germany.webp** Wind turbines on open Central European farmland along a misty low horizon at blue hour, softly rolling fields and a few distant trees. Thin turbine silhouettes and rotor blades are cleanly legible on the right half, some fine grass and field detail below. Left and upper areas are quiet open deep slate sky. Restrained cool blue-green palette with a quiet muted amber glow near the horizon.
+- **china.webp** Atmospheric aerial night photograph of a large modern East Asian city and its electricity infrastructure, long elevated roads, lit industrial areas and a dense skyline fading into haze, modern urban scale without famous landmarks. The light concentrates along the right and lower side, with deep navy open sky and shadowed texture at the left. Sparse amber and turquoise night lights, no over-saturated neon, plausible documentary detail.
+- **conclusion.webp** Several high-voltage electrical transmission pylons receding across open terrain at last light, with sweeping transmission wires that pull the eye toward the horizon on the right. A thin band of muted copper light at the bottom, mostly midnight blue atmosphere and quiet negative space left and above. Delicate realistic silhouettes, rich low-light detail, editorial energy infrastructure photography.
+
+</details>
 
 Codex assisted with Jingchen's globe, story and data preparation modules, data checks, and integration fixes across the shared website. This assistance is disclosed as part of the project implementation.
 

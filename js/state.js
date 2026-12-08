@@ -10,6 +10,8 @@ export function reduceState(state, action) {
   switch (action.type) {
     case "country":
       return { ...state, selectedCountry: action.iso3 === state.selectedCountry ? null : action.iso3 };
+    case "explore-country":
+      return { ...state, selectedCountry: action.iso3, mode: "explore" };
     case "fuel": {
       if (!metrics.has(action.metric)) return state;
       const group = GROUP_OF.get(action.metric) || action.metric;

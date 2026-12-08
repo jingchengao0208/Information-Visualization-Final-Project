@@ -7,57 +7,109 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%231f5fa8'/><path d='M55 12 30 56h18l-6 32 28-46H52z' fill='%23f2b705'/></svg>">
   <meta name="description" content="A scroll story and linked explorer of Ember electricity generation data for 79 countries, 2019–2025.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="globe-art.css">
+  <link rel="stylesheet" href="comparison.css">
+  <link rel="stylesheet" href="fingerprint-art.css">
   <script src="lib/d3.v7.9.0.min.js" defer></script>
   <script src="js/main.js" type="module"></script>
 </head>
 <body>
   <a class="skip-link" href="#explore">Skip to explorer</a>
-  <main aria-busy="true">
-  <header class="hero">
-    <p class="eyebrow">Information Visualization · Final project · 2026</p>
-    <h1>Power Atlas</h1>
-    <p class="lede">Is renewable power replacing fossil power? Electricity generation in 79 countries, 2019–2025.</p>
-    <a class="scroll-cue" href="#story">Start the story</a>
-    <p id="load-error" class="load-error" hidden></p>
+  <header class="atlas-bar">
+    <a class="atlas-brand" href="#atlas-cover"><span class="atlas-mark" aria-hidden="true"></span>Power Atlas</a>
+    <nav aria-label="Main navigation">
+      <a class="atlas-nav-story" href="#chapter-mix">The story</a>
+      <a class="atlas-nav-explore" href="#explore">Explore <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
-
-  <section id="story" class="story" aria-label="Story">
-    <div class="story-graphic">
-      <div class="story-visual">
+  <main aria-busy="true">
+  <section id="story" class="story" data-scene="overview" data-cover="true" aria-label="The Power Atlas story">
+    <div class="story-stage">
+      <div class="story-backdrops" aria-hidden="true">
+        <img class="story-backdrop" data-backdrop="overview" src="assets/chapters/overview.webp" alt="" fetchpriority="high" decoding="async">
+        <img class="story-backdrop" data-backdrop="solar" src="assets/chapters/solar.webp" alt="" decoding="async">
+        <img class="story-backdrop" data-backdrop="germany" src="assets/chapters/germany.webp" alt="" decoding="async">
+        <img class="story-backdrop" data-backdrop="china" src="assets/chapters/china.webp" alt="" decoding="async">
+        <img class="story-backdrop" data-backdrop="conclusion" src="assets/chapters/conclusion.webp" alt="" decoding="async">
+      </div>
+      <div class="story-graphic">
         <div id="story-globe" class="globe-slot"></div>
-        <nav id="story-controls" class="story-nav" aria-label="Story steps">
-          <button type="button" data-previous>Previous step</button>
-          <span data-step-status>Step 1 of 5</span>
-          <button type="button" data-next>Next step</button>
-          <a href="#explore">Explore the data</a>
-        </nav>
       </div>
     </div>
-    <div class="story-steps">
-      <article class="step" data-step="0">
-        <span class="step-num">1</span>
-        <h2>Renewables grew from 27% to 36%</h2>
-        <p>Across 79 countries, renewables rose from 27.1% to 35.5% of electricity between 2019 and 2025.</p>
+    <div class="story-rail">
+      <nav id="story-controls" class="story-nav" aria-label="Story chapters">
+        <button type="button" data-previous aria-label="Previous chapter" disabled><span aria-hidden="true">←</span></button>
+        <div class="chapter-links">
+          <a href="#chapter-mix" data-chapter="0">Mix</a>
+          <a href="#chapter-solar" data-chapter="1">Solar</a>
+          <a href="#chapter-germany" data-chapter="2">Germany</a>
+          <a href="#chapter-china" data-chapter="3">China</a>
+          <a href="#chapter-conclusion" data-chapter="4">Total</a>
+        </div>
+        <button type="button" data-next aria-label="Next chapter"><span aria-hidden="true">→</span></button>
+      </nav>
+    </div>
+    <div class="story-scroll">
+      <header class="hero" id="atlas-cover">
+        <div class="story-copy">
+          <p class="eyebrow"><span data-country-count>79</span> countries · 2019–2025</p>
+          <h1>Power <br><em>Atlas</em></h1>
+          <p class="lede">Is renewable power replacing fossil power?</p>
+          <div class="story-actions">
+            <a class="scroll-cue" href="#chapter-mix">Start the story <span aria-hidden="true">↓</span></a>
+            <a class="story-text-link" href="#explore">Explore the data <span aria-hidden="true">↗</span></a>
+          </div>
+          <p id="load-error" class="load-error" hidden></p>
+        </div>
+      </header>
+      <article class="step" id="chapter-mix" data-step="0" tabindex="-1">
+        <div class="story-copy step-card">
+          <p class="eyebrow">The electricity mix</p>
+          <h2>Renewables gained ground</h2>
+          <strong class="step-stat" data-story-stat>27.1% → 35.5%</strong>
+          <p class="step-unit" data-story-unit>Renewable share of electricity</p>
+          <p class="step-detail" data-story-detail>Renewables supplied a larger share of the electricity generated across the 79 countries in 2025.</p>
+        </div>
       </article>
-      <article class="step" data-step="1">
-        <span class="step-num">2</span>
-        <h2>Solar grew fourfold</h2>
-        <p>Solar generation rose from 675 TWh in 2019 to 2,718 TWh in 2025.</p>
+      <article class="step" id="chapter-solar" data-step="1" tabindex="-1">
+        <div class="story-copy step-card">
+          <p class="eyebrow">Solar power</p>
+          <h2>Solar generation quadrupled</h2>
+          <strong class="step-stat" data-story-stat>675 → 2,718</strong>
+          <p class="step-unit" data-story-unit>Solar generation (TWh)</p>
+          <p class="step-detail" data-story-detail>The globe shows where solar took a larger share of electricity generation.</p>
+        </div>
       </article>
-      <article class="step" data-step="2">
-        <span class="step-num">3</span>
-        <h2>Germany: renewables up, fossil down</h2>
-        <p>Germany's renewable share rose from 40% to 58% while its fossil generation fell from 271 to 200 TWh.</p>
+      <article class="step" id="chapter-germany" data-step="2" tabindex="-1">
+        <div class="story-copy step-card">
+          <p class="eyebrow">Germany</p>
+          <h2>Fossil generation fell</h2>
+          <strong class="step-stat" data-story-stat>271 → 200</strong>
+          <p class="step-unit" data-story-unit>Fossil generation (TWh)</p>
+          <p class="step-detail" data-story-detail>Renewables supplied a larger share of Germany's electricity as fossil generation fell.</p>
+          <a class="story-text-link" href="#explore" data-explore-country="DEU">Explore Germany <span aria-hidden="true">↗</span></a>
+        </div>
       </article>
-      <article class="step" data-step="3">
-        <span class="step-num">4</span>
-        <h2>China: both sources grew</h2>
-        <p>China doubled its renewable generation (1,864 → 3,756 TWh), yet its fossil generation still rose from 5,120 to 6,155 TWh.</p>
+      <article class="step" id="chapter-china" data-step="3" tabindex="-1">
+        <div class="story-copy step-card">
+          <p class="eyebrow">China</p>
+          <h2>Both sources grew</h2>
+          <p class="step-detail" data-story-detail>China generated more electricity from both renewables and fossil fuels. Compare Germany and China by switching units.</p>
+          <div id="story-comparison"></div>
+          <a class="story-text-link" href="#explore" data-explore-country="CHN">Explore China <span aria-hidden="true">↗</span></a>
+        </div>
       </article>
-      <article class="step" data-step="4">
-        <span class="step-num">5</span>
-        <h2>Overall, fossil power still grew</h2>
-        <p>Fossil generation across the 79 countries rose from 14,392 to 15,290 TWh. Renewable growth accounted for 79.1% of the net generation increase.</p>
+      <article class="step" id="chapter-conclusion" data-step="4" tabindex="-1">
+        <div class="story-copy step-card">
+          <p class="eyebrow">Across the <span data-country-count>79</span> countries</p>
+          <h2>Fossil share fell. Output rose.</h2>
+          <dl class="story-totals" aria-label="Changes in fossil electricity from 2019 to 2025">
+            <div><dt>Share of electricity</dt><dd><strong data-total-share>−6.8 pp</strong><span data-total-share-endpoints>61.7% → 54.9%</span></dd></div>
+            <div><dt>Generation</dt><dd><strong data-total-generation>+898 TWh</strong><span data-total-generation-endpoints>14,392 → 15,290 TWh</span></dd></div>
+          </dl>
+          <p class="step-detail" data-story-detail>Renewables accounted for 79.1% of net generation growth across the 79 countries.</p>
+          <a class="story-text-link" href="#explore">Explore the data <span aria-hidden="true">↗</span></a>
+        </div>
       </article>
     </div>
   </section>
@@ -77,7 +129,7 @@
     <div class="grid">
       <section class="panel panel-globe" aria-labelledby="h-globe">
         <h3 id="h-globe">Change in renewable share, 2019–2025</h3>
-        <p class="panel-sub">Percentage points · blue = share rose · pink = share fell · grey = outside the 79 countries</p>
+        <p class="panel-sub">Percentage-point change from 2019 to 2025</p>
         <div id="explore-globe" class="globe-slot"></div>
       </section>
 
@@ -109,8 +161,9 @@
     <p><strong>Data:</strong> <a href="https://ember-energy.org/data/monthly-electricity-data/">Ember, Monthly Electricity Data</a> (CC BY 4.0), downloaded <span id="source-date">2026-12-06</span>. Boundaries: <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:110m, with 1:10m Malta/Singapore (public domain). Built with <a href="https://d3js.org">D3 v7</a>.</p>
     <p>Results describe a fixed cohort of 79 countries with complete monthly data for 2019–2025, not the whole world. Changes show patterns, not causes.</p>
     <p>Annual shares use summed generation, not averaged percentages. Nuclear is separate from renewables; hydro depends on rainfall. Fingerprint squares are rounded; hover or focus for exact shares. <a href="data/metadata.json">Source and processing record</a>.</p>
+    <p>Chapter backgrounds are AI-generated illustrations.</p>
     <p>Rohan Ahmad (ra4059) · Jingchen Gao (jg7920)</p>
   </footer>
-  <noscript><p class="hero">Enable JavaScript to explore the data and interactive charts.</p></noscript>
+  <noscript><p class="site-footer">Enable JavaScript to explore the data and interactive charts.</p></noscript>
 </body>
 </html>
