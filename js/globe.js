@@ -17,6 +17,9 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
   const countryCodes = new Set(data.countries.map(d => d.iso3));
   const codeOf = f => f.properties.iso3 || f.id;
   const featureByCode = new Map(features.map(f => [codeOf(f), f]));
+  const china = featureByCode.get("CHN");
+  const taiwan = featureByCode.get("TWN");
+  const chinaSelection = china && taiwan ? { type: "FeatureCollection", features: [china, taiwan] } : china;
   const nameOf = f => data.names.get(codeOf(f)) || f.properties.name || codeOf(f);
   const root = d3.select(container).classed("placeholder", false).html("");
   const shell = root.append("div").attr("class", `globe-shell${story ? " globe-shell-story" : ""}`);
@@ -185,7 +188,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     const center = projection.invert([width / 2, height / 2]);
     paths.attr("d", path).attr("tabindex", f => !story && countryCodes.has(codeOf(f)) &&
       d3.geoDistance(d3.geoCentroid(f), center) < Math.PI / 2 ? 0 : -1);
-    const selectedFeature = featureByCode.get(selected);
+    const selectedFeature = selected === "CHN" ? chinaSelection : featureByCode.get(selected);
     selectedPaths.attr("d", selectedFeature ? path(selectedFeature) : null);
   }
   function resize() {
