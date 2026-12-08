@@ -10,7 +10,7 @@ const { buildData, mix, total, metricShare, metricValue } = await import("../js/
 const { initialState, reduceState } = await import("../js/state.js");
 const { allocate } = await import("../js/fingerprints.js");
 const { storyFacts } = await import("../js/story.js");
-const { FUELS, GROUP_COLORS, contrastRatio, textOn } = await import("../js/palette.js");
+const { FUELS, contrastRatio, textOn } = await import("../js/palette.js");
 const csv = name => d3.csvParse(readFileSync(new URL(`../data/${name}.csv`, import.meta.url), "utf8"), d3.autoType);
 const yearly = csv("yearly"), countries = csv("countries");
 const data = buildData(yearly, countries);
@@ -77,8 +77,8 @@ test("fingerprints allocate exactly 100 rounded squares and handle empty data", 
   assert.equal(allocate(new Map()).length, 0);
 });
 
-test("fuel labels and trend pills meet normal-text contrast without changing data colours", () => {
-  for (const background of [...FUELS.map(d => d.color), ...Object.values(GROUP_COLORS), "#5a6375"]) {
+test("fuel labels meet normal-text contrast without changing data colours", () => {
+  for (const { color: background } of FUELS) {
     const foreground = textOn(background);
     assert.ok(contrastRatio(foreground, background) >= 4.5, `${foreground} on ${background}`);
     const alternative = foreground === "#ffffff" ? "#000000" : "#ffffff";

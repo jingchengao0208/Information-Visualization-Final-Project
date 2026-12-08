@@ -1,12 +1,11 @@
 .fossil-comparison {
-  --comparison-down: #8ee9d1;
-  --comparison-up: #ffc37b;
+  --comparison-2019: #827266;
+  --comparison-2025: #905818;
   margin-top: 1rem;
   padding: .65rem .75rem .55rem;
-  border: 1px solid rgba(153, 207, 223, .24);
   border-radius: 12px;
-  background: rgba(7, 18, 27, .83);
-  color: #f0f7f8;
+  background: rgba(255, 255, 255, .48);
+  color: var(--ink);
   font-size: .79rem;
   line-height: 1.35;
   font-variant-numeric: tabular-nums;
@@ -33,9 +32,8 @@
   max-width: 100%;
   gap: 2px;
   padding: 2px;
-  border: 1px solid rgba(153, 207, 223, .28);
   border-radius: 7px;
-  background: #07121b;
+  background: rgba(0, 0, 0, .055);
 }
 
 .fossil-comparison-toggle button {
@@ -43,7 +41,7 @@
   padding: .24rem .38rem;
   border: 0;
   border-radius: 4px;
-  color: #b1c1ca;
+  color: var(--muted);
   background: transparent;
   font: inherit;
   font-size: .74rem;
@@ -52,11 +50,20 @@
 }
 
 .fossil-comparison-toggle button[aria-pressed="true"] {
-  color: #d8fcf2;
-  background: #214b49;
+  color: var(--ink);
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
 }
 
-.fossil-comparison-toggle button:not([aria-pressed="true"]):hover { color: #fff; }
+.fossil-comparison-toggle button:not([aria-pressed="true"]):hover {
+  color: var(--ink);
+  background: rgba(0, 0, 0, .065);
+}
+
+.fossil-comparison-toggle button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
 
 .fossil-comparison-countries {
   display: grid;
@@ -69,7 +76,7 @@
   min-width: 0;
   padding: .38rem .5rem;
   border-radius: 6px;
-  background: rgba(125, 164, 182, .09);
+  background: rgba(255, 255, 255, .72);
 }
 
 .fossil-comparison-country h4 {
@@ -79,8 +86,6 @@
 }
 
 .fossil-comparison-change { font-weight: 700; white-space: nowrap; }
-.fossil-comparison-change[data-direction="-1"] { color: var(--comparison-down); }
-.fossil-comparison-change[data-direction="1"] { color: var(--comparison-up); }
 
 .fossil-comparison-tracks {
   display: grid;
@@ -91,7 +96,7 @@
 .fossil-comparison-track {
   height: 4px;
   border-radius: 2px;
-  background: rgba(193, 211, 218, .12);
+  background: rgba(0, 0, 0, .075);
   overflow: hidden;
 }
 
@@ -100,17 +105,16 @@
   width: var(--bar-width, 0%);
   height: 100%;
   border-radius: inherit;
-  background: #bb8f64;
+  background: var(--comparison-2019);
   transition: width 280ms ease;
 }
 
-.fossil-comparison-track:last-child i { background: var(--comparison-up); }
-.fossil-comparison-reading { color: #e2eaf0; }
+.fossil-comparison-track:last-child i { background: var(--comparison-2025); }
 
 .fossil-comparison-footer,
 .fossil-comparison-footer p {
   margin: 0;
-  color: #b7c7d1;
+  color: var(--muted);
   font-size: .69rem;
 }
 
@@ -123,10 +127,10 @@
   height: 7px;
   border-radius: 2px;
   margin-right: .28rem;
-  background: #bb8f64;
+  background: var(--comparison-2019);
 }
 
-.fossil-comparison-legend span:last-child::before { background: var(--comparison-up); }
+.fossil-comparison-legend span:last-child::before { background: var(--comparison-2025); }
 
 .fossil-comparison-announcement {
   position: absolute;
