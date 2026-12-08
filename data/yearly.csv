@@ -749,62 +749,69 @@ CHL,Chile,2025,Other fossil,Fossil,1.340
 CHL,Chile,2025,Other renewables,Renewables,0.120
 CHL,Chile,2025,Solar,Renewables,20.850
 CHL,Chile,2025,Wind,Renewables,12.200
-CHN,China,2019,Bioenergy,Renewables,77.539
-CHN,China,2019,Coal,Fossil,4842.376
-CHN,China,2019,Gas,Fossil,231.693
-CHN,China,2019,Hydro,Renewables,1157.443
-CHN,China,2019,Nuclear,Nuclear,348.377
-CHN,China,2019,Other fossil,Fossil,45.465
-CHN,China,2019,Solar,Renewables,223.998
-CHN,China,2019,Wind,Renewables,405.301
-CHN,China,2020,Bioenergy,Renewables,89.877
-CHN,China,2020,Coal,Fossil,4913.715
-CHN,China,2020,Gas,Fossil,252.473
-CHN,China,2020,Hydro,Renewables,1213.860
-CHN,China,2020,Nuclear,Nuclear,366.243
-CHN,China,2020,Other fossil,Fossil,57.344
-CHN,China,2020,Solar,Renewables,261.101
-CHN,China,2020,Wind,Renewables,466.499
-CHN,China,2021,Bioenergy,Renewables,103.086
-CHN,China,2021,Coal,Fossil,5339.203
-CHN,China,2021,Gas,Fossil,273.785
-CHN,China,2021,Hydro,Renewables,1191.401
-CHN,China,2021,Nuclear,Nuclear,407.580
-CHN,China,2021,Other fossil,Fossil,73.360
-CHN,China,2021,Solar,Renewables,327.000
-CHN,China,2021,Wind,Renewables,655.801
-CHN,China,2022,Bioenergy,Renewables,109.000
-CHN,China,2022,Coal,Fossil,5384.344
-CHN,China,2022,Gas,Fossil,281.876
-CHN,China,2022,Hydro,Renewables,1210.835
-CHN,China,2022,Nuclear,Nuclear,417.736
-CHN,China,2022,Other fossil,Fossil,94.502
-CHN,China,2022,Solar,Renewables,427.271
-CHN,China,2022,Wind,Renewables,762.672
-CHN,China,2023,Bioenergy,Renewables,118.726
-CHN,China,2023,Coal,Fossil,5740.232
-CHN,China,2023,Gas,Fossil,296.658
-CHN,China,2023,Hydro,Renewables,1154.234
-CHN,China,2023,Nuclear,Nuclear,433.252
-CHN,China,2023,Other fossil,Fossil,89.169
-CHN,China,2023,Solar,Renewables,584.149
-CHN,China,2023,Wind,Renewables,885.870
-CHN,China,2024,Bioenergy,Renewables,124.182
-CHN,China,2024,Coal,Fossil,5813.451
-CHN,China,2024,Gas,Fossil,319.501
-CHN,China,2024,Hydro,Renewables,1279.619
-CHN,China,2024,Nuclear,Nuclear,446.291
-CHN,China,2024,Other fossil,Fossil,92.350
-CHN,China,2024,Solar,Renewables,839.038
-CHN,China,2024,Wind,Renewables,997.040
-CHN,China,2025,Bioenergy,Renewables,136.643
-CHN,China,2025,Coal,Fossil,5723.278
-CHN,China,2025,Gas,Fossil,335.577
-CHN,China,2025,Hydro,Renewables,1317.733
-CHN,China,2025,Nuclear,Nuclear,481.138
-CHN,China,2025,Other fossil,Fossil,95.864
-CHN,China,2025,Solar,Renewables,1173.241
-CHN,China,2025,Wind,Renewables,1127.921
+CHN,China,2019,Bioenergy,Renewables,77.715
+CHN,China,2019,Coal,Fossil,4968.778
+CHN,China,2019,Gas,Fossil,322.838
+CHN,China,2019,Hydro,Renewables,1162.988
+CHN,China,2019,Nuclear,Nuclear,380.701
+CHN,China,2019,Other fossil,Fossil,54.949
+CHN,China,2019,Other renewables,Renewables,0.000
+CHN,China,2019,Solar,Renewables,227.963
+CHN,China,2019,Wind,Renewables,407.192
+CHN,China,2020,Bioenergy,Renewables,90.090
+CHN,China,2020,Coal,Fossil,5039.622
+CHN,China,2020,Gas,Fossil,352.360
+CHN,China,2020,Hydro,Renewables,1216.878
+CHN,China,2020,Nuclear,Nuclear,397.683
+CHN,China,2020,Other fossil,Fossil,65.333
+CHN,China,2020,Other renewables,Renewables,0.000
+CHN,China,2020,Solar,Renewables,267.347
+CHN,China,2020,Wind,Renewables,468.808
+CHN,China,2021,Bioenergy,Renewables,103.288
+CHN,China,2021,Coal,Fossil,5468.044
+CHN,China,2021,Gas,Fossil,382.143
+CHN,China,2021,Hydro,Renewables,1194.877
+CHN,China,2021,Nuclear,Nuclear,435.368
+CHN,China,2021,Other fossil,Fossil,82.296
+CHN,China,2021,Other renewables,Renewables,0.013
+CHN,China,2021,Solar,Renewables,335.350
+CHN,China,2021,Wind,Renewables,658.072
+CHN,China,2022,Bioenergy,Renewables,109.166
+CHN,China,2022,Coal,Fossil,5505.370
+CHN,China,2022,Gas,Fossil,393.883
+CHN,China,2022,Hydro,Renewables,1216.673
+CHN,China,2022,Nuclear,Nuclear,441.491
+CHN,China,2022,Other fossil,Fossil,102.560
+CHN,China,2022,Other renewables,Renewables,0.024
+CHN,China,2022,Solar,Renewables,438.172
+CHN,China,2022,Wind,Renewables,766.248
+CHN,China,2023,Bioenergy,Renewables,118.970
+CHN,China,2023,Coal,Fossil,5859.400
+CHN,China,2023,Gas,Fossil,408.288
+CHN,China,2023,Hydro,Renewables,1158.197
+CHN,China,2023,Nuclear,Nuclear,451.055
+CHN,China,2023,Other fossil,Fossil,96.569
+CHN,China,2023,Other renewables,Renewables,0.024
+CHN,China,2023,Solar,Renewables,597.489
+CHN,China,2023,Wind,Renewables,892.108
+CHN,China,2024,Bioenergy,Renewables,124.420
+CHN,China,2024,Coal,Fossil,5926.762
+CHN,China,2024,Gas,Fossil,442.005
+CHN,China,2024,Hydro,Renewables,1283.831
+CHN,China,2024,Nuclear,Nuclear,458.472
+CHN,China,2024,Other fossil,Fossil,100.184
+CHN,China,2024,Other renewables,Renewables,0.025
+CHN,China,2024,Solar,Renewables,854.536
+CHN,China,2024,Wind,Renewables,1007.551
+CHN,China,2025,Bioenergy,Renewables,136.916
+CHN,China,2025,Coal,Fossil,5825.516
+CHN,China,2025,Gas,Fossil,473.736
+CHN,China,2025,Hydro,Renewables,1323.239
+CHN,China,2025,Nuclear,Nuclear,484.375
+CHN,China,2025,Other fossil,Fossil,104.086
+CHN,China,2025,Other renewables,Renewables,0.024
+CHN,China,2025,Solar,Renewables,1189.980
+CHN,China,2025,Wind,Renewables,1140.126
 COL,Colombia,2019,Bioenergy,Renewables,0.700
 COL,Colombia,2019,Coal,Fossil,7.252
 COL,Colombia,2019,Gas,Fossil,7.427
@@ -3625,69 +3632,6 @@ TUR,Türkiye,2025,Other fossil,Fossil,1.781
 TUR,Türkiye,2025,Other renewables,Renewables,10.648
 TUR,Türkiye,2025,Solar,Renewables,37.298
 TUR,Türkiye,2025,Wind,Renewables,39.419
-TWN,Taiwan (China),2019,Bioenergy,Renewables,0.176
-TWN,Taiwan (China),2019,Coal,Fossil,126.402
-TWN,Taiwan (China),2019,Gas,Fossil,91.145
-TWN,Taiwan (China),2019,Hydro,Renewables,5.545
-TWN,Taiwan (China),2019,Nuclear,Nuclear,32.324
-TWN,Taiwan (China),2019,Other fossil,Fossil,9.484
-TWN,Taiwan (China),2019,Other renewables,Renewables,0.000
-TWN,Taiwan (China),2019,Solar,Renewables,3.965
-TWN,Taiwan (China),2019,Wind,Renewables,1.891
-TWN,Taiwan (China),2020,Bioenergy,Renewables,0.213
-TWN,Taiwan (China),2020,Coal,Fossil,125.907
-TWN,Taiwan (China),2020,Gas,Fossil,99.887
-TWN,Taiwan (China),2020,Hydro,Renewables,3.018
-TWN,Taiwan (China),2020,Nuclear,Nuclear,31.440
-TWN,Taiwan (China),2020,Other fossil,Fossil,7.989
-TWN,Taiwan (China),2020,Other renewables,Renewables,0.000
-TWN,Taiwan (China),2020,Solar,Renewables,6.246
-TWN,Taiwan (China),2020,Wind,Renewables,2.309
-TWN,Taiwan (China),2021,Bioenergy,Renewables,0.202
-TWN,Taiwan (China),2021,Coal,Fossil,128.841
-TWN,Taiwan (China),2021,Gas,Fossil,108.358
-TWN,Taiwan (China),2021,Hydro,Renewables,3.476
-TWN,Taiwan (China),2021,Nuclear,Nuclear,27.788
-TWN,Taiwan (China),2021,Other fossil,Fossil,8.936
-TWN,Taiwan (China),2021,Other renewables,Renewables,0.013
-TWN,Taiwan (China),2021,Solar,Renewables,8.350
-TWN,Taiwan (China),2021,Wind,Renewables,2.271
-TWN,Taiwan (China),2022,Bioenergy,Renewables,0.166
-TWN,Taiwan (China),2022,Coal,Fossil,121.026
-TWN,Taiwan (China),2022,Gas,Fossil,112.007
-TWN,Taiwan (China),2022,Hydro,Renewables,5.838
-TWN,Taiwan (China),2022,Nuclear,Nuclear,23.755
-TWN,Taiwan (China),2022,Other fossil,Fossil,8.058
-TWN,Taiwan (China),2022,Other renewables,Renewables,0.024
-TWN,Taiwan (China),2022,Solar,Renewables,10.901
-TWN,Taiwan (China),2022,Wind,Renewables,3.576
-TWN,Taiwan (China),2023,Bioenergy,Renewables,0.244
-TWN,Taiwan (China),2023,Coal,Fossil,119.168
-TWN,Taiwan (China),2023,Gas,Fossil,111.630
-TWN,Taiwan (China),2023,Hydro,Renewables,3.963
-TWN,Taiwan (China),2023,Nuclear,Nuclear,17.803
-TWN,Taiwan (China),2023,Other fossil,Fossil,7.400
-TWN,Taiwan (China),2023,Other renewables,Renewables,0.024
-TWN,Taiwan (China),2023,Solar,Renewables,13.340
-TWN,Taiwan (China),2023,Wind,Renewables,6.238
-TWN,Taiwan (China),2024,Bioenergy,Renewables,0.238
-TWN,Taiwan (China),2024,Coal,Fossil,113.311
-TWN,Taiwan (China),2024,Gas,Fossil,122.504
-TWN,Taiwan (China),2024,Hydro,Renewables,4.212
-TWN,Taiwan (China),2024,Nuclear,Nuclear,12.181
-TWN,Taiwan (China),2024,Other fossil,Fossil,7.834
-TWN,Taiwan (China),2024,Other renewables,Renewables,0.025
-TWN,Taiwan (China),2024,Solar,Renewables,15.498
-TWN,Taiwan (China),2024,Wind,Renewables,10.511
-TWN,Taiwan (China),2025,Bioenergy,Renewables,0.273
-TWN,Taiwan (China),2025,Coal,Fossil,102.238
-TWN,Taiwan (China),2025,Gas,Fossil,138.159
-TWN,Taiwan (China),2025,Hydro,Renewables,5.506
-TWN,Taiwan (China),2025,Nuclear,Nuclear,3.237
-TWN,Taiwan (China),2025,Other fossil,Fossil,8.222
-TWN,Taiwan (China),2025,Other renewables,Renewables,0.024
-TWN,Taiwan (China),2025,Solar,Renewables,16.739
-TWN,Taiwan (China),2025,Wind,Renewables,12.205
 URY,Uruguay,2019,Bioenergy,Renewables,0.853
 URY,Uruguay,2019,Hydro,Renewables,7.841
 URY,Uruguay,2019,Other fossil,Fossil,0.284

@@ -17,9 +17,6 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
   const countryCodes = new Set(data.countries.map(d => d.iso3));
   const codeOf = f => f.properties.iso3 || f.id;
   const featureByCode = new Map(features.map(f => [codeOf(f), f]));
-  const china = featureByCode.get("CHN");
-  const taiwan = featureByCode.get("TWN");
-  const chinaSelection = china && taiwan ? { type: "FeatureCollection", features: [china, taiwan] } : china;
   const nameOf = f => data.names.get(codeOf(f)) || f.properties.name || codeOf(f);
   const root = d3.select(container).classed("placeholder", false).html("");
   const shell = root.append("div").attr("class", `globe-shell${story ? " globe-shell-story" : ""}`);
@@ -63,7 +60,6 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
   const paths = svg.append("g").attr("class", "globe-countries").selectAll("path")
     .data(features, codeOf).join("path")
     .attr("class", "globe-country")
-    .attr("data-iso3", codeOf)
     .attr("vector-effect", "non-scaling-stroke")
     .attr("role", f => !story && countryCodes.has(codeOf(f)) ? "button" : null)
     .style("cursor", f => !story && countryCodes.has(codeOf(f)) ? "pointer" : "grab")
@@ -189,7 +185,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     const center = projection.invert([width / 2, height / 2]);
     paths.attr("d", path).attr("tabindex", f => !story && countryCodes.has(codeOf(f)) &&
       d3.geoDistance(d3.geoCentroid(f), center) < Math.PI / 2 ? 0 : -1);
-    const selectedFeature = selected === "CHN" ? chinaSelection : featureByCode.get(selected);
+    const selectedFeature = featureByCode.get(selected);
     selectedPaths.attr("d", selectedFeature ? path(selectedFeature) : null);
   }
   function resize() {

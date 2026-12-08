@@ -35,10 +35,10 @@
   },
   "unit": "TWh",
   "cohort": {
-    "policy": "Fixed proposal cohort; all included economies must retain 12 valid months in each year.",
+    "policy": "Fixed proposal coverage, grouped into reporting entries. Each source area must retain 12 valid months in each year.",
     "file": "cohort.csv",
-    "sha256": "53fd6cf760c68931e8105431fa6f2eb4a60d080d0b1a113d681029221fa4838f",
-    "count": 79,
+    "sha256": "caea350c6fa34cf208898df00aed807f0bcb878576831405a8bc0284bab03a60",
+    "count": 78,
     "iso3": [
       "ARG",
       "ARM",
@@ -114,12 +114,18 @@
       "THA",
       "TJK",
       "TUR",
-      "TWN",
       "URY",
       "USA",
       "VNM",
       "ZAF"
     ],
+    "source_area_count": 79,
+    "source_merges": {
+      "CHN": [
+        "CHN",
+        "TWN"
+      ]
+    },
     "source_country_economy_count": 88,
     "eligible_count": 81,
     "eligible_outside_fixed_cohort": [
@@ -339,18 +345,19 @@
     "monthly_total_reconciliation": "passed",
     "max_absolute_monthly_rounding_difference_twh": 0.003,
     "rounding_tolerance": "0.0005 TWh per reported fuel plus Total generation row",
-    "annual_fuel_rows": 3885
+    "annual_fuel_rows": 3829
   },
   "processing": [
     "Keep Country or economy rows and nine non-aggregated generation fuels only.",
     "Exclude regional aggregates, demand, net imports and aggregate generation sources.",
     "Preserve reported zero values; never fill missing numeric values or absent fuel rows.",
-    "Require all 84 valid monthly fuel totals and source Total generation values per included economy.",
-    "Reconcile monthly fuel sums against Total generation within source rounding precision.",
+    "Require all 84 valid monthly fuel totals and source Total generation values per included source area.",
+    "Reconcile monthly fuel sums against Total generation separately for each source area within source rounding precision.",
+    "Combine source components declared in cohort.source_merges by year and fuel before calculating annual shares.",
     "Sum monthly fuel TWh; calculate annual renewable shares from annual TWh, not monthly share averages."
   ],
   "limitations": [
-    "The 79-country/economy cohort is not a world total or representative sample.",
+    "The 78-entry cohort is not a world total or representative sample.",
     "Monthly sums may differ from Ember's separately reconciled yearly dataset.",
     "Ember combines national sources and estimates; missing fuel rows are not imputed.",
     "Renewables include bioenergy under Ember's classification; renewable does not mean zero emissions.",
@@ -521,22 +528,22 @@
     },
     "CHN": {
       "2019": {
-        "total_twh": 7332.192,
+        "total_twh": 7603.124,
         "group_twh": {
-          "Renewables": 1864.281,
-          "Fossil": 5119.534,
-          "Nuclear": 348.377
+          "Renewables": 1875.858,
+          "Fossil": 5346.565,
+          "Nuclear": 380.701
         },
-        "renewable_share_pct": 25.425971
+        "renewable_share_pct": 24.672201
       },
       "2025": {
-        "total_twh": 10391.395,
+        "total_twh": 10677.998,
         "group_twh": {
-          "Renewables": 3755.538,
-          "Fossil": 6154.719,
-          "Nuclear": 481.138
+          "Renewables": 3790.285,
+          "Fossil": 6403.338,
+          "Nuclear": 484.375
         },
-        "renewable_share_pct": 36.140845
+        "renewable_share_pct": 35.496214
       }
     }
   }

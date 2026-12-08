@@ -20,6 +20,7 @@ FUELS = {
 YEARS = range(2019, 2026)
 MONTHS = {(year, month) for year in YEARS for month in range(1, 13)}
 ROOT = Path(__file__).resolve().parent
+CHINA_SOURCE_AREAS = ("CHN", "TWN")
 
 
 def write_csv(path, fields, rows):
@@ -46,6 +47,10 @@ def prepare(args):
     cohort = {row["iso3"] for row in cohort_rows}
     if len(cohort) != len(cohort_rows) or not cohort:
         raise ValueError("Cohort must contain distinct ISO3 codes.")
+    if "TWN" in cohort:
+        raise ValueError("List China as CHN only; TWN is a source area included in the China entry.")
+    source_merges = {"CHN": CHINA_SOURCE_AREAS} if "CHN" in cohort else {}
+    source_to_output = {source: code for code in cohort for source in source_merges.get(code, (code,))}
 
     reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
     required = {"Area", "ISO 3 code", "Area type", "Date", "Electricity source",
@@ -105,14 +110,16 @@ def prepare(args):
                 errors.append((code, year, month, delta))
     if errors:
         raise ValueError(f"Fuel sums do not reconcile with source Total generation: {errors[:5]}")
-    if not cohort <= eligible:
-        raise ValueError(f"Fixed cohort no longer complete/valid: {sorted(cohort - eligible)}")
+    missing = source_to_output.keys() - eligible
+    if missing:
+        raise ValueError(f"Fixed cohort no longer complete/valid: {sorted(missing)}")
 
     annual = defaultdict(list)
     for (code, year, month), fuels in monthly.items():
-        if code in cohort:
+        output_code = source_to_output.get(code)
+        if output_code:
             for fuel, value in fuels.items():
-                annual[code, year, fuel].append(value)
+                annual[output_code, year, fuel].append(value)
     values = {key: round(math.fsum(items), 3) for key, items in annual.items()}
     yearly = [{"iso3": code, "country": names[code], "year": year, "fuel": fuel,
                "group": FUELS[fuel], "twh": f"{value:.3f}"}
@@ -140,7 +147,7 @@ def prepare(args):
                           "share_2025": f"{end['renewable_share_pct']:.6f}",
                           "change_pp": f"{end['renewable_share_pct'] - start['renewable_share_pct']:.6f}"})
     deviations = [abs(math.fsum(monthly[c, y, m].values()) - totals[c, y, m])
-                  for c in cohort for y, m in MONTHS]
+                  for c in source_to_output for y, m in MONTHS]
     metadata = {
         "dataset": "Ember Monthly Electricity Data",
         "source": {"url": args.source_url or (args.source if args.source.startswith(("https://", "http://")) else SOURCE_URL),
@@ -151,11 +158,13 @@ def prepare(args):
                    "last_modified": last_modified, "sha256": hashlib.sha256(raw).hexdigest(),
                    "bytes": len(raw), "rows": source_rows},
         "years": list(YEARS), "fuel_groups": FUELS, "unit": "TWh",
-        "cohort": {"policy": "Fixed proposal cohort; all included economies must retain 12 valid months in each year.",
+        "cohort": {"policy": "Fixed proposal coverage, grouped into reporting entries. Each source area must retain 12 valid months in each year.",
                    "file": args.cohort.name, "sha256": hashlib.sha256(cohort_raw).hexdigest(),
                    "count": len(cohort), "iso3": sorted(cohort),
+                   "source_area_count": len(source_to_output), "source_merges": source_merges,
                    "source_country_economy_count": len(names), "eligible_count": len(eligible),
-                   "eligible_outside_fixed_cohort": [{"iso3": c, "country": names[c]} for c in sorted(eligible - cohort)],
+                   "eligible_outside_fixed_cohort": [{"iso3": c, "country": names[c]}
+                                                     for c in sorted(eligible - source_to_output.keys())],
                    "incomplete_or_invalid": excluded},
         "checks": {"distinct_months_per_country": len(MONTHS), "duplicate_keys": 0,
                    "invalid_values_in_cohort": 0, "monthly_total_reconciliation": "passed",
@@ -165,10 +174,11 @@ def prepare(args):
         "processing": ["Keep Country or economy rows and nine non-aggregated generation fuels only.",
                        "Exclude regional aggregates, demand, net imports and aggregate generation sources.",
                        "Preserve reported zero values; never fill missing numeric values or absent fuel rows.",
-                       "Require all 84 valid monthly fuel totals and source Total generation values per included economy.",
-                       "Reconcile monthly fuel sums against Total generation within source rounding precision.",
+                       "Require all 84 valid monthly fuel totals and source Total generation values per included source area.",
+                       "Reconcile monthly fuel sums against Total generation separately for each source area within source rounding precision.",
+                       "Combine source components declared in cohort.source_merges by year and fuel before calculating annual shares.",
                        "Sum monthly fuel TWh; calculate annual renewable shares from annual TWh, not monthly share averages."],
-        "limitations": ["The 79-country/economy cohort is not a world total or representative sample.",
+        "limitations": [f"The {len(cohort)}-entry cohort is not a world total or representative sample.",
                         "Monthly sums may differ from Ember's separately reconciled yearly dataset.",
                         "Ember combines national sources and estimates; missing fuel rows are not imputed.",
                         "Renewables include bioenergy under Ember's classification; renewable does not mean zero emissions.",
@@ -176,13 +186,15 @@ def prepare(args):
         "summary": {str(year): {**summary("cohort", year),
                                "fuel_twh": {fuel: round(math.fsum(fuel_totals["cohort", year, fuel]), 3) for fuel in FUELS}}
                     for year in YEARS},
-        "story_countries": {code: {str(year): summary(code, year) for year in (2019, 2025)} for code in ("DEU", "CHN")},
+        "story_countries": {code: {str(year): summary(code, year) for year in (2019, 2025)}
+                            for code in ("DEU", "CHN") if code in cohort},
     }
     args.output.mkdir(parents=True, exist_ok=True)
     write_csv(args.output / "yearly.csv", ["iso3", "country", "year", "fuel", "group", "twh"], yearly)
     write_csv(args.output / "countries.csv", ["iso3", "country", "share_2019", "share_2025", "change_pp"], countries)
     (args.output / "metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Prepared {len(cohort)} countries/economies, {len(yearly)} annual fuel rows; {len(eligible)} eligible in source.")
+    print(f"Prepared {len(cohort)} entries from {len(source_to_output)} source areas, "
+          f"{len(yearly)} annual fuel rows; {len(eligible)} eligible in source.")
     print(f"Source SHA256: {metadata['source']['sha256']}")
     for year in (2019, 2025):
         print(year, json.dumps(metadata["summary"][str(year)]))

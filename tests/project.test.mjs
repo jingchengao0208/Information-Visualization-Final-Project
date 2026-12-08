@@ -19,14 +19,26 @@ const geo = JSON.parse(readFileSync(new URL("../data/world.geojson", import.meta
 const close = (a, b, tolerance = 0.001) => assert.ok(Math.abs(a - b) <= tolerance, `${a} != ${b}`);
 
 test("actual cohort, annual totals and source provenance reconcile", () => {
-  assert.equal(countries.length, 79);
-  assert.equal(new Set(countries.map(d => d.iso3)).size, 79);
+  assert.equal(countries.length, 78);
+  assert.equal(new Set(countries.map(d => d.iso3)).size, 78);
   assert.match(metadata.source.sha256, /^[a-f0-9]{64}$/);
   for (const year of metadata.years) {
     close(total(mix(data, null, year)), metadata.summary[year].total_twh);
     close(metricShare(mix(data, null, year), "Renewables"), metadata.summary[year].renewable_share_pct);
     for (const country of countries) assert.ok(total(mix(data, country.iso3, year)) > 0);
   }
+});
+
+test("the China entry combines both source series exactly once", () => {
+  assert.ok(!data.names.has("TWN"));
+  assert.ok(yearly.every(row => row.iso3 !== "TWN"));
+  const start = mix(data, "CHN", 2019), end = mix(data, "CHN", 2025);
+  close(total(start), 7603.124);
+  close(total(end), 10677.998);
+  close(metricValue(end, "Fossil"), 6403.338);
+  close(metricShare(end, "Renewables"), 35.496214);
+  close(total(mix(data, null, 2019)), 23321.196);
+  close(total(mix(data, null, 2025)), 27837.417);
 });
 
 test("bad keys, negative values and inconsistent country shares fail loudly", () => {
@@ -37,6 +49,8 @@ test("bad keys, negative values and inconsistent country shares fail loudly", ()
 
 test("all cohort countries have real map geometries with valid winding", () => {
   const features = new Map(geo.features.map(f => [f.properties.iso3 || f.id, f]));
+  assert.ok(!features.has("TWN"));
+  assert.ok(d3.geoContains(features.get("CHN"), [121, 23.7]));
   for (const country of countries) {
     const feature = features.get(country.iso3);
     assert.ok(feature, country.iso3);

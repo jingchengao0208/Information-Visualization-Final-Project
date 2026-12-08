@@ -1,6 +1,6 @@
 # Power Atlas
 
-Is renewable power replacing fossil power? A five-step scroll story and linked D3 explorer of electricity generation in a fixed cohort of 79 countries and economies, 2019–2025.
+Is renewable power replacing fossil power? A five-step scroll story and linked D3 explorer of electricity generation in a fixed cohort of 78 countries and economies, 2019–2025.
 
 Rohan Ahmad (ra4059) and Jingchen Gao (jg7920) · Information Visualization final project, 2026.
 
@@ -20,7 +20,7 @@ Open [localhost:4173](http://localhost:4173/). D3 v7.9.0, the prepared data and 
 
 Scroll through the story or jump directly to a chapter using the controls beneath the opening globe. In the China chapter, switch between fossil power's share and generation to compare how Germany and China changed. The Germany and China chapters both link to the explorer with the relevant country selected.
 
-In the explorer, rotate the globe by dragging or using the arrow keys. Reset view returns to the starting orientation, and Focus country centers the selection. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe metric and fingerprint order and labels. Reset restores all 79 countries, Renewables and the treemap root.
+In the explorer, rotate the globe by dragging or using the arrow keys. Reset view returns to the starting orientation, and Focus country centers the selection. Select a country on the globe, in its dropdown or on a fingerprint card. Click the selected country again or choose All countries in the dropdown to clear the country filter. Treemap groups expand, and fuel selections update the globe metric and fingerprint order and labels. Reset restores all 78 countries, Renewables and the treemap root.
 
 The line chart compares renewable and fossil generation in TWh. The globe shows the selected metric's change in generation share, in percentage points. The treemap shows the 2025 mix. Its percentages refer to all generation, including when a group is expanded. The fingerprint comparison shows Germany and China in 2019 and 2025, with exact values available in a table. The 24 largest generators in the cohort appear below as rounded 100-square fuel mixes. Hover or use keyboard focus for exact values.
 
@@ -45,7 +45,7 @@ View modules expose `init(container, data, actions)` and `update(state)`. `main.
 
 Source: [Ember Monthly Electricity Data](https://ember-energy.org/data/monthly-electricity-data/), [official generation CSV](https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv), [methodology](https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf). The checked-in data uses the **December 1, 2026 release, retrieved December 6, 2026**, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The source contains 88 countries/economies; 81 have complete coverage for this period. `data/cohort.csv` preserves the project's original 79-country cohort. Dominican Republic (`DOM`) and Iran (`IRN`), now also eligible, remain outside that fixed cohort. Other exclusions and missing months are listed in `data/metadata.json`.
+The source contains 88 reporting areas, with complete coverage for 81. The fixed coverage uses 79 of those source areas, including the two source series combined into the China entry. `data/cohort.csv` lists the 78 displayed entries. Dominican Republic (`DOM`) and Iran (`IRN`) are eligible outside the fixed coverage. Other exclusions and missing months are listed in `data/metadata.json`.
 
 The standard-library Python pipeline:
 
@@ -53,15 +53,15 @@ The standard-library Python pipeline:
 - Requires 12 distinct valid months in every year from 2019 through 2025 for each included country/economy.
 - Checks duplicate keys, non-negative finite generation and each country's monthly fuel sum against source Total generation, allowing source rounding.
 - Preserves reported zeros and does not fill missing values or absent fuel rows.
-- Sums monthly TWh and calculates annual shares from annual generation totals, rather than averaging monthly percentages.
+- Sums the mainland and Taiwan source series for China by year and fuel after validating each series. Calculates annual shares from the resulting TWh totals.
 
 | Prepared file | Contents |
 |---|---|
-| `data/yearly.csv` | 3,885 country/year/fuel records: `iso3,country,year,fuel,group,twh` |
-| `data/countries.csv` | 79 country summaries: `iso3,country,share_2019,share_2025,change_pp` |
+| `data/yearly.csv` | 3,829 country/year/fuel records: `iso3,country,year,fuel,group,twh` |
+| `data/countries.csv` | 78 country summaries: `iso3,country,share_2019,share_2025,change_pp` |
 | `data/cohort.csv` | Fixed country/economy codes and names |
 | `data/metadata.json` | Source URL, dates, SHA256, license, exclusions, checks and summary values |
-| `data/world.geojson` | Natural Earth boundaries with ISO3 identifiers |
+| `data/world.geojson` | Natural Earth boundaries with ISO3 identifiers. The China feature includes the Taiwan polygon. |
 
 To refresh from the current official source:
 
@@ -100,7 +100,7 @@ Python tests exercise the preprocessing CLI with temporary fixtures. Node's buil
 
 ## Course deliverables
 
-[Requirement checklist](docs/requirements-checklist.md) maps the implemented features, validation and remaining course steps. A [four-page final report](output/pdf/power-atlas-final-report.pdf) includes the actual design, data, changes and technical reflection for team review. The report and source have not been submitted to Gradescope.
+[Requirement checklist](docs/requirements-checklist.md) maps the implemented features, validation and remaining course steps. The [four-page final report](output/pdf/power-atlas-final-report.pdf) records the December 6 project snapshot for team review. The report and source have not been submitted to Gradescope.
 
 The optional PDF builder uses separate dependencies; these are not needed to run the website:
 

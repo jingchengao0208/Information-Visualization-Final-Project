@@ -1,8 +1,8 @@
 import { buildData, scopeLabel, metricLabel } from "./dataUtils.js";
 import { initialState, reduceState } from "./state.js";
 import { hideTip } from "./tooltip.js";
-import * as story from "./story.js?v=china-highlight-2";
-import * as globe from "./globe.js?v=china-highlight-2";
+import * as story from "./story.js?v=combined-china";
+import * as globe from "./globe.js?v=combined-china";
 import * as trend from "./trend.js";
 import * as treemap from "./treemap.js";
 import * as fingerprints from "./fingerprints.js";
@@ -51,10 +51,10 @@ const actions = {
 };
 
 Promise.all([
-  d3.csv("data/yearly.csv", d3.autoType),
-  d3.csv("data/countries.csv", d3.autoType),
-  d3.json("data/world.geojson"),
-  d3.json("data/metadata.json")
+  d3.csv("data/yearly.csv?v=combined-china", d3.autoType),
+  d3.csv("data/countries.csv?v=combined-china", d3.autoType),
+  d3.json("data/world.geojson?v=combined-china"),
+  d3.json("data/metadata.json?v=combined-china")
 ]).then(([yearly, countries, geojson, metadata]) => {
   data = { ...buildData(yearly, countries), geojson, metadata };
   if (countries.length !== metadata.cohort.count) throw new Error("Country metadata does not match the CSV files.");

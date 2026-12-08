@@ -1,4 +1,4 @@
-import { createGlobe } from "./globe.js?v=china-highlight-2";
+import { createGlobe } from "./globe.js?v=combined-china";
 import { mix, total, metricValue, metricShare } from "./dataUtils.js";
 import { fmtTWh, fmtPct, fmtPP, reducedMotion } from "./palette.js";
 import { initComparison } from "./story-comparison.js";

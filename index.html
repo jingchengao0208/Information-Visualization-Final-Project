@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Power Atlas · Is renewable power replacing fossil power?</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%231f5fa8'/><path d='M55 12 30 56h18l-6 32 28-46H52z' fill='%23f2b705'/></svg>">
-  <meta name="description" content="A scroll story and linked explorer of Ember electricity generation data for 79 countries, 2019–2025.">
+  <meta name="description" content="A scroll story and linked explorer of Ember electricity generation data for 78 countries, 2019–2025.">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="globe-art.css?v=china-highlight-2">
+  <link rel="stylesheet" href="globe-art.css?v=combined-china">
   <link rel="stylesheet" href="comparison.css">
   <link rel="stylesheet" href="fingerprint-art.css">
   <link rel="stylesheet" href="motion.css">
   <script src="lib/d3.v7.9.0.min.js" defer></script>
-  <script src="js/main.js?v=china-highlight-2" type="module"></script>
+  <script src="js/main.js?v=combined-china" type="module"></script>
 </head>
 <body>
   <a class="skip-link" href="#explore">Skip to explorer</a>
@@ -53,7 +53,7 @@
     <div class="story-scroll">
       <header class="hero" id="atlas-cover">
         <div class="story-copy">
-          <p class="eyebrow"><span data-country-count>79</span> countries · 2019–2025</p>
+          <p class="eyebrow"><span data-country-count>78</span> countries · 2019–2025</p>
           <h1><span class="cover-word">Power</span> <br><em><span class="cover-word">Atlas</span></em></h1>
           <p class="lede">Is renewable power replacing fossil power?</p>
           <div class="story-actions">
@@ -69,7 +69,7 @@
           <h2>Renewables gained ground</h2>
           <strong class="step-stat" data-story-stat>27.1% → 35.5%</strong>
           <p class="step-unit" data-story-unit>Renewable share of electricity</p>
-          <p class="step-detail" data-story-detail>Renewables supplied a larger share of the electricity generated across the 79 countries in 2025.</p>
+          <p class="step-detail" data-story-detail>Renewables supplied a larger share of the electricity generated across the 78 countries in 2025.</p>
         </div>
       </article>
       <article class="step" id="chapter-solar" data-step="1" tabindex="-1">
@@ -102,13 +102,13 @@
       </article>
       <article class="step" id="chapter-conclusion" data-step="4" tabindex="-1">
         <div class="story-copy step-card">
-          <p class="eyebrow">Across the <span data-country-count>79</span> countries</p>
+          <p class="eyebrow">Across the <span data-country-count>78</span> countries</p>
           <h2>Fossil share fell. Output rose.</h2>
           <dl class="story-totals" aria-label="Changes in fossil electricity from 2019 to 2025">
             <div><dt>Share of electricity</dt><dd><strong data-total-share>−6.8 pp</strong><span data-total-share-endpoints>61.7% → 54.9%</span></dd></div>
             <div><dt>Generation</dt><dd><strong data-total-generation>+898 TWh</strong><span data-total-generation-endpoints>14,392 → 15,290 TWh</span></dd></div>
           </dl>
-          <p class="step-detail" data-story-detail>Renewables accounted for 79.1% of net generation growth across the 79 countries.</p>
+          <p class="step-detail" data-story-detail>Renewables accounted for 79.1% of net generation growth across the 78 countries.</p>
           <a class="story-text-link" href="#explore">Explore the data <span aria-hidden="true">↗</span></a>
         </div>
       </article>
@@ -118,7 +118,7 @@
   <section id="explore" class="explore" aria-label="Explorer" tabindex="-1">
     <div class="explore-head">
       <div>
-        <h2>Explore the <span data-country-count>79</span> countries</h2>
+        <h2>Explore the <span data-country-count>78</span> countries</h2>
         <p class="hint">Click a country on the globe or a fingerprint card. Click a fuel group in the treemap. Hover any mark for exact values.</p>
       </div>
       <div class="controls">
@@ -160,7 +160,7 @@
 
   <footer class="site-footer">
     <p><strong>Data:</strong> <a href="https://ember-energy.org/data/monthly-electricity-data/">Ember, Monthly Electricity Data</a> (CC BY 4.0), downloaded <span id="source-date">2026-12-06</span>. Boundaries: <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:110m, with 1:10m Malta/Singapore (public domain). Built with <a href="https://d3js.org">D3 v7</a>.</p>
-    <p>Results describe a fixed cohort of 79 countries with complete monthly data for 2019–2025, not the whole world. Changes show patterns, not causes.</p>
+    <p>Results describe a fixed cohort of <span data-country-count>78</span> countries with complete monthly data for 2019–2025, not the whole world. Changes show patterns, not causes.</p>
     <p>Annual shares use summed generation, not averaged percentages. Nuclear is separate from renewables; hydro depends on rainfall. Fingerprint squares are rounded; hover or focus for exact shares. <a href="data/metadata.json">Source and processing record</a>.</p>
     <p>Chapter backgrounds are AI-generated illustrations.</p>
     <p>Rohan Ahmad (ra4059) · Jingchen Gao (jg7920)</p>

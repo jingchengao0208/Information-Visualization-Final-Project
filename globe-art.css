@@ -37,8 +37,7 @@
   stroke-width: .6;
 }
 
-.globe-country:is(:hover, :focus-visible),
-:is(.globe-countries:has([data-iso3="CHN"]:is(:hover, :focus-visible)) [data-iso3="TWN"]) {
+.globe-country:is(:hover, :focus-visible) {
   stroke: #fff;
   stroke-width: 1.4;
 }

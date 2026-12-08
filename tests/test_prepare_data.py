@@ -23,10 +23,11 @@ class PrepareDataTests(unittest.TestCase):
 
     def fixture(self):
         rows = []
-        for code, name in (("DEU", "Germany"), ("CHN", "China")):
+        for code, name in (("DEU", "Germany"), ("CHN", "China"), ("TWN", "Taiwan (China)")):
             for year in range(2019, 2026):
                 for month in range(1, 13):
-                    solar, coal = ((9, 1) if month == 1 else (0, 90)) if code == "DEU" else (2, 8)
+                    profiles = {"DEU": (9, 1) if month == 1 else (0, 90), "CHN": (2, 8), "TWN": (3, 47)}
+                    solar, coal = profiles[code]
                     for fuel, value in (("Solar", solar), ("Coal", coal),
                                         ("Nuclear", 0), ("Total generation", solar + coal)):
                         rows.append({"Area": name, "ISO 3 code": code,
@@ -86,6 +87,30 @@ class PrepareDataTests(unittest.TestCase):
         self.assertEqual(len(nuclear), 14)
         self.assertTrue(all(float(r["twh"]) == 0 for r in nuclear))
 
+    def test_china_merges_source_areas_before_calculating_annual_shares(self):
+        result = self.run_prepare(self.fixture())
+        self.assertEqual(result.returncode, 0, result.stderr)
+        countries = self.read_csv("countries.csv")
+        self.assertEqual({r["iso3"] for r in countries}, {"CHN", "DEU"})
+        china = next(r for r in countries if r["iso3"] == "CHN")
+        self.assertAlmostEqual(float(china["share_2019"]), 100 * 60 / 720, places=6)
+        annual = self.read_csv("yearly.csv")
+        self.assertNotIn("TWN", {r["iso3"] for r in annual})
+        for year in range(2019, 2026):
+            mix = {r["fuel"]: float(r["twh"]) for r in annual if r["year"] == str(year) and r["iso3"] == "CHN"}
+            self.assertEqual(mix, {"Solar": 60, "Coal": 660, "Nuclear": 0})
+        metadata = json.loads((self.output / "metadata.json").read_text())
+        self.assertEqual(metadata["cohort"]["source_merges"], {"CHN": ["CHN", "TWN"]})
+        self.assertEqual(metadata["cohort"]["source_area_count"], 3)
+        self.assertEqual(metadata["cohort"]["eligible_outside_fixed_cohort"], [])
+        self.assertEqual(metadata["summary"]["2019"]["total_twh"], 1720)
+
+    def test_china_requires_complete_input_and_excludes_duplicate_standalone_entry(self):
+        rows = [r for r in self.fixture() if not (r["ISO 3 code"] == "TWN" and r["Date"] == "2025-12-01")]
+        self.assert_rejected(self.run_prepare(rows), "Fixed cohort no longer complete/valid: ['TWN']")
+        self.cohort.write_text("iso3,country\nDEU,Germany\nCHN,China\nTWN,Taiwan (China)\n", encoding="utf-8")
+        self.assert_rejected(self.run_prepare(self.fixture()), "List China as CHN only")
+
     def test_demand_imports_regions_and_aggregates_do_not_double_count(self):
         rows = self.fixture()
         for fuel in ("Demand", "Net imports", "Fossil", "Renewables", "Clean"):
@@ -99,13 +124,13 @@ class PrepareDataTests(unittest.TestCase):
         self.assertEqual({r["fuel"] for r in self.read_csv("yearly.csv")}, {"Solar", "Coal", "Nuclear"})
         metadata = json.loads((self.output / "metadata.json").read_text())
         self.assertEqual(metadata["cohort"]["count"], 2)
-        self.assertEqual(metadata["summary"]["2019"]["total_twh"], 1120)
+        self.assertEqual(metadata["summary"]["2019"]["total_twh"], 1720)
 
     def test_monthly_fuel_total_must_reconcile_for_each_country(self):
         rows = self.fixture()
         for row in rows:
             if row["Date"] == "2025-12-01" and row["Electricity source"] == "Total generation":
-                row["Generation (TWh)"] += 2 if row["ISO 3 code"] == "DEU" else -2
+                row["Generation (TWh)"] += {"CHN": 2, "TWN": -2}.get(row["ISO 3 code"], 0)
         self.assert_rejected(self.run_prepare(rows), "Fuel sums do not reconcile")
 
 
