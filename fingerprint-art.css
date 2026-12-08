@@ -2,7 +2,7 @@
   margin: 12px 0 22px;
   padding: clamp(12px, 2.2vw, 26px);
   color: var(--ink);
-  background: rgba(255, 255, 255, .44);
+  background: rgba(255, 255, 255, .088);
   border-radius: var(--radius);
   font-variant-numeric: tabular-nums;
 }
@@ -43,7 +43,7 @@
   gap: 4px;
   padding: 4px;
   border-radius: 10px;
-  background: rgba(0, 0, 0, .055);
+  background: rgba(0, 0, 0, .23);
 }
 
 .fp-compare-years button {
@@ -60,13 +60,13 @@
 }
 
 .fp-compare-years button:hover {
-  background: rgba(0, 0, 0, .065);
+  background: rgba(255, 255, 255, .065);
   color: var(--ink);
 }
 
 .fp-compare-years button[aria-pressed="true"] {
   color: var(--ink);
-  background: rgba(255, 255, 255, .96);
+  background: rgba(255, 255, 255, .192);
   box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
 }
 
@@ -86,7 +86,7 @@
   min-width: 0;
   padding: clamp(11px, 1.6vw, 19px);
   border-radius: 10px;
-  background: rgba(255, 255, 255, .68);
+  background: rgba(255, 255, 255, .136);
   box-shadow: 0 4px 18px rgba(0, 0, 0, .035);
 }
 
@@ -154,7 +154,7 @@
   margin: 15px 0 0;
   padding: 8px 10px;
   border-radius: 6px;
-  background: rgba(0, 0, 0, .035);
+  background: rgba(0, 0, 0, .12);
 }
 
 .fp-compare-change strong {
@@ -185,7 +185,7 @@
 
 .fp-compare-details :is(th, td) {
   padding: 4px 5px;
-  border-bottom: 1px solid rgba(0, 0, 0, .08);
+  border-bottom: 1px solid rgba(255, 255, 255, .15);
 }
 
 .fp-compare-details tbody th {
@@ -199,7 +199,7 @@
 .fp-compare[data-year="2019"] .fp-compare-details [data-year="2019"],
 .fp-compare[data-year="2025"] .fp-compare-details [data-year="2025"] {
   color: var(--ink);
-  background: rgba(0, 0, 0, .04);
+  background: rgba(0, 0, 0, .15);
   font-weight: 700;
 }
 

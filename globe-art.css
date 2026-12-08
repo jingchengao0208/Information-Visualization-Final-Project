@@ -1,6 +1,12 @@
 .globe-svg {
   isolation: isolate;
   overflow: visible;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.globe-svg:focus,
+.globe-svg .globe-country:focus {
+  outline: none;
 }
 
 .globe-orbit {
@@ -9,6 +15,13 @@
   stroke-dasharray: 1 5;
   stroke-opacity: .25;
   stroke-width: 1;
+}
+
+.globe-svg:focus-visible .globe-orbit {
+  stroke: #fff;
+  stroke-dasharray: none;
+  stroke-opacity: 1;
+  stroke-width: 2;
 }
 
 .globe-graticule {
@@ -26,12 +39,8 @@
 
 .globe-country:hover,
 .globe-country:focus-visible {
-  stroke: #f0fbff;
+  stroke: #fff;
   stroke-width: 1.4;
-}
-
-.globe-country:focus-visible {
-  outline: none;
 }
 
 .globe-selected {
@@ -45,7 +54,7 @@
 }
 
 .globe-selected-line {
-  stroke: #fff3d7;
+  stroke: #fff;
   stroke-width: 1.65;
 }
 

@@ -1,10 +1,11 @@
-import { YEARS, GROUP_COLORS, fmtTWh, fmtPct, duration } from "./palette.js";
+import { YEARS, fmtTWh, fmtPct, duration } from "./palette.js";
 import { mix, total, metricValue, scopeLabel } from "./dataUtils.js";
 import { showTip, hideTip, escapeHTML } from "./tooltip.js";
 
 const W = 560, H = 300;
 const M = { top: 28, right: 118, bottom: 30, left: 56 };
 const SERIES = ["Renewables", "Fossil"];
+const SERIES_COLOR = { Renewables: "#7fc895", Fossil: "#ef966d" };
 
 let data, svg, gx, gy, gGrid, gLines, gLabels, gDots, empty, x, y;
 
@@ -56,7 +57,7 @@ export function update(state) {
   const line = d3.line().defined(d => Number.isFinite(d.twh)).x(d => x(d.year)).y(d => y(d.twh));
   gLines.selectAll("path").data(series, d => d.group).join(
     enter => enter.append("path").attr("fill", "none").attr("stroke-width", 2.5)
-      .attr("stroke", d => GROUP_COLORS[d.group]).attr("d", d => line(d.values)),
+      .attr("stroke", d => SERIES_COLOR[d.group]).attr("d", d => line(d.values)),
     upd => upd.call(u => u.transition(t).attr("d", d => line(d.values)))
   ).attr("stroke-dasharray", d => d.group === "Fossil" ? "7 4" : null);
 
@@ -64,7 +65,7 @@ export function update(state) {
   gDots.selectAll("circle").data(dots, d => d.group + d.year).join(
     enter => enter.append("circle").attr("class", "dot").attr("r", 4.5)
       .attr("fill", "#fff").attr("stroke-width", 2)
-      .attr("stroke", d => GROUP_COLORS[d.group])
+      .attr("stroke", d => SERIES_COLOR[d.group])
       .attr("cx", d => x(d.year)).attr("cy", d => y(d.twh))
       .attr("tabindex", 0)
       .on("pointerenter pointermove focus", (event, d) => tip(event, d, iso3))
@@ -101,7 +102,7 @@ export function update(state) {
 
 function tip(event, d, iso3) {
   showTip(event, `<div class="tt-title">${escapeHTML(scopeLabel(data, iso3))} · ${d.year}</div>
-    <div class="tt-row"><span><span class="tt-sw" style="background:${GROUP_COLORS[d.group]}"></span>${d.group}</span><b>${fmtTWh(d.twh)}</b></div>
+    <div class="tt-row"><span><span class="tt-sw" style="background:${SERIES_COLOR[d.group]}"></span>${d.group}</span><b>${fmtTWh(d.twh)}</b></div>
     <div class="tt-row"><span>Share of generation</span><b>${fmtPct(d.share)}</b></div>`);
 }
 

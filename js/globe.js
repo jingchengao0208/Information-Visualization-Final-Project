@@ -88,12 +88,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     .attr("class", layer => `globe-selected globe-selected-${layer}`)
     .attr("vector-effect", "non-scaling-stroke");
   const controls = shell.append("div").attr("class", "globe-controls")
-    .attr("role", "group").attr("aria-label", "Globe rotation controls");
-  for (const [label, symbol, dx, dy] of [
-    ["Rotate west", "←", -25, 0], ["Rotate east", "→", 25, 0],
-    ["Rotate north", "↑", 0, -20], ["Rotate south", "↓", 0, 20]
-  ]) controls.append("button").attr("type", "button").attr("class", "globe-control")
-    .attr("aria-label", label).attr("title", label).text(symbol).on("click", () => rotateBy(dx, dy));
+    .attr("role", "group").attr("aria-label", "Globe view controls");
   controls.append("button").attr("type", "button").attr("class", "globe-control")
     .text("Reset view").on("click", resetView);
   const focusButton = controls.append("button").attr("type", "button").attr("class", "globe-control")
@@ -189,7 +184,7 @@ export function createGlobe(container, data, actions, { story = false } = {}) {
     graticule.attr("d", path);
     const center = projection.invert([width / 2, height / 2]);
     paths.attr("d", path).attr("tabindex", f => !story && countryCodes.has(codeOf(f)) &&
-      d3.geoDistance(d3.geoCentroid(f), center) < Math.PI / 2 ? 0 : null);
+      d3.geoDistance(d3.geoCentroid(f), center) < Math.PI / 2 ? 0 : -1);
     const selectedFeature = featureByCode.get(selected);
     selectedPaths.attr("d", selectedFeature ? path(selectedFeature) : null);
   }

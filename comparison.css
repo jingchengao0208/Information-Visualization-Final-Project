@@ -1,10 +1,10 @@
 .fossil-comparison {
-  --comparison-2019: #827266;
-  --comparison-2025: #905818;
+  --comparison-2019: #c5b6a7;
+  --comparison-2025: #f1bb73;
   margin-top: 1rem;
   padding: .65rem .75rem .55rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, .48);
+  background: rgba(255, 255, 255, .096);
   color: var(--ink);
   font-size: .79rem;
   line-height: 1.35;
@@ -33,7 +33,7 @@
   gap: 2px;
   padding: 2px;
   border-radius: 7px;
-  background: rgba(0, 0, 0, .055);
+  background: rgba(0, 0, 0, .23);
 }
 
 .fossil-comparison-toggle button {
@@ -51,13 +51,13 @@
 
 .fossil-comparison-toggle button[aria-pressed="true"] {
   color: var(--ink);
-  background: rgba(255, 255, 255, .96);
+  background: rgba(255, 255, 255, .192);
   box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
 }
 
 .fossil-comparison-toggle button:not([aria-pressed="true"]):hover {
   color: var(--ink);
-  background: rgba(0, 0, 0, .065);
+  background: rgba(255, 255, 255, .065);
 }
 
 .fossil-comparison-toggle button:focus-visible {
@@ -76,7 +76,7 @@
   min-width: 0;
   padding: .38rem .5rem;
   border-radius: 6px;
-  background: rgba(255, 255, 255, .72);
+  background: rgba(255, 255, 255, .144);
 }
 
 .fossil-comparison-country h4 {
@@ -96,7 +96,7 @@
 .fossil-comparison-track {
   height: 4px;
   border-radius: 2px;
-  background: rgba(0, 0, 0, .075);
+  background: rgba(0, 0, 0, .24);
   overflow: hidden;
 }
 
