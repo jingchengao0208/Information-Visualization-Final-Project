@@ -1,5 +1,6 @@
 import { FUELS, GROUPS, FUEL_COLOR, fmtTWh, fmtPct, fmtPP } from "./palette.js";
 import { mix, total, metricValue, metricShare, metricLabel } from "./dataUtils.js";
+import { rollNumber } from "./motion.js";
 import { showTip, hideTip, escapeHTML } from "./tooltip.js";
 
 const COUNT = 24;
@@ -101,18 +102,30 @@ function initComparison(container, d) {
   const body = pairCards.append("div").attr("class", "fp-compare-viz");
   const grids = body.append("svg").attr("class", "fp-compare-grid").attr("role", "img");
   const stats = body.append("dl").attr("class", "fp-compare-stats");
-  const renew = stat(stats, "Renewable share", "fp-compare-renew");
-  const fossil = stat(stats, "Fossil share");
-  const totalGeneration = stat(stats, "Total generation");
+  const readings = [
+    { cells: stat(stats, "Renewable share", "fp-compare-renew"), key: "renewables", format: fmtPct },
+    { cells: stat(stats, "Fossil share"), key: "fossilShare", format: fmtPct },
+    { cells: stat(stats, "Total generation"), key: "totalTWh", format: fmtTWh }
+  ];
   const change = pairCards.append("p").attr("class", "fp-compare-change");
   change.append("span").text("Fossil generation, 2019 to 2025");
   change.append("strong").text(c => COMPARE_YEARS.map(year => fmtTWh(c.years.get(year).fossilTWh)).join(" → "));
   pairCards.each(function(c) { sourceTable(d3.select(this), c); });
   const announcement = root.append("p").attr("class", "fp-compare-status").attr("role", "status");
+  let activeYear;
 
-  function showYear(year, announce = true) {
+  function showYear(year) {
+    if (year === activeYear) return;
+    const previousYear = activeYear;
+    const animate = previousYear !== undefined;
+    activeYear = year;
     yearButtons.attr("aria-pressed", value => String(value === year));
-    yearLabel.text(year);
+    yearLabel.each(function (_, index) {
+      if (animate) rollNumber(this, String(year), {
+        from: String(previousYear), direction: Math.sign(year - previousYear), delay: index * 30
+      });
+      else this.textContent = year;
+    });
     root.attr("data-year", year);
     drawSquares(grids, c => c.years.get(year).squares)
       .style("--fp-cell-delay", (f, i) => `${(i % 10 + Math.floor(i / 10)) * 12}ms`);
@@ -121,13 +134,19 @@ function initComparison(container, d) {
       return `${c.name}, ${year} electricity mix. Approximate 100-cell grid. ` +
         `${fmtPct(snapshot.renewables)} renewable and ${fmtPct(snapshot.fossilShare)} fossil. Source shares are listed below.`;
     });
-    renew.text(c => fmtPct(c.years.get(year).renewables));
-    fossil.text(c => fmtPct(c.years.get(year).fossilShare));
-    totalGeneration.text(c => fmtTWh(c.years.get(year).totalTWh));
-    if (announce) announcement.text(`Showing ${year} electricity mixes for Germany and China.`);
+    readings.forEach(({ cells, key, format }, row) => cells.each(function (c, column) {
+      const value = c.years.get(year)[key];
+      if (animate) {
+        const previous = c.years.get(previousYear)[key];
+        rollNumber(this, format(value), {
+          from: format(previous), direction: Math.sign(value - previous), delay: 25 + row * 20 + column * 30
+        });
+      } else this.textContent = format(value);
+    }));
+    if (animate) announcement.text(`Showing ${year} electricity mixes for Germany and China.`);
   }
 
-  showYear(COMPARE_YEARS.at(-1), false);
+  showYear(COMPARE_YEARS.at(-1));
 }
 
 function stat(list, label, className = "") {

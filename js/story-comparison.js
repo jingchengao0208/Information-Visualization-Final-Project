@@ -1,4 +1,5 @@
 import { mix, metricShare, metricValue, scopeLabel } from "./dataUtils.js";
+import { rollNumber } from "./motion.js";
 import { fmtPct, fmtPP } from "./palette.js";
 
 const COUNTRIES = ["DEU", "CHN"];
@@ -37,8 +38,12 @@ export function initComparison(container, data) {
   const scale = footer.append("p");
   const summary = panel.append("p").attr("class", "fossil-comparison-announcement")
     .attr("role", "status").attr("aria-atomic", "true");
+  let activeMode;
 
   function render(mode) {
+    if (mode === activeMode) return;
+    const animate = activeMode !== undefined;
+    activeMode = mode;
     const share = mode.id === "share";
     const valuesByCountry = new Map(COUNTRIES.map(code => [code, YEARS.map(year => (
       mode.measure(mix(data, code, year), "Fossil")
@@ -51,22 +56,26 @@ export function initComparison(container, data) {
 
     buttons.attr("aria-pressed", option => String(option === mode));
     scale.text(`Shared scale 0–${format(max)}${share ? "" : " TWh"}`);
-    change.each(function (code) {
+    change.each(function (code, index) {
       const [start, end] = valuesByCountry.get(code);
       const delta = end - start;
-      d3.select(this).attr("data-direction", Math.sign(delta))
-        .text(`${delta < 0 ? "↓" : delta > 0 ? "↑" : "→"} ${formatChange(delta)}`);
+      const reading = `${delta < 0 ? "↓" : delta > 0 ? "↑" : "→"} ${formatChange(delta)}`;
+      this.dataset.direction = Math.sign(delta);
+      if (animate) rollNumber(this, reading, { from: "", direction: Math.sign(delta), delay: index * 30 });
+      else this.textContent = reading;
     });
     countries.each(function (code) {
       const amounts = valuesByCountry.get(code);
       d3.select(this).selectAll(".fossil-comparison-track i")
         .style("--bar-width", (_, i) => `${Math.max(0, amounts[i] / (max || 1)) * 100}%`);
     });
-    readings.each(function (code) {
+    readings.each(function (code, index) {
       const [start, end] = valuesByCountry.get(code);
       const unit = share ? "" : " TWh";
-      d3.select(this).text(`${format(start)} → ${format(end)}${unit}`)
-        .attr("aria-label", `2019: ${format(start)}${unit}. 2025: ${format(end)}${unit}. ${formatChange(end - start)}.`);
+      const reading = `${format(start)} → ${format(end)}${unit}`;
+      this.setAttribute("aria-label", `2019: ${format(start)}${unit}. 2025: ${format(end)}${unit}. ${formatChange(end - start)}.`);
+      if (animate) rollNumber(this, reading, { from: "", delay: 30 + index * 30 });
+      else this.textContent = reading;
     });
     summary.text(`${mode.label}. ${COUNTRIES.map(code => {
       const [start, end] = valuesByCountry.get(code);

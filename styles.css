@@ -302,6 +302,45 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid
   .step h2 { font-size: clamp(2.2rem, 3.5vw, 3.7rem); }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .cover-word {
+    display: inline-block;
+    animation: cover-word-in .68s cubic-bezier(.19, 1, .22, 1) both;
+  }
+
+  .hero h1 em .cover-word { animation-delay: .14s; }
+
+  .atlas-heading-arrive { animation: chapter-heading-in .48s cubic-bezier(.19, 1, .22, 1) both; }
+
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .hero h1 em .cover-word {
+      padding-inline: .12em;
+      margin-inline: -.12em;
+      background: linear-gradient(108deg, var(--ink) 36%, #b5bbc1 45%, #fff 50%, var(--ink) 58%) 100% 0 / 270% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: cover-word-in .68s .14s cubic-bezier(.19, 1, .22, 1) both,
+        cover-word-sheen .94s .49s ease-in-out both;
+    }
+  }
+}
+
+@keyframes cover-word-in {
+  from { opacity: .36; transform: translateY(.12em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cover-word-sheen {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+@keyframes chapter-heading-in {
+  from { opacity: .42; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }

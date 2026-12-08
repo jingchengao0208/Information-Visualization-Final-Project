@@ -2,6 +2,7 @@ import { createGlobe } from "./globe.js";
 import { mix, total, metricValue, metricShare } from "./dataUtils.js";
 import { fmtTWh, fmtPct, fmtPP, reducedMotion } from "./palette.js";
 import { initComparison } from "./story-comparison.js";
+import { rollNumber } from "./motion.js";
 
 let story, cover, explorer, globe, actions, steps, presets, frame;
 let previous, next, chapterLinks, storyLink, explorerLink;
@@ -86,6 +87,32 @@ function goTo(index) {
   step.scrollIntoView({ block: "start", behavior: reducedMotion() ? "instant" : "smooth" });
 }
 
+function observeEntrances(container) {
+  if (reducedMotion() || typeof IntersectionObserver === "undefined") return;
+  const headings = container.querySelectorAll(".step-card h2");
+  const numbers = container.querySelectorAll("[data-story-stat], [data-total-share], [data-total-generation]");
+  const threshold = .6;
+  const observer = new IntersectionObserver(entries => {
+    for (const { target, intersectionRatio } of entries) {
+      if (intersectionRatio < threshold) continue;
+      observer.unobserve(target);
+      if (target.matches("h2")) {
+        target.classList.add("atlas-heading-arrive");
+      } else if (target.hasAttribute("data-story-stat")) {
+        const value = target.textContent;
+        const start = value.split(" → ")[0];
+        rollNumber(target, value, { from: start, tailOnly: true, delay: 70 });
+      } else {
+        const delay = target.hasAttribute("data-total-generation") ? 125 : 70;
+        rollNumber(target, target.textContent, { from: "", delay });
+      }
+    }
+  }, { threshold, rootMargin: "-80px 0px -7% 0px" });
+  for (const target of [...headings, ...numbers, explorer.querySelector(".explore-head h2")]) {
+    observer.observe(target);
+  }
+}
+
 export function init(container, data, a) {
   actions = a;
   story = container;
@@ -132,6 +159,7 @@ export function init(container, data, a) {
   window.addEventListener("scroll", queue, { passive: true });
   window.addEventListener("resize", measure);
   measure();
+  observeEntrances(container);
 }
 
 export function update(state) {
